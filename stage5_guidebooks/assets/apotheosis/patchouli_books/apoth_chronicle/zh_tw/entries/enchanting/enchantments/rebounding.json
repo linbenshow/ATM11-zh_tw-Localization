@@ -1,0 +1,13 @@
+{
+  "name": "彈飛",
+  "icon": "minecraft:enchanted_book",
+  "category": "apotheosis:enchanting/enchantments",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)彈飛$()是一種用於胸甲和護腿的魔咒。$(p)它使所有近戰攻擊者被擊飛到遠離裝備者的地方。$(p)更高等級會增加距離。"
+    }
+  ]
+}

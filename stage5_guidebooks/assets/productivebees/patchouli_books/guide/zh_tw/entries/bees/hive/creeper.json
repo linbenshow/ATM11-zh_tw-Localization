@@ -1,0 +1,18 @@
+{
+  "name": "蜜蜂苦力怕",
+  "icon": "minecraft:gunpowder",
+  "read_by_default": true,
+  "category": "productivebees:bees_hive",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "蜜蜂苦力怕",
+      "text": "給原版蜜蜂餵食TNT方塊獲得。",
+      "anchor": "creeper"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "productivebees:creeper_bee"
+    }
+  ]
+}

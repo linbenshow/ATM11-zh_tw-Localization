@@ -1,0 +1,7 @@
+{
+  "fancymenu.actions.play_audio.edit.base_volume.desc": "音訊音量的倍率。100% 代表完整音量。",
+  "fancymenu.buddy.achievement.energizer.desc": "在整場遊戲期間讓夥伴的能量維持在 80% 以上",
+  "fancymenu.buddy.achievement.perfect_harmony.desc": "在整場遊戲期間讓夥伴的所有數值維持在 90% 以上",
+  "fancymenu.elements.animation_controller.keyframe_manager.pause_recording_to_drag_progress": "請將錄製速度設為 0% 以手動拖曳進度條！",
+  "fancymenu.elements.animation_controller.keyframe_manager.pause_recording_to_edit_keyframe": "請將錄製速度設為 0% 以編輯關鍵影格！"
+}

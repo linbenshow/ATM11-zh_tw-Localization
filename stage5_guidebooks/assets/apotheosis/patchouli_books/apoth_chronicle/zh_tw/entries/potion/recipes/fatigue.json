@@ -1,0 +1,19 @@
+{
+  "name": "挖掘疲勞",
+  "icon": "minecraft:textures/mob_effect/mining_fatigue.png",
+  "category": "apotheosis:potion/recipes",
+  "flag": "apotheosis:potion",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(c)挖掘疲勞$()是一個通常只有遠古深海守衛才能施加的負面效果。$(p)當啟用時，你的挖掘速度每級降低20%。$(p)它與$(9)急迫$()直接相反。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "釀造配方",
+      "item": "minecraft:fermented_spider_eye",
+      "text": "這種藥水可以用$(9)急迫藥水$()和發酵蛛眼釀造。$(p)它可以被延長、加強，或者用通常的材料變成噴濺藥水。"
+    }
+  ]
+}

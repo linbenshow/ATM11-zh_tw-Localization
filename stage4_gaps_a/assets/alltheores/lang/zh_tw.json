@@ -1,0 +1,14 @@
+{
+  "item.alltheores.salt_dust": "鹽粉",
+  "item.alltheores.sulfur_dust": "硫磺粉",
+  "item.alltheores.cluster_aluminum": "原生鋁礦簇",
+  "item.alltheores.cluster_iridium": "原生銥礦簇",
+  "item.alltheores.cluster_nickel": "原生鎳礦簇",
+  "item.alltheores.cluster_osmium": "原生鋨礦簇",
+  "item.alltheores.cluster_platinum": "原生鉑礦簇",
+  "item.alltheores.cluster_uranium": "原生鈾礦簇",
+  "item.alltheores.cluster_zinc": "原生鋅礦簇",
+  "research.alltheores.ore_purification.stage_0": "只要針對較罕見金屬的特性調整流程，金屬純化應該也能套用於它們身上。",
+  "research.alltheores.ore_purification.stage_1": "鋁、銥、鎳、鋨、鉑、鈾與鋅現在可以純化為原生礦簇，熔煉後可獲得雙倍金屬產量。",
+  "research.alltheores.ore_purification.title": "礦石純化"
+}

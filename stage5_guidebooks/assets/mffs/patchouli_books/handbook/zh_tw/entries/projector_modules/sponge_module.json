@@ -1,0 +1,18 @@
+{
+  "name": "海綿模組",
+  "icon": "mffs:sponge_module",
+  "category": "mffs:projector_modules",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "mffs:sponge_module",
+      "link_recipe": true,
+      "text": "將一個 $(5)海綿模組$() 放入 $(l:mffs:machines/projector)力場投射器$()，它就會持續檢測並刪除力場內的所有流體。透過安裝 $(l:mffs:upgrade_modules/speed_module)$(5)速度模組$() 可以提高流體的刪除速率。刪除無限流體（如水）時可能需要更高的速率。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mffs:sponge_module",
+      "text": "合成 $(5)海綿模組$()。"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "模擬",
+  "icon": "rftoolsutility:analog",
+  "category": "rftoolsbase:category_rftoolsutility_logic",
+  "extra_recipe_mappings": {
+    "rftoolsutility:analog": 0
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)模擬$()可以根據 A 和 B 兩個輸入的比較結果，對輸入訊號進行運算。$(br2)右鍵點選該方塊即可開啟其圖形使用者介面，介面中顯示了輸出 (O)、輸入 (I) 以及兩個側邊輸入 (A) 和 (B) 的示意圖。"
+    },
+    {
+      "type": "crafting",
+      "heading": "模擬",
+      "recipe": "rftoolsutility:analog",
+      "text": "請參見對頁中的圖片及 GUI 說明。"
+    },
+    {
+      "type": "text",
+      "title": "GUI",
+      "text": "GUI 顯示輸出面、輸入面以及 A/B 比較輸入。你可以為每個比較結果配置一個應用於輸入訊號的倍數和偏移。"
+    },
+    {
+      "type": "text",
+      "text": "在模擬的示意圖下方，有三種可選條件：A = B、A 少於 B，以及 A 大於 B。$(br2)在所有這三種條件下，我們都可以對輸入進行一些基本的算術運算，從而可以放大輸入的訊號強度，也可以增加訊號強度。例如，你可以將輸入強度翻倍，然後再加上 10。"
+    },
+    {
+      "type": "text",
+      "text": "如果你想衰減訊號或減少強度，可以將訊號乘以一個小於 1 的數，或加上一個負數。例如，將強度乘以“0.5”等同於將它減半，而加上“-10”則等同於減去 10。$(br2)由於我們處理的是紅石訊號，任何高於 15 或低於 0 的值都會分別被限制為滿強度訊號或無訊號。$(br2)$(i)數學是不是很有趣？$()"
+    }
+  ]
+}

@@ -1,0 +1,324 @@
+{
+  "quest.3B6F723B03C4BF55.quest_desc": [
+    "消化（一種非常原始的加工形式）是我們將&3鍊金硝&r轉換為不同形式的方法。",
+    "",
+    "首先我們需要純化金，這可以透過將金、&b鍊金鹽&r和&9水&r放入消化釜中並Shift+右鍵點選來關閉它，就像發酵釜一樣。",
+    "",
+    "然後我們可以將4個&3鍊金硝&r與純化金和&d鹽銨&r結合，以獲得更高一級的硝，或者反過來做以獲得更低一級的硝。"
+  ],
+  "quest.7A271F425C3934CE.quest_desc": [
+    "目前只能透過將2個&b植物鹽&r烹飪成1個&b生物鹽&r來製作。",
+    "",
+    "希望在未來的更新中，我們可以透過殺死更多的生物來獲得&b鹽&r！"
+  ],
+  "quest.1C829609915E0012.quest_desc": [
+    "放入&c水銀&r，",
+    "取出電力。",
+    "",
+    "MF代表&c水銀&r流，而不是金屬臉或粗俗的稱呼！",
+    "{image:atm:textures/questpics/theurgy/theurgy_mercuryflux.png width:100 height:100 align:center}"
+  ],
+  "quest.72FADEAEE2DA03AF.title": "步驟3：結果基座",
+  "quest.06AD25DB96F3A1CC.quest_desc": [
+    "像溫度計一樣，這些容器裝有&c水銀&r！",
+    "",
+    "無論是&c水銀晶體&r還是&c碎片&r，它們都裝有&c水銀&r。",
+    "{image:atm:textures/questpics/theurgy/theurgy_vessel_1.png width:100 height:125 align:center}"
+  ],
+  "quest.730F2D3329C4FF88.title": "發酵釜",
+  "quest.5844DD2BEE5EC3DC.quest_subtitle": "金星……不，&c水銀&r！",
+  "quest.72FADEAEE2DA03AF.quest_desc": [
+    "第三步是新轉換的&e硫&r將去的地方，結果基座。一旦重塑完成，它將在這裡。",
+    "{image:atm:textures/questpics/theurgy/theurgy_reform_3.png width:100 height:100 align:center}"
+  ],
+  "quest.5844DD2BEE5EC3DC.title": "水銀",
+  "quest.393DA9C9D808A851.quest_desc": [
+    "&l&6神通術&r的扳手是&c水銀&r法杖。你可以Shift+滾動來更改其模式。",
+    "",
+    "你可以啟用/禁用基本上停止線纜傳輸。",
+    "",
+    "你可以更改物品提取或插入的側面。",
+    "",
+    "你還可以更改頻率頻道！",
+    "{image:atm:textures/questpics/theurgy/theurgy_incubator.png width:200 height:200 align:center}"
+  ],
+  "quest.3EB63AF53E70C931.title": "步驟4：供電",
+  "quest.26B462F2F41A77C7.quest_desc": [
+    "所有來自大自然的禮物……都可以在烤爐中無情地燒成&b鹽&r！",
+    "",
+    "木頭、樹葉和農作物可以烤成&b植物鹽&r。"
+  ],
+  "quest.1A46A97A00A31C03.quest_desc": [
+    "第二步是目標基座。這是你放置想要將第一個硫轉換成的&e硫&r的地方。",
+    "",
+    "或者這是你放置&3鍊金硝&r的地方。",
+    "{image:atm:textures/questpics/theurgy/theurgy_reform_2.png width:100 height:100 align:center}"
+  ],
+  "quest.6A8E748B642DD16F.title": "&b鹽&r容器",
+  "quest.45996B848792379E.title": "為什麼需要機器？",
+  "quest.16B88F46021E956D.title": "使用&c水銀&r的物流",
+  "quest.5844DD2BEE5EC3DC.quest_desc": [
+    "不要吃它！",
+    "",
+    "&c水銀&r可以用於三種不同的用途：孵化、發電和物流！",
+    "{image:atm:textures/questpics/theurgy/theurgy_incubator.png width:200 height:200 align:center}"
+  ],
+  "quest.19A2016B54C6FA34.quest_subtitle": "你真是個熱源！",
+  "quest.730F2D3329C4FF88.quest_desc": [
+    "&n發酵：",
+    "分子如葡萄糖在無氧條件下分解的化學過程。",
+    "",
+    "即&9水&r和時間改變事物！",
+    "",
+    "使用發酵釜將物品和流體放入釜中，然後Shift+右鍵點選以關閉它。",
+    "",
+    "一段時間後它應該會發酵！這是我們將&e鍊金硫&r轉換為&3鍊金硝&r的方法，而&3鍊金硝&r可以轉換為更多物品！"
+  ],
+  "quest.0460DDEEFDEB0AAF.quest_desc": [
+    "占卜杖是我們用來聯絡靈體以尋找特定物品的工具。",
+    "",
+    "首先，你需要透過Shift+右鍵點選物品或用鍊金硫來製作占卜杖，以選擇方塊或物品。",
+    "",
+    "手持占卜杖並右鍵點選，它將尋找選定的物品。它會發出聲音，並且占卜杖會根據物品的接近程度而發光。",
+    "",
+    "如果足夠接近，可能會出現一個光球，指引你前往物品的位置。"
+  ],
+  "quest.20C3AADEE2D4800D.quest_desc": [
+    "你也可以透過&c水銀&r將流體從一個儲罐轉移到另一個儲罐。",
+    "",
+    "在你想提取流體的地方連線流體提取器，比如水槽。然後在你想放置流體的地方連線流體插入器，比如&d鹽銨&r蓄積器。用線纜連線兩者，它應該會開始移動！",
+    "{image:atm:textures/questpics/theurgy/theurgy_fluid.png width:200 height:75 align:center}"
+  ],
+  "quest.19A2016B54C6FA34.title": "你真是個熱源！",
+  "quest.3C5734448FEC128B.quest_desc": [
+    "最便宜的占卜杖，玻璃占卜杖。",
+    "",
+    "它可以找到所有石鎬可以挖掘的礦石。所以銅、煤和鐵。沒有更高的。"
+  ],
+  "quest.0F7BB4ECCA5C082C.quest_desc": [
+    "這是你將&e鍊金硫&r放入的地方。",
+    "",
+    "無論放入&e鍊金硫&r中的物品是什麼，它都會在孵化後變回該物品！",
+    "{image:atm:textures/questpics/theurgy/theurgy_vessel_3.png width:100 height:125 align:center}"
+  ],
+  "quest.6C6F4EB5CBE2FBC2.quest_desc": [
+    "鐵占卜杖稍微高階一些，可以找到鐵鎬可以挖掘的礦石！所以鑽石、紅石和金。"
+  ],
+  "quest.0830195863384CF0.title": "&b層岩鹽",
+  "quest.16B88F46021E956D.quest_desc": [
+    "&l&6神通術&r有機器，所以當然需要物流！",
+    "",
+    "（檢視基礎物流頁面以瞭解更多關於物流的資訊）。",
+    "",
+    "使用&c水銀&r，你可以透過&c水銀線纜&r和其他物品將物品和流體從一個地方移動到另一個地方！線纜是實際移動物品的工具。"
+  ],
+  "quest.06AD25DB96F3A1CC.title": "&c水銀&r容器",
+  "quest.4EE482B9D61B5933.quest_desc": [
+    "當然&2原版&r不是我們的極限，模組中還有更多且更稀有的東西！"
+  ],
+  "quest.3B6F723B03C4BF55.title": "消化釜",
+  "quest.6CAD27627A3F8FD7.quest_desc": [
+    "現在我們終於到了模組的核心，&e鍊金硫&r！",
+    "",
+    "要製作它們，我們需要一個液化坩堝、一個物品、&d鹽銨&r和一個加熱器。",
+    "",
+    "加熱在另一個任務中解釋，但你需要將火盆或熱量發射器放在坩堝下方以加熱它。",
+    "",
+    "然後是液態&d鹽銨&r。",
+    "",
+    "最後是你想轉換成&e鍊金硫&r的物品。",
+    "",
+    "當你看到它冒泡時，你就知道它在工作了。",
+    "{image:atm:textures/questpics/theurgy/theurgy_lique.png width:100 height:100 align:center}"
+  ],
+  "quest.0F7BB4ECCA5C082C.title": "&e硫&r容器",
+  "quest.7119F8C352D057BC.quest_desc": [
+    "現在我們開始進入有趣的部分！稀有物品甚至可以達到鞘翅！是的，我認為它比稀有更好，但排序不是我制定的。"
+  ],
+  "quest.616364E6AE05C341.title": "&b礦物鹽",
+  "quest.48EE6C807C1668D4.quest_desc": [
+    "如果你需要線纜連線更遠或連線更多地方，你可能需要一個連線節點。",
+    "",
+    "就這麼簡單！",
+    "{image:atm:textures/questpics/theurgy/theurgy_incubator.png width:200 height:200 align:center}"
+  ],
+  "quest.48EE6C807C1668D4.title": "線纜到這裡，線纜到那裡",
+  "quest.55E321EFBE8956DE.title": "更簡單的發酵",
+  "quest.0EADCEA9AB001FC7.title": "熔爐式加熱",
+  "quest.49D1B01E07ABA471.title": "物品移動",
+  "quest.02593CD4B4AE814C.quest_desc": [
+    "&b鹽&r對於孵化&e鍊金硫&r非常重要！",
+    "",
+    "要獲得&b鹽&r，我們需要烹飪一些物品。不同的物品會產生不同的&b鹽&r。&b鹽&r有不同的等級，越稀有等級越高。",
+    "",
+    "要將&b鹽&r烹飪出來，我們需要將物品放入烤爐中，並使用熱源加熱。然後從烤爐中取出&b鹽&r！",
+    "{image:atm:textures/questpics/theurgy/theurgy_oven.png width:100 height:100 align:center}"
+  ],
+  "quest.45996B848792379E.quest_desc": [
+    "你可以在&2主世界&r中挖掘&d鹽銨晶體&r，但這並不容易。我們仍然需要&9水&r和機器來製作&d鹽銨&r以製作&e鍊金硫&r。",
+    "",
+    "&d晶體&r是可選的，但非常有用；僅用1000mb的水，只能得到100mb的&d鹽銨&r。而用1000mb的&9水&r和一個&d鹽銨晶體&r，我們則可以得到1000mb的&d鹽銨&r。",
+    "",
+    "只需多一個物品，就能提高10倍的產量！",
+    "{image:atm:textures/questpics/theurgy/theurgy_incubator.png width:200 height:200 align:center}"
+  ],
+  "task.339A5D32CC00D60C.title": "保留所有權利",
+  "quest.7A271F425C3934CE.title": "&b生物鹽",
+  "quest.285B3FB38B12F8CA.title": "製作&d鹽銨",
+  "quest.0854AD352218E1C3.quest_subtitle": "怎麼做？",
+  "quest.19A2016B54C6FA34.quest_desc": [
+    "&l&6神通術&r的一些機器需要熱量才能啟動！除了&l&6神通術&r非常吝嗇地提供熱量，你只能使用這兩個機器作為熱源。",
+    "",
+    "（使用熱量的機器有：液化坩堝、煅燒爐、&c水銀&r蒸餾器和孵化器。）"
+  ],
+  "quest.457CAE66B0FA4CCF.quest_desc": [
+    "所有&2原版&r礦石都可以用鑽石占卜杖找到。它可以找到所有礦石以及獄髓！"
+  ],
+  "quest.2F0D6267569F740B.quest_desc": [
+    "常見材料比豐富材料更稀有。這些主要是錠和更稀有的生物掉落物，如終界珍珠或兔皮。",
+    "",
+    "你可以在標籤中看到完整的列表。"
+  ],
+  "quest.616364E6AE05C341.quest_desc": [
+    "&b礦物鹽&r是由……嗯，礦物製成的。",
+    "",
+    "所有以某種形式開採的礦石都可以製成&b鹽&r。原礦、錠、寶石，都可以製成&b礦物鹽&r！",
+    "",
+    "甚至難以獲得的物品也可以製成&b鹽&r！但請不要這樣做，有很多更好的替代品。"
+  ],
+  "quest.36926B5EBFF6E55A.quest_desc": [
+    "&c水銀&r是&l&6神通術&r最重要的材料之一！",
+    "",
+    "要獲得它，我們需要在&c水銀&r蒸餾器中蒸餾一些物品。將物品放入蒸餾器，並給它一些熱量！",
+    "",
+    "有些物品會產生更多的&c水銀&r，比如鑽石，1個鑽石會產生10個&c水銀&r，而石頭則需要10個石頭才能得到1個&c水銀&r。",
+    "{image:atm:textures/questpics/theurgy/theurgy_distiller.png width:100 height:150 align:center}"
+  ],
+  "quest.76F675A898EAB4E8.quest_desc": [
+    "&d鹽銨&r是&e鍊金硫&r的重要組成部分，我們將用它來製造和複製物品。",
+    "",
+    "要獲得&d鹽銨&r，我們需要一些&9水&r。"
+  ],
+  "quest.20C3AADEE2D4800D.title": "流體移動",
+  "quest.0830195863384CF0.quest_desc": [
+    "&b層岩鹽&r是最早和最基本的鹽，由普通的方塊如石頭、沙子或黑曜石製成。",
+    "",
+    "你可以使用5個&b層岩鹽&r來合成&b礦物鹽&r。"
+  ],
+  "quest.26B462F2F41A77C7.title": "&b植物鹽",
+  "quest.1A46A97A00A31C03.title": "步驟2：目標基座",
+  "task.6D9221A533926A7B.title": "保留所有權利",
+  "quest.0542FE108089A0A2.quest_desc": [
+    "&l&6神通術&r是使用魔法進行鍊金術的藝術！或者更確切地說，是使用機器和物品來製造更多或不同物品！",
+    "",
+    "我們用於&l&6神通術&r的許多機器都需要銅，所以從那裡開始！"
+  ],
+  "quest.02593CD4B4AE814C.title": "鹽水廠",
+  "quest.54F0C5C48CFC94D0.quest_desc": [
+    "在物流中我們需要過濾。有兩種不同的過濾器：列表和屬性。",
+    "列表過濾器你可以新增物品，並更改它是白名單還是黑名單，以及是否尊重NBT資料。",
+    "",
+    "屬性過濾器則以參考物品為基礎，根據選定的屬性進行過濾。這包括標籤和其他東西，比如是否可以作為熔爐燃料或是否可以路徑化！"
+  ],
+  "quest.61DA3D61D7103647.quest_desc": [
+    "&e鍊金硫&r幾乎可以由任何東西製成，也可以幾乎製成任何東西！",
+    "",
+    "在&e鍊金硫&r中有幾種不同的物品組，可能在另一個任務中會有更多解釋。",
+    "",
+    "有三種不同的處理&e鍊金硫&r的路徑。1. 發酵和消化以製作硝。2. 孵化以再次製作這些物品。3. 透過重塑改變物品。"
+  ],
+  "quest.7878F190BC8ADC82.quest_desc": [
+    "最好的占卜杖。從鑽石到地獄之星，再到Allthemodium。這個杆只尋找最好的物品！"
+  ],
+  "quest.285B3FB38B12F8CA.quest_desc": [
+    "我們需要這兩個方塊來製作&d鹽銨&r（雖然我並不認為兩個方塊是一個多塊結構）。一個&d鹽銨&r儲罐在底部，一個&d鹽銨&r蓄積器在頂部。",
+    "",
+    "&d鹽銨&r蓄積器是&9水&r和&d晶體&r的存放處；它可以容納10,000mb的&9水&r或10桶，以及一堆&d鹽銨晶體&r。儲罐將容納生成的&d鹽銨&r，並且可以容納2,000mb或2桶。",
+    "{image:atm:textures/questpics/theurgy/theurgy_sal_front.png width:100 height:200 align:center}"
+  ],
+  "quest.393DA9C9D808A851.quest_subtitle": "我以為這是一個魔法模組……",
+  "quest.0854AD352218E1C3.title": "無線加熱",
+  "quest.2B29E9AB9447E1C6.quest_desc": [
+    "現在這是一個多塊機器！",
+    "",
+    "為了從&e鍊金硫&r中獲取物品，我們需要進行孵化。這需要孵化器和所有三個容器相鄰。順序無關緊要，只要它們接觸底部的一半即可。",
+    "",
+    "一旦所有物品都放入容器並加熱，孵化器就會開始工作！當煙霧粒子從它那裡出來時，你就知道它在工作了。",
+    "{image:atm:textures/questpics/theurgy/theurgy_incubator.png width:200 height:200 align:center}"
+  ],
+  "quest.1C829609915E0012.title": "用&c水銀&r發電",
+  "task.76F6BC2EC054BD3C.title": "鍊金硫",
+  "quest.6CAD27627A3F8FD7.title": "製作&e鍊金硫",
+  "quest.0460DDEEFDEB0AAF.title": "占卜杖",
+  "quest.0854AD352218E1C3.quest_desc": [
+    "你是否討厭擁有大量電力卻無法加熱？",
+    "",
+    "現在你可以透過熱量發射器改變這一點！Shift+右鍵點選以將其繫結到機器上。然後放置它並供電以傳送熱量。",
+    "",
+    "不能設定為多個機器！",
+    "{image:atm:textures/questpics/theurgy/theurgy_oven.png width:100 height:100 align:center}"
+  ],
+  "quest.36926B5EBFF6E55A.title": "製作&c水銀",
+  "quest.161E7D934A21F849.quest_desc": [
+    "重塑是將一個&e鍊金硫&r轉換為另一個，或使用&3鍊金硝&r來轉換為更多！",
+    "",
+    "第一步是源基座，這是你放置想要轉換的&e硫&r的地方。",
+    "{image:atm:textures/questpics/theurgy/theurgy_reform_1.png width:100 height:100 align:center}"
+  ],
+  "quest.6A8E748B642DD16F.quest_desc": [
+    "這是&b鹽&r的存放處。",
+    "",
+    "鹽的型別對於你想要孵化的東西很重要。如果你想製作難以獲得的物品，你需要&b礦物鹽&r；如果你想製作小麥，你需要&b植物鹽&r，依此類推。",
+    "{image:atm:textures/questpics/theurgy/theurgy_vessel_2.png width:100 height:125 align:center}"
+  ],
+  "quest.161E7D934A21F849.title": "步驟1：源基座",
+  "quest.3EB63AF53E70C931.quest_desc": [
+    "重塑需要水銀流來工作！你需要Shift+右鍵點選所有三個基座與硫流發射器來設定它們。然後放置發射器並供電。",
+    "",
+    "之後它應該準備好進行重塑了！",
+    "{image:atm:textures/questpics/theurgy/theurgy_reform_setup.png width:200 height:50 align:center}"
+  ],
+  "quest.0542FE108089A0A2.title": "&l&6神通術",
+  "quest.76F675A898EAB4E8.title": "&d鹽銨",
+  "quest.0EADCEA9AB001FC7.quest_desc": [
+    "非常簡單的熱源。放在機器下方並提供熔爐燃料：煤、木頭、幹海草地。",
+    "{image:atm:textures/questpics/theurgy/theurgy_brazier.png width:100 height:100 align:center}"
+  ],
+  "quest.55E321EFBE8956DE.quest_desc": [
+    "如果你在發酵配方中想節省成本，發酵啟動劑非常適合你。",
+    "",
+    "這是發酵配方中非常便宜的替代品。"
+  ],
+  "quest.393DA9C9D808A851.title": "當然有一個扳手",
+  "quest.61DA3D61D7103647.title": "&e鍊金硫",
+  "quest.7A1C117CA8FB7C31.quest_desc": [
+    "這個是獨特的！",
+    "",
+    "它不會尋找礦石，而是會尋找生長中的紫水晶塊！",
+    "",
+    "你再也不用為尋找晶洞而煩惱了，好先生！"
+  ],
+  "quest.45996B848792379E.quest_subtitle": "為什麼我們需要機器，如果我們可以直接挖掘呢？",
+  "quest.49D1B01E07ABA471.quest_desc": [
+    "你可以使用&c水銀&r轉移物品。",
+    "將物品提取器連線到你想提取物品的地方。然後將物品插入器連線到你想放置物品的地方。用&c水銀線纜&r連線兩者，物品應該開始移動！",
+    "",
+    "這可以與&l&6神通術&r機器一起用於自動化！",
+    "{image:atm:textures/questpics/theurgy/theurgy_item.png width:200 height:75 align:center}"
+  ],
+  "task.3489080F5FDE8B1B.title": "熱量",
+  "quest.41ABC09C798CA8BE.quest_desc": [
+    "這個任務由&6AllTheMods Staff&r或&2社群貢獻者&r為AllTheMods模組包編寫。",
+    "",
+    "由於所有&6AllTheMods&r包都採用&e保留所有權利&r許可證，此任務不得在未經&6AllTheMods團隊&r明確許可的情況下用於任何公共包。",
+    "",
+    "此任務是故意隱藏的，如果你看到這個，你正在編輯模式。"
+  ],
+  "quest.7198ED7E97A256A4.quest_desc": [
+    "第一個特殊製作的占卜杖是豐足材料杆！",
+    "",
+    "當你用&e鍊金硫&r製作杆時，杆將與該物品同調。",
+    "",
+    "你可以在標籤中看到豐足材料的列表，它太大了，我無法在任務中讀出來。"
+  ]
+}

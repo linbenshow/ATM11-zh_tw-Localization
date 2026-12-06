@@ -1,0 +1,362 @@
+{
+  "quest.696E063016CAD1B9.quest_desc": [
+    "為揹包新增破損工作臺的合成GUI。"
+  ],
+  "quest.0682DC1F2417DAEB.title": "功能性儲存",
+  "quest.156FF8B7B724DC38.quest_desc": [
+    "為揹包中進出的物品新增一個過濾器。"
+  ],
+  "quest.0E0CAA31480EC0A1.quest_desc": [
+    "允許揹包拾取物品。"
+  ],
+  "quest.615B9062FE8CCD36.quest_desc": [
+    "自動切換到最適合你正在觀察的方塊的工具。"
+  ],
+  "quest.4C0BDD483CCB40C4.title": "&b鑽石箱",
+  "quest.1FE052F643401232.quest_subtitle": "升級的基礎",
+  "quest.19DFAEB6D88F3580.quest_desc": [
+    "推送器升級允許抽屜將物品推出到任何一側。"
+  ],
+  "quest.4007DFA7CC3A5FF2.quest_subtitle": "升級的基礎",
+  "quest.17DC77F7F8C68AE6.quest_subtitle": "處理多餘物品",
+  "quest.019CA0E35F888222.title": "&e高階補貨升級",
+  "quest.77F241BEE9902751.title": "&d獄髓箱子",
+  "quest.3A1D07AED2A841E4.quest_desc": [
+    "在揹包中自動熔鍊物品。"
+  ],
+  "quest.45268A619787288F.title": "&e金揹包",
+  "quest.4B62AF0405F68041.quest_desc": [
+    "新增一個過濾器，允許你告訴揹包應該保持哪些物品的庫存。Shift右鍵點選一個物品欄將重新填充它。"
+  ],
+  "quest.5A94A2664BFDD7B9.title": "基礎儲存",
+  "quest.3A1D07AED2A841E4.title": "&e自動熔鍊升級",
+  "quest.0CD04A00529FE1C9.quest_desc": [
+    "銅箱可以製作，但不是製作鐵箱所必需的，如果你想節省一些鐵的話，可以使用它。"
+  ],
+  "quest.072FBEB0F6F1BC48.quest_desc": [
+    "用於將抽屜連線到控制器，並連線終界抽屜。",
+    "",
+    "要將抽屜連線到控制器，請右鍵點選控制器方塊以開始配置。右鍵點選抽屜會將它們新增到網路中。",
+    "",
+    "持有工具會顯示哪些抽屜連線到了控制器。"
+  ],
+  "quest.3D5852E6D0ADF651.title": "維度儲存",
+  "quest.26A9F402DAE15EA2.quest_desc": [
+    "為揹包新增一個煙燻爐GUI。"
+  ],
+  "quest.1FE17B1C7C639F88.quest_desc": [
+    "儲存控制器允許你將多個儲存器當作一個大的儲存多方塊來使用。",
+    "",
+    "這可以建立一個非常大的儲存網路，可以與Applied Energistics或Integrated Dynamics等模組結合使用，因為儲存控制器作為所有連線到它的儲存器的輸入/輸出點。",
+    "",
+    "連線可以透過將儲存器放在儲存控制器旁邊或放在已經連線到儲存控制器的其他儲存器旁邊來完成（這在控制器周圍14格範圍內所有方向都適用）。"
+  ],
+  "quest.4C2A60FC1F1E0328.quest_desc": [
+    "為揹包新增一個電池。"
+  ],
+  "quest.7C07D6A33F7ADB02.quest_subtitle": "揹包裡有揹包？",
+  "quest.1659A59303C15CC9.quest_desc": [
+    "桶的工作方式與箱子相同，只是它們不能組合成一個。不過它們看起來很酷。"
+  ],
+  "quest.037415D5B965E214.quest_desc": [
+    "這個升級使揹包不會被破壞。"
+  ],
+  "quest.4E4C8BCD45766F03.quest_subtitle": "自動壓縮/解壓",
+  "quest.7AE3C8134F5ED726.quest_desc": [
+    "將揹包中的堆疊大小增加16。"
+  ],
+  "quest.46D756F4DC6CC894.title": "&d獄髓揹包",
+  "quest.1A4B1CA7EC15348E.quest_subtitle": "維度抽屜...",
+  "quest.0CD04A00529FE1C9.title": "&6銅箱",
+  "quest.5FA9BC0D8476D322.quest_desc": [
+    "自動從揹包中提供食物。"
+  ],
+  "quest.7C07D6A33F7ADB02.quest_desc": [
+    "這是一個揹包升級，讓你可以把揹包放進揹包裡。",
+    "",
+    "這樣你就可以在需要時把揹包放進揹包裡。"
+  ],
+  "quest.1E499F94A2A193E1.quest_desc": [
+    "為揹包新增一個高爐GUI。"
+  ],
+  "quest.1CD2C6AFD788C35E.quest_desc": [
+    "將揹包中的物品壓縮成它們的2x2配方。"
+  ],
+  "quest.36BCE35215B2B6E9.title": "&e自動煙燻升級",
+  "quest.7C0F7A1B3AB9A1A1.title": "&e高階補貨升級",
+  "task.349B2DA0A38AE9B5.title": "鑲框抽屜",
+  "quest.3E33730DC2115D26.title": "&e金箱",
+  "quest.0298A17C2AAC5765.quest_desc": [
+    "將揹包的堆疊大小增加8。"
+  ],
+  "quest.7E9E03274A88347D.quest_desc": [
+    "將揹包中的堆疊大小增加2。"
+  ],
+  "quest.6E9041744C592573.quest_desc": [
+    "新增從儲液升級中泵取液體的能力。"
+  ],
+  "task.0427B441A750316F.title": "金箱子",
+  "quest.1985CFD1F0425E88.title": "&e高階拾取升級",
+  "task.2E04D0F6EEABE677.title": "抽屜",
+  "quest.53F861876B991C36.quest_subtitle": "現在我們開始演奏",
+  "task.51CC9A8E36385400.title": "箱子",
+  "quest.53F861876B991C36.quest_desc": [
+    "為揹包新增一個唱片機GUI。"
+  ],
+  "quest.0682DC1F2417DAEB.quest_desc": [
+    "功能性儲存是一個儲存模組，新增了各種有用的物品，以幫助儲存和儲存相同物品的堆疊。",
+    "",
+    "這對於鵝卵石、泥土等物品很有用。"
+  ],
+  "quest.6E3D53D1C4569A89.quest_subtitle": "儲存經驗",
+  "quest.57CF8C6C867B9BDA.quest_subtitle": "更多的過濾選項",
+  "task.301665A6315B569C.title": "儲存控制器",
+  "task.34B6EB0B801E4743.title": "獄髓箱子",
+  "quest.6A2B2C5E2ADCE366.title": "精妙揹包",
+  "quest.4C0EAB9F795686D0.title": "&e高階存款升級",
+  "quest.7EF57BBEAA4B6B08.quest_desc": [
+    "想要使用像 &9應用能源2&r 這樣的模組建立虛擬儲存？",
+    "",
+    "這些是升級儲存的好方法，但重要的是要討論 &eNBT物品&r 以及如何最好地儲存它們。",
+    "",
+    "NBT物品是帶有附加標籤的物品。附魔物品、有耐久度的物品等等。這些物品帶有NBT標籤，因此它們通常不會堆疊。",
+    "",
+    "當你將大量這些物品儲存到像AE2這樣的儲存系統中時，你可能會導致存檔或伺服器出現問題。",
+    "",
+    "因此，最好將它們儲存在箱子或揹包中！"
+  ],
+  "quest.26988E22BD019628.quest_subtitle": "自動",
+  "quest.2B422B7E0CE3590D.quest_desc": [
+    "壓縮抽屜可以將放入其中的物品轉換成它們的碎屑或方塊形式。",
+    "",
+    "例如：將一個鐵錠放入其中，你可以拉出9個碎屑，或者如果放入更多的鐵，會將其轉換成鐵塊。"
+  ],
+  "quest.508A8366219175FE.quest_desc": [
+    "配置工具用於鎖定抽屜，讓它們記住內部的物品。",
+    "",
+    "當你設定一個從抽屜中推拉物品的系統時，這會很有用。鎖定的抽屜不會替換掉鎖定在上面的物品！"
+  ],
+  "task.593CD1E685B4DDAA.title": "破損升級",
+  "quest.5A94A2664BFDD7B9.quest_desc": [
+    "歡迎來到基礎儲存章節！",
+    "",
+    "你將發現所有無需電力即可儲存物品的基本方法，以及滿足儲存需求的實用物品！"
+  ],
+  "quest.61A22707DBC83818.quest_desc": [
+    "儲存訪問點在連線時充當儲存控制器，可以被推入或拉出。基本上是抽屜的入口。"
+  ],
+  "quest.134608BB2B04D96E.title": "原版儲存",
+  "quest.2746575C929B6C50.quest_subtitle": "堆疊上的堆疊",
+  "quest.134608BB2B04D96E.quest_desc": [
+    "箱子有27個格子，可以製作成雙倍箱子，儲存兩倍的數量。"
+  ],
+  "task.1809DDEA104A9CE8.title": "保留所有權利",
+  "quest.11D57C768032E3F7.quest_subtitle": "更多的過濾選項",
+  "quest.17DC77F7F8C68AE6.title": "垃圾桶",
+  "quest.58514FDE153FD971.quest_subtitle": "鐵箱子？",
+  "quest.0E057B7F76401421.title": "&6銅揹包",
+  "quest.15CD4BFDC56E9510.quest_subtitle": "更多的過濾選項",
+  "quest.019CA0E35F888222.quest_subtitle": "更多的過濾選項",
+  "quest.0E5AE195158CF344.title": "&d獄髓升級",
+  "quest.544791880F315D5A.quest_desc": [
+    "帶箱子的船是裝有箱子的船。你可以在船上開啟箱子，或者右鍵點選它。一次只能有一個人騎在船上。"
+  ],
+  "quest.2FC15D3916DBF4E4.title": "&e高階虛空升級",
+  "quest.57CF8C6C867B9BDA.title": "&e高階過濾升級",
+  "quest.1985CFD1F0425E88.quest_subtitle": "更多的過濾選項",
+  "quest.209DC1E9AD4C5A84.quest_desc": [
+    "這個任務由 &6AllTheMods 團隊&r 或 &2社群貢獻者&r 為 AllTheMods 模組包編寫。",
+    "",
+    "由於所有 &6AllTheMods&r 包都採用 &e保留所有權利&r 許可，這個任務不允許在沒有 &6AllTheMods 團隊&r 明確許可的情況下用於任何公共包。",
+    "",
+    "這個任務是故意隱藏的，如果你看到這個，你正在編輯模式。"
+  ],
+  "quest.1CACE201C6AA0913.quest_desc": [
+    "這個升級會在抽屜滿時銷燬多餘的物品。",
+    "",
+    "這在防止溢位或防止儲存滿時導致系統堵塞時非常有用。"
+  ],
+  "quest.00DB5495C3A44999.quest_desc": [
+    "Shift-右鍵點選一個物品欄以清空。"
+  ],
+  "quest.134608BB2B04D96E.quest_subtitle": "箱子",
+  "quest.7649D648A3688D4A.quest_desc": [
+    "拉取升級允許抽屜從任何方向拉入物品。"
+  ],
+  "quest.56B80A7EBFE21428.quest_subtitle": "更多的過濾選項",
+  "quest.15CD4BFDC56E9510.title": "&e高階工具替換升級",
+  "task.26A85DCA60F71DFF.title": "流體抽屜",
+  "quest.2746575C929B6C50.quest_desc": [
+    "抽屜可以是1x1、2x1或2x2。抽屜可以容納大量1/2/4物品的堆疊，具體取決於抽屜的型別。"
+  ],
+  "quest.6A2B2C5E2ADCE366.quest_desc": [
+    "精妙揹包提供可升級的揹包，可以使用過濾器新增實用功能！",
+    "",
+    "揹包可以放在你的Curios背部插槽中，並且可以染色。"
+  ],
+  "task.200CE35BF3C04F6F.title": "銅箱子",
+  "quest.33AADC1B97E9F7A9.quest_desc": [
+    "帶箱子的礦車是裝有箱子的礦車。你不能騎在這些礦車上，但它們可以用於透過鐵路系統運輸物品。"
+  ],
+  "quest.7AE3C8134F5ED726.title": "&d堆疊升級T4",
+  "quest.0E057B7F76401421.quest_subtitle": "第一個升級",
+  "quest.38F9E9A830D3EA0C.quest_desc": [
+    "如果你認為這個模組只是用來儲存物品，那你就錯了，還有流體抽屜！",
+    "",
+    "它們的工作方式與普通抽屜相同，但儲存的是流體。"
+  ],
+  "quest.17DC77F7F8C68AE6.quest_desc": [
+    "垃圾桶可以用來銷燬不需要的物品、液體和電力。"
+  ],
+  "quest.2B422B7E0CE3590D.quest_subtitle": "自動壓縮/解壓",
+  "quest.1A739D36D5E3B1AD.title": "&e高階餵食升級",
+  "quest.485D5664A17E16DF.quest_subtitle": "x8 儲存升級",
+  "quest.110D27EA86CDA62B.quest_desc": [
+    "將物品磁吸到揹包中。"
+  ],
+  "task.6205B6B93B306A12.title": "箱子",
+  "quest.1A739D36D5E3B1AD.quest_subtitle": "更多的過濾選項",
+  "quest.0E0CAA31480EC0A1.quest_subtitle": "允許揹包拾取物品。",
+  "quest.7F990FBC1A691020.quest_desc": [
+    "陷阱箱與普通箱子相同，但它們在開啟時會發出紅石訊號，並且不能組合成一個。"
+  ],
+  "quest.1A4B1CA7EC15348E.quest_desc": [
+    "使用 &a連結工具&r，你可以將兩個終界抽屜連結起來，以同步它們的內容。",
+    "",
+    "這就像終界箱一樣，但作為抽屜。",
+    "",
+    "要連結，請用 &a連結工具&r 左鍵點選第一個終界抽屜（點選外側，而非物品面），然後潛行/Shift + 右鍵點選第二個終界抽屜。"
+  ],
+  "quest.4E4C8BCD45766F03.quest_desc": [
+    "這個抽屜會自動將放入其中的物品轉換成其壓縮形式。"
+  ],
+  "quest.4A854CD5EC70733E.quest_desc": [
+    "為揹包新增一個工作臺GUI。"
+  ],
+  "task.073D1C45B3018BBA.title": "箱子",
+  "quest.6E3D53D1C4569A89.quest_desc": [
+    "允許你在自己和揹包之間傳輸經驗。"
+  ],
+  "quest.1B72E95569B07E18.quest_subtitle": "x24 儲存升級",
+  "quest.5E4FE420B6D2C97F.quest_subtitle": "更多過濾選項",
+  "quest.5E4BC0F59C90433A.title": "精妙儲存",
+  "quest.0E5AE195158CF344.quest_subtitle": "x32 儲存升級",
+  "quest.6FBAE89EE782DABA.quest_desc": [
+    "當放置並使用 &a連結工具&r 連線到其他抽屜時，控制器充當\"中心樞紐\"。",
+    "",
+    "如果你雙擊右鍵此控制器，所有在抽屜網路中有插槽的物品都會被拉入。",
+    "",
+    "透過潛行右鍵點選控制器並手持空物品，你可以開啟升級標籤頁，為這些插槽新增普通儲存升級以增加控制器的範圍。最大範圍為所有方向40個方塊，或80x80x80的立方體。"
+  ],
+  "quest.11D4EEAC61C7E530.quest_desc": [
+    "收集器升級將使抽屜從一側吸走物品。"
+  ],
+  "quest.4007DFA7CC3A5FF2.quest_desc": [
+    "為了避免這個 &o整個任務部分&r 被升級覆蓋，請檢視精妙揹包的升級",
+    "",
+    "你需要製作精妙儲存的等效升級，但它們的功能大致相同。"
+  ],
+  "quest.4516403D7687EC8A.title": "尚未實裝",
+  "quest.77F241BEE9902751.quest_desc": [
+    "精妙儲存中最大的箱子"
+  ],
+  "quest.3B570B3DB5F6D2CB.title": "&e金升級",
+  "quest.36BCE35215B2B6E9.quest_desc": [
+    "在揹包中自動熔鍊物品。"
+  ],
+  "quest.6E3D53D1C4569A89.title": "&a經驗泵升級",
+  "quest.67704F7341EDCC49.title": "&b鑽石揹包",
+  "quest.52672B7FFFD51D16.quest_desc": [
+    "為揹包新增一個切石機GUI。"
+  ],
+  "quest.6FBAE89EE782DABA.quest_subtitle": "抽屜的大腦",
+  "quest.5E4BC0F59C90433A.quest_subtitle": "\"原版箱子\"",
+  "quest.1B72E95569B07E18.title": "&b鑽石升級",
+  "task.5DEBE38C614EFBB4.title": "保留所有權利",
+  "quest.1310C1E14C259807.quest_desc": [
+    "想要自定義抽屜嗎？請看這裡，這些抽屜可以在外部模仿一個方塊的紋理，在前面則可以是另一種紋理。",
+    "",
+    "按照提示說明操作。"
+  ],
+  "quest.0682DC1F2417DAEB.quest_subtitle": "儲存抽屜的遠親",
+  "quest.785951190FFDAA21.title": "&e堆疊升級T2",
+  "task.00ED02255105A973.title": "鑽石箱子",
+  "quest.5E4BC0F59C90433A.quest_desc": [
+    "精妙儲存允許你用金屬升級箱子和桶以增加儲存空間！你還可以新增升級以增強其功能。",
+    "",
+    "這些箱子就像原版箱子或桶一樣，但它們有一個儲存升級插槽！"
+  ],
+  "quest.77F241BEE9902751.quest_subtitle": "如此多的空間，可以做很多活動！",
+  "quest.3B570B3DB5F6D2CB.quest_subtitle": "x16 儲存升級",
+  "quest.7F990FBC1A691020.quest_subtitle": "\"我想知道里面有什麼？\"",
+  "quest.3A1D07AED2A841E4.quest_subtitle": "自動",
+  "quest.58514FDE153FD971.title": "&f鐵箱子",
+  "quest.7C0F7A1B3AB9A1A1.quest_subtitle": "更多過濾選項",
+  "quest.25AFD10D008DF30B.quest_desc": [
+    "所有終界箱共享同一個物品欄，每個玩家的物品欄都不同。它們不能組合成一個。"
+  ],
+  "quest.11D57C768032E3F7.title": "&e高階磁鐵升級",
+  "quest.0298A17C2AAC5765.title": "&b堆疊升級T3",
+  "quest.122FBF5110E4CFF2.quest_desc": [
+    "鐵降級將抽屜的最大空間降級為一個堆疊。這對於保持庫存，但又不想太多很有用。"
+  ],
+  "quest.70902EF96F060672.quest_desc": [
+    "此升級將使抽屜在所有方向上輸出紅石訊號，訊號強度表示抽屜的滿/空程度。",
+    "",
+    "對於多插槽抽屜，升級可以配置要監控的插槽。",
+    "",
+    "0 - 表示空。",
+    "15 - 表示滿。"
+  ],
+  "quest.26988E22BD019628.quest_desc": [
+    "在揹包中自動熔鍊物品。"
+  ],
+  "quest.5E4FE420B6D2C97F.title": "&e高階壓縮升級",
+  "quest.4B62AF0405F68041.quest_subtitle": "全部補貨",
+  "quest.78E51D22C16C4686.quest_desc": [
+    "儲存控制器還可以透過無線方式連線到其他儲存，這可以透過儲存工具實現，只需右鍵點選儲存控制器以繫結它，然後右鍵點選儲存以連線它們。",
+    "",
+    "無線連線的範圍與普通連線相同，14個方塊。"
+  ],
+  "quest.4C0EAB9F795686D0.quest_subtitle": "更多的過濾選項",
+  "quest.2FC15D3916DBF4E4.quest_subtitle": "更多的過濾選項",
+  "quest.668C313FF46B6005.quest_desc": [
+    "為揹包新增熔爐GUI。"
+  ],
+  "quest.33882172DA8021F6.quest_desc": [
+    "使玩家的物品欄從揹包中的物品中堆疊起來。"
+  ],
+  "quest.485D5664A17E16DF.title": "&6銅升級",
+  "quest.6A2B2C5E2ADCE366.quest_subtitle": "物品容器太小",
+  "quest.0108F3EFDFD6DFD0.quest_desc": [
+    "儲存連結允許你將多個未連線到儲存控制器或任何連線到它的方塊的儲存器連線起來。",
+    "",
+    "因此，這是一種無需右鍵點選每一個儲存器即可無線連線儲存多方塊的方法。",
+    "",
+    "14格的範圍限制仍然適用。"
+  ],
+  "quest.7EFBFF5D0DA018E7.quest_desc": [
+    "為揹包中想要自動刪除的物品新增過濾器。"
+  ],
+  "quest.56B80A7EBFE21428.title": "&e高階泵升級",
+  "task.14FA4A933C39A406.title": "帶箱子的船",
+  "quest.26988E22BD019628.title": "&e自動高爐升級",
+  "quest.2F9B0C642A6BE30C.title": "&f鐵揹包",
+  "quest.0D4C64DD58567758.quest_desc": [
+    "為揹包新增一個儲罐。"
+  ],
+  "quest.5E4FE420B6D2C97F.quest_desc": [
+    "將揹包中的物品壓縮成3x3配方。"
+  ],
+  "quest.785951190FFDAA21.quest_desc": [
+    "將揹包中的堆疊大小增加4。"
+  ],
+  "task.49F46466DB8EDD61.title": "鐵箱子",
+  "quest.36BCE35215B2B6E9.quest_subtitle": "自動",
+  "quest.7E9E03274A88347D.title": "&f堆疊升級T1",
+  "quest.1FE052F643401232.quest_desc": [
+    "你需要這些來製作揹包升級。"
+  ],
+  "quest.7EFBFF5D0DA018E7.quest_subtitle": "為揹包中想要自動刪除的物品新增過濾器。",
+  "task.21FBC4E0F668347C.title": "NBT與你！"
+}

@@ -1,0 +1,417 @@
+{
+  "quest.67DDFA6FB1F9EECA.title": "&9高階精華工具",
+  "quest.140DADB32EF10D58.quest_desc": [
+    "龍蛋種子需要在下方放置龍蛋核心才能生長。"
+  ],
+  "task.011F410922A4D859.title": "長柄鐮刀",
+  "quest.21F654C968722841.quest_subtitle": "等級：&b4",
+  "quest.4F0DD86CF6E5F1B5.quest_subtitle": "等級：&b4",
+  "quest.6235B9923BE0AAEB.quest_desc": [
+    "附魔器是一個允許你使用物品和精華為可附魔物品新增附魔的方塊。"
+  ],
+  "quest.1E0F92F07FDD162E.quest_desc": [
+    "你需要&b活化種子基底&r來建立資源作物。"
+  ],
+  "quest.70E4EBA7C9901007.quest_subtitle": "等級：&b4",
+  "quest.32B01BD789F0B037.quest_desc": [
+    "覺醒終極精華和其他等級精華可以透過使用&6資源蜜蜂&r模組來自動化獲取。"
+  ],
+  "quest.06A7A3FC8634D2DA.quest_subtitle": "等級：&c5",
+  "quest.75D09040185B0E40.quest_subtitle": "等級：&a2",
+  "quest.3BB3AA6C29285837.quest_desc": [
+    "增益效果：",
+    "",
+    " - 傷害吸收 II (3:00)",
+    " - 速度 II (3:00)"
+  ],
+  "quest.6235B9923BE0AAEB.title": "&b附魔器",
+  "quest.27A0BCE75F198A82.quest_subtitle": "等級：&e1",
+  "quest.224CE21E56703F6E.quest_desc": [
+    "魔杖可用於啟用注魔祭壇，只需右鍵點選祭壇即可啟用灌注過程。"
+  ],
+  "quest.6501A410F1543C70.quest_desc": [
+    "魔法肥料的作用類似於骨粉，但效果更好。它可以瞬間使任何使用它的作物生長到完全成熟。"
+  ],
+  "quest.222739E77C745519.quest_subtitle": "等級：&b4",
+  "quest.07CC809B6482AB09.quest_subtitle": "等級：&a2",
+  "quest.29AE69722AB4C75C.quest_subtitle": "等級：&a2",
+  "quest.7388D8168AF78B9A.quest_subtitle": "等級：&63",
+  "quest.2FA6B8A1C8713DE0.quest_desc": [
+    "要種植6級或魔法種子，你需要在它們生長的耕地下方直接放置特定的核心方塊。"
+  ],
+  "quest.66C52B137A4FF869.title": "&9高階精華",
+  "quest.4821419D44F8083F.quest_subtitle": "範圍：&e9&r格",
+  "quest.404AA0F5557D7E35.quest_desc": [
+    "難得素種子需要在其下方放置魔法土壤才能生長。"
+  ],
+  "quest.64B04D1CBC923789.quest_subtitle": "等級：&b4",
+  "task.3E133AC7B615971D.title": "終極精華工具",
+  "quest.2C73E3C5113BF2AC.quest_subtitle": "等級：&a2",
+  "quest.10098A4B38BBF0B1.quest_subtitle": "等級：&a2",
+  "quest.41DBE44D7AA0B623.quest_desc": [
+    "工匠臺是你為精華裝備新增這些升級的地方！"
+  ],
+  "quest.4526E151BAE88310.quest_subtitle": "等級：&e1",
+  "quest.02D45E3FB37ED0AD.quest_subtitle": "等級：&63",
+  "quest.31EC6244E4A3CBD6.quest_subtitle": "等級：&b4",
+  "quest.1609BF52108238B0.quest_subtitle": "等級：&e1",
+  "quest.2C73E3C5113BF2AC.quest_desc": [
+    "嗶嗶我是一隻羊"
+  ],
+  "quest.0AF5FB1B5AA5AA11.quest_subtitle": "等級：&b4",
+  "task.0C282319C6EAC76E.title": "分階灌注水晶",
+  "quest.077B2D62FA7650FB.quest_subtitle": "範圍：&627&r 格",
+  "quest.1E0F92F07FDD162E.quest_subtitle": "我全都要（種子）基底",
+  "quest.52BB58D470560219.title": "&6覺醒終極生長加速器",
+  "quest.7DFF18CFEB0B8DBE.quest_desc": [
+    "你應該儘快開始種植&a下級精華&r！",
+    "",
+    "雖然不是種植這些種子所必需的，但你也可以製作&e精華耕地&r來提高種子的生長速度（尤其是下級精華種子）。然而，某些種子需要特定的耕地才能種植。"
+  ],
+  "quest.66B503EB65475B98.quest_subtitle": "等級：&63",
+  "quest.217DB12EA32E1724.title": "&b注魔水晶",
+  "quest.342D1FA0BCBB847A.quest_subtitle": "等級：&b4",
+  "quest.7655E1C6C5E5469F.title": "&2初級生長加速器",
+  "quest.219A5BDA5A01A420.quest_desc": [
+    "&4終極注魔水晶&r的功能與注魔水晶相同，但它永遠不會損壞。"
+  ],
+  "quest.4EF5DE3FBA2A7AE3.quest_desc": [
+    "從下級精華開始，你可以製造錠來製作精華&9工具&r和&9盔甲&r。",
+    "",
+    "精華工具可以升級到更高等級，並且像盔甲一樣，它們可以在&3工匠臺&r中進行&5升級&r。"
+  ],
+  "quest.6D0A876D4E4D35AB.quest_subtitle": "等級：&5創造",
+  "quest.7580037DB8ADEB3C.quest_subtitle": "等級：&a2",
+  "quest.5F6ACDE014A61F46.quest_desc": [
+    "增益效果：",
+    "",
+    " - 傷害吸收 II (3:00)",
+    " - 速度 II (3:00)",
+    " - 抗性提升 II (3:00)"
+  ],
+  "quest.4EB7245727EE1EF9.quest_subtitle": "等級：&63",
+  "quest.202B1F54D3F06DAB.quest_subtitle": "等級：&56",
+  "quest.4A4C14AF947D93EF.quest_subtitle": "等級：&b4",
+  "task.51A3E013D2B3D744.title": "機器升級",
+  "quest.573885D6EF32B7BC.quest_subtitle": "等級：&a2",
+  "quest.140DADB32EF10D58.quest_subtitle": "等級：&56",
+  "quest.092A23FDA5D50812.quest_subtitle": "等級：&a2",
+  "quest.408D8B1CFBA22BAF.quest_desc": [
+    "防凋零方塊、防凋零磚和防凋零玻璃具有極高的爆炸抗性，並且不會被凋零或終界龍破壞。"
+  ],
+  "quest.212EF8601746C500.title": "&9高階精華蘋果",
+  "quest.409A92D40F539485.quest_subtitle": "等級：&e1",
+  "quest.260F9C98DC2E485B.quest_subtitle": "等級：&b4",
+  "quest.2AECDD9E2DEA708C.quest_subtitle": "等級：&a2",
+  "quest.1E414D285E7A5FE2.title": "&c中級精華工具",
+  "quest.45549E52B3CE2D23.quest_desc": [
+    "鐮刀是可以一次性收穫大片區域作物的工具。它們也可以用作相當不錯的武器。"
+  ],
+  "quest.552335ED867D6EFA.quest_desc": [
+    "非常適合熔鍊大量物品！",
+    "",
+    "合成&6ATM之星&r需要究極精華煤塊。"
+  ],
+  "quest.5F72C0C82F3C0310.quest_subtitle": "等級：&c5",
+  "quest.15279CAC2FFE6B35.quest_subtitle": "等級：&c5",
+  "quest.5EE485880EA9FACF.quest_subtitle": "等級：&63",
+  "quest.54735C5FCD2077B3.title": "&a神秘農業！",
+  "quest.31BAC57972148E1F.quest_subtitle": "等級：&a2",
+  "quest.21A90474590FCDB8.title": "\"熔爐\"",
+  "quest.07564DBB023EE2A6.quest_subtitle": "等級：&b4",
+  "quest.1CF8263756EE8F2A.title": "&5醒覺粉&r",
+  "quest.25D84D82DBADA0DB.quest_subtitle": "等級：&b4",
+  "quest.77C6667B4C37589C.quest_desc": [
+    "機器升級用於加速&a神秘農業&r機器。"
+  ],
+  "quest.0B37355262121DD5.quest_subtitle": "製作種子",
+  "quest.0B37355262121DD5.title": "&4注魔祭壇",
+  "quest.5210DC0095996B62.quest_subtitle": "等級：&b4",
+  "quest.7BC289DEF023FEAA.quest_subtitle": "等級：&63",
+  "quest.408D8B1CFBA22BAF.title": "&0防凋零方塊",
+  "quest.212EF8601746C500.quest_desc": [
+    "增益效果：",
+    "",
+    " - 傷害吸收 II (3:00)",
+    " - 速度 II (3:00)",
+    " - 抗性提升 II (3:00)",
+    " - 生命恢復 II (3:00)"
+  ],
+  "quest.1636F3F12E92CAEA.quest_desc": [
+    "要使用灑水壺，你需要右鍵點選水源方塊將其裝滿水。裝滿水後，你可以按住右鍵對著作物澆水，灑水壺會澆灌其作用範圍內的作物。",
+    "",
+    "精華灑水壺具有自動澆水功能。只需在空氣中Shift+右鍵點選灑水壺即可切換自動澆水開關。開啟時灑水壺會看起來像附魔了一樣。"
+  ],
+  "quest.15D764CAF047EA7A.title": "&c中級精華盔甲&r",
+  "quest.3AD4367855B3E595.quest_subtitle": "等級：&b4",
+  "quest.32B01BD789F0B037.title": "自動化覺醒終極精華",
+  "quest.3DDB7C8E61BA048F.quest_subtitle": "等級：&a2",
+  "quest.685C4A646E092A82.title": "&6覺醒終極精華盔甲",
+  "quest.06EAA74E0A10CBB6.title": "&9高階生長加速器",
+  "quest.7DFF18CFEB0B8DBE.title": "&a下級耕地",
+  "quest.1C4ABF4518638A82.quest_desc": [
+    "增益效果：",
+    "",
+    " - 傷害吸收 II (3:00)",
+    " - 速度 II (3:00)",
+    " - 抗性提升 II (3:00)",
+    " - 生命恢復 II (3:00)",
+    " - 力量 II (3:00)"
+  ],
+  "quest.3339445194568D77.title": "&2初級工具",
+  "quest.7D43016926E77150.title": "&9高階精華盔甲&r",
+  "quest.4E09BBC0BAED3440.quest_subtitle": "等級：&c5",
+  "quest.5C590DB2F3D935E5.quest_desc": [
+    "種子再處理器可以將精華種子轉換回精華。"
+  ],
+  "quest.4821419D44F8083F.title": "&a下級生長加速器",
+  "quest.76071C22A73A2026.title": "&c中級耕地",
+  "quest.155A843A562DB7C4.quest_subtitle": "等級：&63",
+  "quest.3C9F5EB59D72AC90.quest_desc": [
+    "合成&6ATM之星&r需要覺醒終極精華錠塊。"
+  ],
+  "quest.54735C5FCD2077B3.quest_desc": [
+    "&a神秘農業&r是一個資源生成模組，允許你使用&a種子&r種植大量原版和模組資源。"
+  ],
+  "quest.73350AD668200E99.quest_subtitle": "等級：&a2",
+  "quest.0E1ABCAA87120367.quest_subtitle": "等級：&c5",
+  "quest.5B1E0E3E876339E7.title": "&4終極盔甲",
+  "quest.0EFEDB0DD90DFC81.quest_desc": [
+    "收穫機可以自動收穫作物並重新種植。收穫機收集的物品會放入其內部物品欄。"
+  ],
+  "quest.2C9C9CB71941DC01.quest_desc": [
+    "這是3級精華，透過將4個初級精華與注魔水晶結合製成。"
+  ],
+  "quest.4E7990AEBCCC3C95.quest_subtitle": "等級：&b4",
+  "task.0C92F7E44100B2BA.title": "中級精華工具",
+  "quest.3BB3AA6C29285837.title": "&2初級精華蘋果",
+  "quest.3EA2578C3A56FAE8.quest_desc": [
+    "靈魂提取器允許你透過放入靈魂瓶並使用生物物品來填充它們。例如，新增腐肉將填充一部分殭屍靈魂。"
+  ],
+  "quest.2C2EF4EBB3C9EAE3.quest_subtitle": "等級：&a2",
+  "quest.7A103577EAE7B3F1.quest_desc": [
+    "這是5級 - 覺醒精華，由4個醒覺粉、10個各類元素精華和1個終極精華塊在覺醒祭壇中合成。"
+  ],
+  "quest.3E555B364FD88B43.title": "&4終極生長加速器",
+  "quest.7ADE214373DE135F.quest_subtitle": "等級：&63",
+  "quest.6D0A876D4E4D35AB.title": "&5創造精華",
+  "task.41910A3BC6C0E838.title": "初級精華工具",
+  "quest.3384308C78D86059.quest_subtitle": "等級：&a2",
+  "quest.16E3031D800B40D5.quest_desc": [
+    "靈魂生怪磚使用生物精華來生成生物。例如，如果你放入一些地獄幽靈精華，你就可以生成地獄幽靈。"
+  ],
+  "quest.219A5BDA5A01A420.title": "&4終極注魔水晶",
+  "quest.1A20F58467935500.quest_subtitle": "階級：&b4",
+  "quest.2BC325DEBDD2F5CA.quest_subtitle": "等級：&b魔法",
+  "quest.0591CAFD665CE151.quest_subtitle": "等級：&b4",
+  "quest.67DBE6C59C0D9D1B.quest_subtitle": "等級：&c5",
+  "quest.0B37355262121DD5.quest_desc": [
+    "&a注魔祭壇&r是你製作所有種子的方式。首先放置祭壇，它會顯示之後放置基座的位置。",
+    "",
+    "為了開始灌注，祭壇需要&4紅石訊號&r。"
+  ],
+  "quest.5A17C762CDB680B5.quest_subtitle": "等級：&63",
+  "quest.1F88C697817A7680.title": "&a下級精華蘋果",
+  "quest.1C4ABF4518638A82.title": "&4終極精華蘋果",
+  "quest.7A103577EAE7B3F1.quest_subtitle": "等級：&c5 - 覺醒",
+  "quest.44B22160850ACAB2.quest_subtitle": "等級：&56",
+  "quest.54D72C234EA76054.quest_subtitle": "等級：&e1",
+  "quest.44B22160850ACAB2.quest_desc": [
+    "地獄之星種子需要在其下方放置一個地獄之星核心才能生長。"
+  ],
+  "quest.2FA6B8A1C8713DE0.title": "&5究極耕地",
+  "quest.48BF71269DEA1AB1.title": "&4終極耕地",
+  "quest.22D0C3F454F5E8F1.quest_subtitle": "等級：&b4",
+  "quest.2A7E3F2CD335EAD0.quest_desc": [
+    "要開始製作&a精華裝備&r的旅程，你需要先製作下級精華盔甲。",
+    "",
+    "這套裝備可以像精華一樣升級到更高等級。你也可以用&b工具裝配臺&r為它們&9升級&r！"
+  ],
+  "quest.56B58CAFCB707565.quest_subtitle": "等級：&63",
+  "quest.217DB12EA32E1724.quest_desc": [
+    "&b注魔水晶&r是\"升級\"種子所必需的。例如，如果你將水晶與4個下級精華結合，你將獲得1個初級精華。",
+    "",
+    "稍後你將能夠製作一個不會損壞的注魔水晶。"
+  ],
+  "quest.6501A410F1543C70.title": "&d魔法肥料",
+  "quest.7AD9DF3FFCB03495.quest_subtitle": "等級：&a2",
+  "quest.67AA59BD340FEC62.quest_subtitle": "等級：&63",
+  "quest.47045A0E8E3457C2.quest_subtitle": "等級：&63",
+  "task.64FADC78A8AD3FE4.title": "種子",
+  "quest.67DBE6C59C0D9D1B.title": "&4終極精華",
+  "quest.37B297640F537383.quest_desc": [
+    "空白升級用於在注魔祭壇中創造各種升級。透過這些神奇的升級，你可以獲得&e急迫&r、&1夜視&r、&b摔落傷害抗性&r、&6火焰抗性&r等等效果！"
+  ],
+  "quest.576ABF43FCF886B7.title": "&2初級耕地",
+  "quest.27E8ED4B5F8127F9.quest_subtitle": "等級：&b4",
+  "quest.26A7746051A4A079.quest_subtitle": "等級：&63",
+  "quest.67DBE6C59C0D9D1B.quest_desc": [
+    "這是4級精華，由4個高階精華與1個注魔水晶在注魔祭壇中合成。"
+  ],
+  "quest.4530C14828C3D153.quest_subtitle": "等級：&b4",
+  "quest.2DDA04088C8220D2.title": "&b活化水晶碎片",
+  "quest.7A89560F303A8BE6.quest_subtitle": "等級：&63",
+  "quest.06EAA74E0A10CBB6.quest_subtitle": "範圍：&b36&r 格",
+  "task.34551E919FD101CF.title": "高階精華工具",
+  "quest.21F4CFF171246537.quest_subtitle": "等級：&b4",
+  "quest.2C9C9CB71941DC01.title": "&c中級精華",
+  "quest.5C590DB2F3D935E5.quest_subtitle": "回收！",
+  "quest.0A8F44B9B3C8FC0F.quest_subtitle": "等級：&63",
+  "quest.04B6E31120663EB2.quest_subtitle": "等級：&a2",
+  "quest.1CC4F8570A7A99EB.quest_desc": [
+    "&d精華&r是你在神秘農業中所有種植需求的起點。",
+    "",
+    "&e下級精華&r是所有精華的基礎等級。你可以透過採礦、擊殺生物或製作種子來種植獲得！",
+    "",
+    "要製作更強大更好的精華，你需要製作一個&9注魔水晶&r。"
+  ],
+  "quest.552335ED867D6EFA.title": "&5狂熱煤炭方塊",
+  "quest.6950FC974624C6AA.quest_subtitle": "等級：&63",
+  "quest.2AFBE48DA832FF02.quest_subtitle": "等級：&c5",
+  "quest.2E37997A065A29F1.quest_subtitle": "等級：&c5",
+  "quest.712EB19B26D405DD.quest_subtitle": "等級：&e1",
+  "quest.40B13424FA523E11.quest_subtitle": "等級：&a2",
+  "quest.248AEF5537E48B1A.quest_subtitle": "等級：&b4",
+  "quest.7A103577EAE7B3F1.title": "&6覺醒終極精華",
+  "quest.62D572BAB055F56F.quest_subtitle": "等級：&e1",
+  "quest.30DF8297FEEC9F22.quest_subtitle": "等級：&63",
+  "quest.1E2B363E3365A62F.quest_subtitle": "等級：&b魔法",
+  "quest.4821419D44F8083F.quest_desc": [
+    "&9生長加速器&r放置在耕地下方時，會略微增加種子的生長速度。每個等級都有一個可以向上加速的方塊範圍，下級生長加速器最低，為12格。",
+    "",
+    "注意：所有等級的生長加速器提供相同的生長刻速率。然而，更高的等級有更大的範圍，因此你可以在單個植物下方堆疊更多加速器。只要生長加速器放置在其最大範圍內，使用哪個等級並不重要。"
+  ],
+  "quest.5B52389583A70E66.quest_subtitle": "等級：&c5",
+  "quest.1CC4F8570A7A99EB.quest_subtitle": "等級：&e1",
+  "quest.09282E3864752CEE.quest_subtitle": "等級：&63",
+  "task.7D9A58EBADE91F54.title": "下級精華工具",
+  "quest.19FFD64154AFC89D.quest_subtitle": "等級：&b4",
+  "quest.2D0BA4183DCA2751.quest_subtitle": "等級：&a2",
+  "quest.75560045ED084900.quest_desc": [
+    "大多數種子製作很簡單，但要製作&9生物種子&r，你需要前往地獄獲取一些&8靈魂&r。",
+    "",
+    "利用找到的石頭和礦石，你需要製作&3靈魂匕首&r和&3靈魂瓶&r。使用匕首殺死生物，你將能夠收集它們的&b靈魂&r，這些靈魂可在注魔祭壇中用於製作相應的生物種子。",
+    "",
+    "或者，你可以在&3靈魂提取器&r中放入靈魂瓶，並使用生物物品來填充它們。例如，放入腐肉將獲得部分殭屍靈魂。"
+  ],
+  "quest.1CC4F8570A7A99EB.title": "&a下級精華",
+  "quest.54E4F00AD20D7096.quest_subtitle": "等級：&b4",
+  "quest.1E2B363E3365A62F.quest_desc": [
+    "玄金種子需要在下方放置魔法土壤才能生長。"
+  ],
+  "task.518B9569DCE0A771.title": "保留所有權利",
+  "quest.521C9B00B1D87DEB.quest_subtitle": "等級：&b4",
+  "quest.37B297640F537383.title": "&f空白升級",
+  "quest.66C52B137A4FF869.quest_desc": [
+    "這是4級精華，透過將4箇中級精華與一個注魔水晶結合製成。"
+  ],
+  "task.323D34AF775A642B.title": "短鐮",
+  "quest.674EBD5957213041.quest_subtitle": "階級：&b4",
+  "quest.5BC4250E4C9F803C.title": "&9高階耕地",
+  "quest.1F7591DB6D8EC1E7.quest_desc": [
+    "增益效果：",
+    "",
+    " - 傷害吸收 II (3:00)",
+    " - 速度 II (3:00)",
+    " - 抗性提升 II (3:00)",
+    " - 生命恢復 II (3:00)",
+    " - 力量 II (3:00)",
+    " - 急迫 II (3:00)"
+  ],
+  "quest.7655E1C6C5E5469F.quest_subtitle": "範圍：&a18&r格",
+  "quest.754500BB7FD8C413.quest_subtitle": "等級：&b4",
+  "quest.6A2AD67569F91F1F.quest_subtitle": "等級：&c5",
+  "quest.6A18B971C3DB83AE.quest_subtitle": "等級：&63",
+  "quest.4221D6CDDF90DACB.quest_subtitle": "等級：&b4",
+  "quest.7361BD20A6B95D14.quest_subtitle": "等級：&63",
+  "quest.33D23C65E7274A8F.title": "&d覺醒&r",
+  "quest.2DDA04088C8220D2.quest_subtitle": "我們終於能擁有活化水晶了嗎？",
+  "quest.371CA84AC4674306.quest_subtitle": "階級：&63",
+  "quest.13124A7E22999850.quest_subtitle": "等級：&e1",
+  "quest.1E0F92F07FDD162E.title": "&b活化種子基底",
+  "quest.2A049419C78E96F4.quest_subtitle": "等級：&a2",
+  "quest.38A77DBAD24C4B53.quest_subtitle": "等級：&63",
+  "quest.593A32072E7FD91D.quest_subtitle": "等級：&c5",
+  "quest.52BB58D470560219.quest_subtitle": "範圍：&c54&r格",
+  "quest.60B5C0EEB5F28BD7.quest_subtitle": "階級：&63",
+  "quest.1E7DC8E0493BE99E.quest_subtitle": "等級：&e1",
+  "quest.73350AD668200E99.title": "&2初級精華",
+  "quest.51592B271E56C6B2.quest_subtitle": "等級：&a2",
+  "quest.2A7E3F2CD335EAD0.title": "&a下級精華盔甲",
+  "quest.2BC325DEBDD2F5CA.quest_desc": [
+    "振金種子需要在下方放置魔法土壤才能生長。"
+  ],
+  "quest.4F137DB561F45306.title": "&2初級盔甲&r",
+  "quest.31A370550BD592B6.quest_desc": [
+    "地獄水晶種子需要在其下方放置一個地獄水晶核心才能生長。"
+  ],
+  "task.773CA1FDC4CEFCEF.title": "保留所有權利",
+  "quest.6D0A876D4E4D35AB.quest_desc": [
+    "合成&6ATM之星&r需要創造精華。"
+  ],
+  "quest.404AA0F5557D7E35.quest_subtitle": "等級：&b魔法",
+  "quest.3E555B364FD88B43.quest_subtitle": "範圍：&c45&r格",
+  "quest.75560045ED084900.title": "製作生物種子",
+  "quest.01C169A7FA424F6E.quest_subtitle": "等級：&a2",
+  "quest.1F88C697817A7680.quest_desc": [
+    "增益效果：",
+    "",
+    " - 傷害吸收 II (3:00)"
+  ],
+  "quest.224CE21E56703F6E.title": "&2魔杖",
+  "quest.21A90474590FCDB8.quest_desc": [
+    "\"熔爐\"是原版熔爐的升級版本，可以透過升級來提高速度和效率。"
+  ],
+  "quest.077B2D62FA7650FB.title": "&c中級生長加速器",
+  "task.2DA0BD7B2834A560.title": "防凋零方塊",
+  "quest.5703EDAFCF9E7719.quest_subtitle": "等級：&63",
+  "quest.2581B7D8E6C6E510.quest_subtitle": "等級：&63",
+  "quest.33D23C65E7274A8F.quest_desc": [
+    "要覺醒你的終極精華，你需要建立一個新的祭壇和4個新的基座，以及4個&c精華儲罐&r。",
+    "",
+    "精華儲罐需要用初始元素精華填充：火、水、土、風。"
+  ],
+  "quest.7CFA92CC48D1E7E3.quest_subtitle": "等級：&c5",
+  "quest.2DDA04088C8220D2.quest_desc": [
+    "活化水晶碎片是模組中的核心合成材料。要找到一些活化水晶礦石，請去採礦。"
+  ],
+  "quest.202B1F54D3F06DAB.title": "&5究極精華",
+  "quest.30E9255DEC69C061.title": "&4終極工具",
+  "quest.5F6ACDE014A61F46.title": "&c中級精華蘋果",
+  "quest.7580037DB8ADEB3C.quest_desc": [
+    "喵喵，我是牛……"
+  ],
+  "quest.2B0553F307A024F7.quest_subtitle": "等級：&c5",
+  "quest.23C36E4B5DCEBFDD.quest_desc": [
+    "此任務由&6AllTheMods Staff&r或&2社群貢獻者&r為在AllTheMods模組包中使用而創作。",
+    "",
+    "由於所有&6AllTheMods&r包均在&e保留所有權利&r許可下授權，未經明確許可，此任務不允許在任何非&6AllTheMods Team&r釋出的公開包中使用。",
+    "",
+    "此任務有意隱藏，如果你看到此內容，說明你處於編輯模式。"
+  ],
+  "quest.31A370550BD592B6.quest_subtitle": "等級：&56",
+  "quest.1CF8263756EE8F2A.quest_desc": [
+    "這種特殊的&e粉末&r由凋零和終界龍在被附有&d神秘啟示&r魔咒的&d精華武器&r擊殺時掉落。"
+  ],
+  "quest.224CE21E56703F6E.quest_subtitle": "你是個巫師（插入你的名字）！",
+  "quest.202B1F54D3F06DAB.quest_desc": [
+    "這是6級精華，透過將4個終極精華與注魔水晶結合製成。"
+  ],
+  "quest.73350AD668200E99.quest_desc": [
+    "這是2級精華，由4個下級精華與1個注魔水晶在注魔祭壇中合成。"
+  ],
+  "quest.1F7591DB6D8EC1E7.title": "&5究極精華蘋果",
+  "quest.594F6ED00D1619EE.quest_subtitle": "等級：&a2",
+  "quest.2C9C9CB71941DC01.quest_subtitle": "等級：&63",
+  "quest.41D246E896BD791F.quest_subtitle": "等級：&63",
+  "quest.66AADD32A528A56D.quest_subtitle": "等級：&63",
+  "quest.2777FEB022346947.quest_subtitle": "等級：&a2",
+  "quest.4EF5DE3FBA2A7AE3.title": "&a下級工具",
+  "quest.66C52B137A4FF869.quest_subtitle": "等級：&b4",
+  "task.4F6E8F2EC33DB910.title": "覺醒終極精華工具",
+  "quest.3B884E05AE2EEBFC.quest_subtitle": "等級：&c5",
+  "quest.04A7AA70C23830FF.quest_desc": [
+    "短鐮工具可用於清除大量有機材料。短鐮可破壞你挖掘方塊周圍區域內的方塊。"
+  ],
+  "quest.2A2CC461B9620BDC.quest_subtitle": "等級：&a2"
+}

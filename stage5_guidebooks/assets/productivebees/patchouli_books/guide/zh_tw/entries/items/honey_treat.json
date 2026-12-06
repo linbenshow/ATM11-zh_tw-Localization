@@ -1,0 +1,12 @@
+{
+  "name": "蜂蜜大餐",
+  "icon": "productivebees:honey_treat",
+  "category": "productivebees:items",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "productivebees:honey_treat",
+      "text": "蜜蜂小食可以餵給憤怒的蜜蜂來安撫它們。將它們餵給幼蜂可以加速成長。$(br2)蜜蜂小食還可以與基因結合，將遺傳資訊從一隻蜜蜂轉移到另一隻蜜蜂。更多資訊請參閱$(l:genetics/transferring)基因工程頁面$(/l)"
+    }
+  ]
+}

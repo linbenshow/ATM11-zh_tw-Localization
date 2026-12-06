@@ -1,0 +1,20 @@
+{
+  "name": "幼年終界龍",
+  "icon": "livingthings:baby_ender_dragon_spawn_egg",
+  "category": "livingthings:hostile_mobs_category",
+  "pages": [
+    {
+      "type": "text",
+      "text": "一種無法抗拒紫頌果的半危險動物！$(br)馴服的幼年終界龍會一直跟著你。$(br2)$(bold)生命值：$()5顆紅心$(br2)$(bold)馴服物品：$()$(li)紫頌果"
+    },
+    {
+      "type": "entity",
+      "entity": "livingthings:baby_ender_dragon",
+      "rotate": false,
+      "scale": 0.6,
+      "default_rotation": 45,
+      "offset": 0.2,
+      "text": "可以透過將龍蛋放置在切制紫珀柱的頂部來孵化。"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "熟蟹",
+  "icon": "livingthings:cooked_crab",
+  "category": "livingthings:item_category",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(br)$(bold)獲取：$()$(br)可以透過燒煉生哨兵蟹獲得"
+    },
+    {
+      "type": "spotlight",
+      "item": "livingthings:cooked_crab",
+      "text": "$(br)$(bold)用法：$()$(li)可食用"
+    }
+  ]
+}

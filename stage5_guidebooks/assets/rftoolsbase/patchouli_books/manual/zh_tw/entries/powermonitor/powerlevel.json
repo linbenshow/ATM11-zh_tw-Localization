@@ -1,0 +1,20 @@
+{
+  "name": "能量等級：",
+  "icon": "rftoolspower:power_level",
+  "category": "rftoolsbase:category_rftoolspower_monitor",
+  "extra_recipe_mappings": {
+    "rftoolspower:power_level": 0
+  },
+  "sortnum": 20,
+  "pages": [
+    {
+      "type": "text",
+      "text": "這個邏輯方塊可以放置時讓其輸入側朝向一個$(thing)能源方塊$()。它會顯示一個數字，表示該方塊中的能量大小，同時還會發出強度與之對應的紅石訊號，範圍為 0 到 9。"
+    },
+    {
+      "type": "crafting",
+      "heading": "能量等級：",
+      "recipe": "rftoolspower:power_level"
+    }
+  ]
+}

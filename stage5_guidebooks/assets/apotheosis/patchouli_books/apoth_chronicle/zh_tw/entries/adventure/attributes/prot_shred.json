@@ -1,0 +1,13 @@
+{
+  "name": "保護撕裂",
+  "icon": "apothic_attributes:textures/mob_effect/sundering.png",
+  "category": "apotheosis:adventure/attributes",
+  "flag": "apotheosis:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)保護撕裂$()允許你在攻擊時無視目標百分比的保護點數。$(p)$(9)保護撕裂$()在$(9)保護穿透$()之前施加。"
+    }
+  ]
+}

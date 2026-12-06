@@ -1,0 +1,15 @@
+{
+  "name": "加固",
+  "icon": "railcraft:reinforced_track",
+  "category": "railcraft:track_type",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "強化軌道相比普通鐵軌型別有諸多優勢。$(li)它擁有更強的爆炸抗性（45，足以抵禦TNT爆炸）。$(li)它還比鐵軌型別快25%。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "與高速軌道型別相比，它速度慢得多，但也安全得多。$(br2)不過，你應該將強化軌道放置在防爆方塊上，因為一旦支撐方塊被移除，軌道就會掉落。"
+    }
+  ]
+}

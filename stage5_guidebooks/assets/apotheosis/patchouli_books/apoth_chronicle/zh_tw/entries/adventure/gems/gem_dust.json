@@ -1,0 +1,21 @@
+{
+  "name": "寶石粉",
+  "icon": "apotheosis:gem_dust",
+  "category": "apotheosis:adventure/gems",
+  "flag": "apotheosis:adventure",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "apotheosis:gem_dust",
+      "link_recipe": true,
+      "text": "所有的神化寶石都可以透過粉碎而被還原成$(9)寶石粉$()。$(p)有一種方法是在外面用鐵砧砸碎。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apotheosis:salvaging_table",
+      "title": "回收寶石",
+      "text": "一旦你用鐵砧砸碎了一些寶石，你就可以製作並使用$(9)回收臺$()了。"
+    }
+  ]
+}

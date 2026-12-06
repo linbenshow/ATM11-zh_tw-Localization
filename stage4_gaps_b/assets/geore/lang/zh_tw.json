@@ -1,0 +1,4 @@
+{
+  "geore.configuration.disableImmovability": "停用不可移動特性",
+  "geore.configuration.disableImmovability.tooltip": "停用礦晶母岩方塊的不可移動特性（啟用內建資料包）[預設值：false]"
+}

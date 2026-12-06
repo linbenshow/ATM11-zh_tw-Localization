@@ -1,0 +1,17 @@
+{
+  "name": "生命修補",
+  "icon": "minecraft:enchanted_book",
+  "category": "apotheosis:enchanting/enchantments",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(4)生命修補$()是一個腐化魔咒，適用於所有可損壞的物品。$(p)$(9)修補$()將收到的經驗轉化為耐久度，而$(4)生命修補$()將收到的治療轉化為耐久度。$(p)每點生命值恢復的耐久度隨等級增加。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "此外，這個魔咒可以在附魔臺中發現。"
+    }
+  ]
+}

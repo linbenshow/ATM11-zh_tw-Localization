@@ -1,0 +1,19 @@
+{
+  "name": "擠壓機模組 Mk2",
+  "category": "modularrouters:modules",
+  "icon": "modularrouters:extruder_module_2",
+  "pages": [
+    {
+      "type": "text",
+      "text": "該模組的行為與$(l:modules/extruder_1)擠出模組Mk1/$有些相似，但有幾個重要的區別：$(li)Mk2模組不是從路由器的快取區放置物品，而是從模組自身內定義的模板放置物品。$(li)該模板顯示在模組GUI的右側，有9個欄位，且每個欄位可以容納多個物品。放置在模板中的物品是“虛擬”物品。"
+    },
+    {
+      "type": "text",
+      "text": "$(li)被擠壓的方塊是“虛擬”的——實際上是無中生有建立出來的，破壞時不會掉落任何東西，也無法正常合成。$(li)因此，這個模組不適合像Mk1擠壓機那樣用於刷方塊，但可以用來放置比Mk1更復雜的圖案的門/橋等。$(li)Mk2擠壓機的預設範圍為24格，可透過範圍升級提升至48格。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modularrouters:extruder_module_2"
+    }
+  ]
+}

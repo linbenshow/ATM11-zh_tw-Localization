@@ -1,0 +1,186 @@
+{
+  "quest.2F1B74D45E50A079.quest_desc": [
+    "{image:atm:textures/questpics/pro_farming/farm_lobelia.png width:100 height:150 align:center}"
+  ],
+  "quest.6C31A50068FBA0EE.quest_subtitle": "灰色",
+  "quest.15474BAF1997CD27.title": "&5桔梗",
+  "quest.2F1B74D45E50A079.quest_subtitle": "群青色",
+  "quest.512A525B513DA118.quest_subtitle": "洋紅色",
+  "quest.512A525B513DA118.quest_desc": [
+    "{image:atm:textures/questpics/pro_farming/farm_chrysanthemum.png width:100 height:150 align:center}"
+  ],
+  "quest.42AE629EBAA3AA94.quest_subtitle": "紫色",
+  "quest.5854DA8F791AD71F.quest_desc": [
+    "{image:atm:textures/questpics/pro_farming/farm_nettle.png width:100 height:150 align:center}"
+  ],
+  "quest.540F3CA118762DDB.quest_desc": [
+    "&c餵食槽&r是由&a&l高產農業 (Productive Farming)&r 新增的方塊。\n\n它有 9 個物品槽位，每格可存放一組透過管線輸入的&c動物飼料&r。\n\n哪種&c動物飼料&r都可以嗎？\n\n任何能用來讓兩隻同種動物繁殖的食物都可以！小麥？行！竹子？也行！只要確保附近有種竹子就好。"
+  ],
+  "quest.5B21A7A5ED1DDABB.quest_desc": [
+    "牛排番茄可由羅馬番茄隨機突變而來。"
+  ],
+  "quest.4B5FCDD5FC705903.quest_subtitle": "你永遠可以把玫瑰塗成紅色",
+  "quest.167554E0A562B60A.quest_desc": [
+    "紅甜椒與黃甜椒的混種！\n\n這應該挺明顯的……它是橘色的……"
+  ],
+  "quest.15474BAF1997CD27.quest_desc": [
+    "{image:atm:textures/questpics/pro_farming/farm_balloon.png width:100 height:150 align:center}"
+  ],
+  "quest.383EDBE9AAAF4C99.quest_subtitle": "麥克風線路",
+  "quest.01B7B66FAAAAEAE5.quest_subtitle": "白色",
+  "quest.2F1B74D45E50A079.title": "&9大山梗菜",
+  "quest.3111C0CA63A82E7A.quest_desc": [
+    "藍玉玉米是由黃馬齒玉米與矢車菊雜交而成的。\n\n原來矢車菊（Cornflower）這名字是這麼來的！"
+  ],
+  "quest.0D04BCF5940E2AF1.quest_desc": [
+    "將藍玉玉米與黑阿茲特克玉米雜交就能獲得糖珍珠玉米。"
+  ],
+  "quest.523AD3D448DE58A6.quest_desc": [
+    "{image:atm:textures/questpics/pro_farming/farm_hellebore.png width:100 height:150 align:center}"
+  ],
+  "quest.06B197EB778C17AC.title": "&6突變",
+  "quest.46932B57EF21D346.quest_desc": [
+    "&9飲水槽&r是另一個幫助照料動物的方塊。\n\n不過它裝的不是&c動物飼料&r，而是&9水桶&r！\n\n當幼年動物待在&9飲水槽&r附近時，牠們的成長速度會比平常更快。\n\n別忘了持續往裡面補充&9水&r喔！"
+  ],
+  "quest.6C31A50068FBA0EE.quest_desc": [
+    "{image:atm:textures/questpics/pro_farming/farm_bearded.png width:100 height:150 align:center}"
+  ],
+  "quest.15474BAF1997CD27.quest_subtitle": "紫色",
+  "quest.7EF3DB8B5258FA34.title": "&6益母草",
+  "quest.53CD2E3D27601F3F.quest_subtitle": "冰藍色",
+  "quest.2117CE8C21A9EE98.quest_desc": [
+    "紅甜椒與黑甜椒的雜交品種。"
+  ],
+  "quest.2DB404AA2832F81D.title": "&9海冬青",
+  "quest.60521AAE8BAA32C5.title": "&d繡球花",
+  "quest.5969AEE09A61EC16.quest_desc": [
+    "將羅馬番茄與它的二階進化型態「牛排番茄」雜交，就能獲得白色奇蹟番茄。\n\n不過它也有機率變異成另外兩種番茄。"
+  ],
+  "quest.2DB404AA2832F81D.quest_desc": [
+    "{image:atm:textures/questpics/pro_farming/farm_holly.png width:100 height:150 align:center}"
+  ],
+  "quest.7EF3DB8B5258FA34.quest_subtitle": "桃紅色",
+  "quest.7264CC40170E461A.quest_desc": [
+    "將羅馬番茄與它的二階進化型態「牛排番茄」雜交，就能獲得黑美人番茄。\n\n不過它也有機率變異成另外兩種番茄。"
+  ],
+  "quest.2DB404AA2832F81D.quest_subtitle": "藍色",
+  "quest.44DA8B6C651B3456.quest_desc": [
+    "枸杞與黃金覆盆子雜交就能得到神秘果。\n\n神秘果擁有神奇的本領，能改變你的味蕾讓你嘗不出酸味，於是原本酸的東西吃起來全都變成甜的！\n\n快去試試看吧！"
+  ],
+  "quest.1699BD1B8B348B7C.quest_desc": [
+    "藍玉玉米與黃馬齒玉米的雜交品種就是黑阿茲特克玉米。"
+  ],
+  "quest.223F47BDD763F306.quest_desc": [
+    "櫻桃番茄有機率隨機突變成巧克力梨形番茄。\n\n我真不知道巧克力跟梨子是從哪冒出來的，但算了！"
+  ],
+  "quest.66D27708343F9DB4.quest_desc": [
+    "綠葡萄與康科德葡萄雜交就能獲得棉花糖葡萄。\n\n它們吃起來其實比較像生日蛋糕口味的葡萄，而不是棉花糖……但還是超好吃！"
+  ],
+  "quest.42AE629EBAA3AA94.title": "&5黃芩",
+  "task.0A074866CCBD8FD5.title": "農場方塊",
+  "quest.3CBF4D703AA17199.quest_desc": [
+    "&a&l高產農業 (Productive Farming)&r 是（撰寫此任務時）最新的高產系列模組。\n\n這個模組帶來了自動農場多方塊結構、全新農作物，以及更多花朵與染料顏色！\n\n它還能與&6&l高產蜜蜂 (Productive Bees)&r 以及 &l&cD&6y&ee&an&ba&dm&ci&6c&es&r 相輔相成！"
+  ],
+  "quest.158978D35BDA805D.quest_desc": [
+    "這是覆盆子……和陽光黃金番茄的混種？\n\n一個是莓果、一個是番茄耶？完全不合邏輯啊！"
+  ],
+  "quest.01B7B66FAAAAEAE5.quest_desc": [
+    "{image:atm:textures/questpics/pro_farming/farm_anemone.png width:100 height:150 align:center}"
+  ],
+  "quest.095024BF19ABA326.quest_desc": [
+    "橘甜椒與綠甜椒的雜交品種。"
+  ],
+  "quest.6479A38086A43E49.title": "&e百日菊",
+  "quest.699F91BC5CA58FE2.quest_desc": [
+    "要取得這些&2農作物&r，我們需要向農夫村民購買它們的&2種子&f或&2農作物&r。\n\n別問他們是從哪弄來的……\n\n農夫會用&a綠寶石&r跟你交易各種&2種子&f或&2農作物&r，一直到 5 級前都有機會出現（5 級不會有新的&2種子&f或&2農作物&r）。\n\n農夫要賣哪種&2種子&f或&2農作物&r是完全隨機的嗎？沒錯！祝你刷堆肥桶順利！\n\n這正是期待村莊類模組移植的好時機。"
+  ],
+  "quest.439705A42B6DC4D1.quest_subtitle": "棕色",
+  "quest.5854DA8F791AD71F.title": "&2異株蕁麻",
+  "quest.42AE629EBAA3AA94.quest_desc": [
+    "{image:atm:textures/questpics/pro_farming/farm_skullcap.png width:100 height:150 align:center}"
+  ],
+  "quest.53CD2E3D27601F3F.title": "&b藍雪花",
+  "quest.5854DA8F791AD71F.quest_subtitle": "綠色",
+  "quest.2CFD0DF119CC5E85.title": "建造方法",
+  "quest.6C31A50068FBA0EE.title": "&8黑鬚鳶尾",
+  "quest.6AF7427DCA9D66D2.title": "&0大理花",
+  "quest.7514CF65A077985E.title": "&b喜馬拉雅藍罌粟",
+  "quest.439705A42B6DC4D1.title": "&8香蒲",
+  "quest.06B197EB778C17AC.quest_desc": [
+    "就像&d花朵&r的&6雜交培育&r一樣，我們也能對&2農作物&r做一樣的事！\n\n當&6蜜蜂&r在種有特定&2農作物&r的區域&6授粉&r時，有些作物就可能發生&6突變&r。\n\n請查看 &lJEI&r 來確認需要哪些&2農作物&r進行配種。"
+  ],
+  "quest.6AF7427DCA9D66D2.quest_subtitle": "黑色",
+  "quest.2CFD0DF119CC5E85.quest_desc": [
+    "現在進入建造環節。首先是方塊的選擇。\n\n你可能會看到一大串可用來完成任務的方塊清單，這些全都是能用來搭建&a&l結構&r的方塊。\n\n（基本上就是任意磚塊與玻璃。）你也可以任意混搭這些方塊，它完全不挑！\n\n實際的&a&l結構&r就是外牆與內部空間。外牆必須由這些方塊組成，而內部體積則必須小於一定方塊數量。\n\n你能建造的最小&a&l自動農場&r是 2x2；最大則是內部體積上限 200 格方塊。之所以說是體積，是因為它會把高度算成 2 格以容納農作物本身。也就是說，內部面積 10x10 就是最大尺寸。\n\n內部空間用來放置&2耕地&r、&9水&r或其他種植用的方塊。&2耕地&r依然需要&9水&r來保持濕潤（推薦使用 XyCraft 的&9水方塊&r）。\n\n你仍然可以在&2農作物&f旁或&2耕地&r上使用肥料或生長加速器來加快生長速度！",
+    "{image:atm:textures/questpics/pro_farming/farm_autofarm.png width:150 height:100 align:center}"
+  ],
+  "quest.439705A42B6DC4D1.quest_desc": [
+    "{image:atm:textures/questpics/pro_farming/farm_cattail.png width:100 height:150 align:center}"
+  ],
+  "quest.6AF7427DCA9D66D2.quest_desc": [
+    "{image:atm:textures/questpics/pro_farming/farm_dahlia.png width:100 height:150 align:center}"
+  ],
+  "quest.46932B57EF21D346.title": "&9飲水槽",
+  "quest.523AD3D448DE58A6.quest_subtitle": "灰色",
+  "quest.4B2754CD11FFE247.quest_subtitle": "栗紅色",
+  "quest.4B2754CD11FFE247.title": "&4孤挺花",
+  "quest.507821D8F9C064CF.quest_desc": [
+    "將綠葡萄與紅葡萄雜交就能獲得康科德葡萄。\n\n也就是俗稱的紫葡萄！"
+  ],
+  "quest.48323FABB7E3D31E.quest_desc": [
+    "將羅馬番茄與它的二階進化型態「牛排番茄」雜交，就能獲得藍美人番茄。\n\n不過它也有機率變異成另外兩種番茄。"
+  ],
+  "quest.739C0DB291B1563C.quest_subtitle": "白色",
+  "quest.739C0DB291B1563C.quest_desc": [
+    "{image:atm:textures/questpics/pro_farming/farm_valerian.png width:100 height:150 align:center}"
+  ],
+  "quest.2AFB12E742596864.title": "&a&l自動農場",
+  "quest.2AFB12E742596864.quest_desc": [
+    "&a農場控制器&r是&a&l自動農場&r的核心，這是一台適合所有農場的多方塊機器！\n\n我會在下一個任務說明如何建造它，這裡先介紹它的用法。\n\n這座&a&l自動農場&r會自動培育、收成並重新種植結構內生長的所有&2農作物&r。不管是&a&l高產農業 (Productive Farming)&r、&2&l神秘農業 (Mystical Agriculture)&r 還是&2&l原版&r&2農作物&r全都能種！\n\n所有掉落物都會集中收到控制器內，你可以手動取出或用管線抽出。"
+  ],
+  "quest.540F3CA118762DDB.title": "&c餵食槽",
+  "quest.3E57854E27545581.quest_desc": [
+    "橘甜椒與黃甜椒的混種。"
+  ],
+  "quest.699F91BC5CA58FE2.title": "&2農作物",
+  "quest.3CBF4D703AA17199.quest_subtitle": "他到底還要做多少個模組？",
+  "quest.7514CF65A077985E.quest_desc": [
+    "{image:atm:textures/questpics/pro_farming/farm_himalayan.png width:100 height:150 align:center}"
+  ],
+  "quest.4B2754CD11FFE247.quest_desc": [
+    "{image:atm:textures/questpics/pro_farming/farm_amaryllis.png width:100 height:150 align:center}"
+  ],
+  "quest.244B10862943A802.quest_subtitle": "瘋狂世界",
+  "quest.4B5FCDD5FC705903.title": "&d花朵",
+  "quest.3BB39CC4E8F40B67.quest_subtitle": "1、2……1、2",
+  "quest.3CBF4D703AA17199.title": "&a&l高產農業 (Productive Farming)",
+  "quest.4B5FCDD5FC705903.quest_desc": [
+    "誰不愛&d花朵&r呢！拿來裝飾或送禮都超棒，女生收到&d花朵&r一定會很開心。\\n\\n&a&l高產農業 (Productive Farming)&r 帶來了一大堆全新的&d花朵&r。它們跟&2&l原版&r&d花朵&r一樣能在野外找到，也能對&2草地&r使用骨粉長出來。\\n\\n每種新舊&d花朵&r都能製成特定染料，但如果你比較講究，也能利用&6授粉&r產生的&6突變&r來自由混搭顏色與品種。\\n\\n只要&d花朵&r位於&6蜂箱&r附近，就有機會與其他&d花朵&r發生&6突變&r或&6雜交&r。因此&d花朵&r可以互換顏色與品種，甚至相互結合！所以我們能種出白玫瑰、&0黑向日葵&r，甚至是&c紅鬱金香&r！"
+  ],
+  "quest.60521AAE8BAA32C5.quest_desc": [
+    "{image:atm:textures/questpics/pro_farming/farm_hydrangea.png width:100 height:150 align:center}"
+  ],
+  "quest.7EF3DB8B5258FA34.quest_desc": [
+    "{image:atm:textures/questpics/pro_farming/farm_motherwort.png width:100 height:150 align:center}"
+  ],
+  "quest.6479A38086A43E49.quest_desc": [
+    "{image:atm:textures/questpics/pro_farming/farm_zinnia.png width:100 height:150 align:center}"
+  ],
+  "quest.523AD3D448DE58A6.title": "&7鐵筷子",
+  "quest.512A525B513DA118.title": "&d菊花",
+  "quest.33C3C334981AF72E.quest_desc": [
+    "櫻桃番茄與它的二階進化型態（我剛是不是已經講過這個梗了？）「巧克力梨形番茄」雜交，就能變成黃色梨形番茄。\n\n黃色又是哪來的？還有梨子怎麼又來了？"
+  ],
+  "quest.53CD2E3D27601F3F.quest_desc": [
+    "{image:atm:textures/questpics/pro_farming/farm_cape.png width:100 height:150 align:center}"
+  ],
+  "quest.126CCC6B187C0B18.quest_desc": [
+    "最後，把黑阿茲特克玉米與糖珍珠玉米雜交，就能獲得彩虹玉米。"
+  ],
+  "quest.6479A38086A43E49.quest_subtitle": "琥珀色",
+  "quest.60521AAE8BAA32C5.quest_subtitle": "粉紅色",
+  "quest.2BFC97460B4B49F1.quest_desc": [
+    "將巧克力梨形番茄與黃色梨形番茄雜交就能獲得陽光黃金番茄。"
+  ],
+  "quest.7514CF65A077985E.quest_subtitle": "淺藍色"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "追蹤型別",
+  "description": "它們由鐵軌型別和道砟型別表示。每種都有不同的特性，例如速度、導熱、碰撞、是否需要方塊支撐、爆炸抗性等。",
+  "icon": "railcraft:reinforced_track"
+}

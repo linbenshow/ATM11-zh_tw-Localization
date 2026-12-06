@@ -1,0 +1,53 @@
+{
+  "name": "生物識別器",
+  "icon": "mffs:biometric_identifier",
+  "category": "mffs:machines",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "mffs:biometric_identifier",
+      "link_recipe": true,
+      "text": "$(9)生物識別器$()是模組化力場系統（MFFS）機器家族的一員。它利用玩家散發的生物特徵簽名來管理他們在與力場及 MFFS 機器互動時所擁有的許可權。例如，它可以允許玩家穿過正在執行的力場，或使玩家免受$(l:mffs:machines/interdiction_matrix)結界矩陣$()的影響。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mffs:biometric_identifier",
+      "text": "合成$(9)生物識別器$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "用法",
+      "text": "要將$(9)生物識別器$()配置為識別某位玩家，請開啟它的 GUI 介面，並將一張$(l:mffs:tools/id_card)身份卡$()放入左上角標有$(2)許可權$()的物品欄位中。如果身份卡是空白的且尚未被分配，你可以手持它時潛行右鍵點選來將其分配給自己，或者潛行右鍵點選其他玩家來將其分配給對方。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "接下來，透過切換 GUI 右側的按鈕來設定你希望該玩家擁有的許可權。每個按鈕對應的許可權如下：$(li)$(bold)扭曲$()：允許玩家透過潛行穿過力場來無視它。$(li)$(bold)方塊修改$()：允許玩家站在$(l:mffs:machines/interdiction_matrix)結界矩陣$()保護的區域內時放置或破壞方塊。$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(bold)方塊訪問$()：允許玩家站在矩陣執行範圍內時開啟任何東西的 GUI 介面。$(li)$(bold)配置$()：授予玩家配置生物識別器和更改使用者許可權的許可權。$(li)$(bold)無視防禦$()：允許玩家繞過由$(l:mffs:machines/interdiction_matrix)結界矩陣$()施加的限制。$(li)$(bold)無視收繳$()：使玩家免受結界矩陣的收繳效果影響。$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(bold)遠端控制$()：允許玩家對與生物識別器關聯的機器使用遠端控制。$(p)分配好玩家的許可權後，將其身份卡移入 GUI 介面底部的 9 個欄位中的任意一個，即可完成配置。要將你自己設定為某臺$(9)生物識別器$()的主人，請將一張分配給你的$(l:mffs:tools/id_card)身份卡$()放入標有$(2)主人$()的物品欄位中。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(9)生物識別器$()的主人會$(4)自動獲得所有許可權。$()透過施加紅石訊號，或點選其 GUI 介面左上角的紅石火把按鈕，即可啟用$(9)生物識別器$()。啟用後，$(9)生物識別器$()將會亮起並生效。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "mffs:textures/gui/handbook/biometric_identifier.png"
+      ],
+      "border": true,
+      "title": "顯示",
+      "text": "一臺正在執行的$(9)生物識別器$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "備註",
+      "text": "$(li)玩家在穿過力場時必須保持潛行，直到完全退出力場屏障，否則會被殺死。$(li)$(l:mffs:tools/id_card)身份卡$()在生物識別器執行期間無法取出。$(li)穿過力場可能會導致短暫的反胃 IV 效果。$(li)處於創造模式的玩家始終可以穿過力場。$()"
+    }
+  ]
+}

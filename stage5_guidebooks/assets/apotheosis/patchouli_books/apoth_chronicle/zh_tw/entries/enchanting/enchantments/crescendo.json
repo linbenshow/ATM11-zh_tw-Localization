@@ -1,0 +1,13 @@
+{
+  "name": "疊裝弩箭",
+  "icon": "minecraft:enchanted_book",
+  "category": "apotheosis:enchanting/enchantments",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(2)疊裝弩箭$()是一個對弩的極品魔咒。$(p)這個魔咒的每一級，你都能在每次裝填時獲得額外的射擊。$(p)額外的射擊不消耗彈藥。"
+    }
+  ]
+}

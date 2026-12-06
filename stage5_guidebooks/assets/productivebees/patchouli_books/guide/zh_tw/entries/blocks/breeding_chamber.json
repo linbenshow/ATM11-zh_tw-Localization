@@ -1,0 +1,12 @@
+{
+  "name": "繁殖箱",
+  "icon": "productivebees:breeding_chamber",
+  "category": "productivebees:blocks",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "productivebees:breeding_chamber",
+      "text": "在這臺機器中，你可以在安全的環境裡繁殖蜜蜂。向機器中放入兩隻親代蜜蜂、它們各自的繁殖物品，以及電力和用於容納後代的空籠子。你可以使用速度升級來加快這一過程。"
+    }
+  ]
+}

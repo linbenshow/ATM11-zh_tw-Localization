@@ -1,0 +1,16 @@
+{
+  "name": "烤獅子肉",
+  "icon": "livingthings:cooked_lion",
+  "category": "livingthings:item_category",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(br)$(bold)獲取：$()$(br)可透過燒煉獅子肉獲得"
+    },
+    {
+      "type": "spotlight",
+      "item": "livingthings:cooked_lion",
+      "text": "$(br)$(bold)用法：$()$(li)可食用"
+    }
+  ]
+}

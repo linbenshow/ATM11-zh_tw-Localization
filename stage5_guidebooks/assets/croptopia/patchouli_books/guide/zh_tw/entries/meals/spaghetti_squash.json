@@ -1,0 +1,12 @@
+{
+  "name": "倭瓜意麵",
+  "icon": "croptopia:spaghetti_squash",
+  "category": "croptopia:meals",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:spaghetti_squash",
+      "text": "製作倭瓜意麵的配方。"
+    }
+  ]
+}

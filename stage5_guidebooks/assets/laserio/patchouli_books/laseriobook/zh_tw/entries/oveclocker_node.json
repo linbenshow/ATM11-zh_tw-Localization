@@ -1,0 +1,39 @@
+{
+  "name": "節點超頻元件",
+  "icon": "laserio:overclocker_node",
+  "sortnum": 3,
+  "category": "laserio:items",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "節點超頻元件是一種更復雜的元件。$(br2)每個$(l:laserio:laser_node)節點$(/l)每個面每刻只能操作一張卡。$(br2)如果一個節點的一個面有三張抽取卡，在一個遊戲刻中只有第一張卡生效，只有第一張卡無法做出任何動作的時候，第二張卡才會生效。"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "沒有節點超頻元件",
+      "images": [
+        "laserio:textures/book/entries/overclocker_node1.png"
+      ],
+      "border": true,
+      "text": "沒有節點超頻元件被安裝"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "一個面上安裝的每個節點超頻元件允許這個面每刻多執行一張卡。最多能安裝 8 個超頻元件，允許所有 9 張卡同時運作。$(br2)輸入模式的卡$(l)$(#ff0000)不$()需要超頻，$(l)只有$()抽取模式和儲存模式需要。"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "2 個節點超頻元件",
+      "images": [
+        "laserio:textures/book/entries/overclocker_node2.png"
+      ],
+      "border": true,
+      "text": "安裝了 2 個節點超頻元件"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "節點超頻元件",
+      "recipe": "laserio:overclocker_node"
+    }
+  ]
+}

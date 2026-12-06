@@ -1,0 +1,18 @@
+{
+  "name": "力場融合模組",
+  "icon": "mffs:fusion_module",
+  "category": "mffs:projector_modules",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "mffs:fusion_module",
+      "link_recipe": true,
+      "text": "將 $(5)力場融合模組$() 放入 $(l:mffs:machines/projector)力場投射器$() 的矩陣插槽中，即可融合兩個或多個投射出的力場。該模組會切斷與另一力場重疊的任何投射方塊。裝有此模組的多個力場隨後將無縫合併為一個。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mffs:fusion_module",
+      "text": "合成 $(5)力場融合模組$()。"
+    }
+  ]
+}

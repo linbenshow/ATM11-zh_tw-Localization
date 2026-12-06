@@ -1,0 +1,12 @@
+{
+  "name": "墨西哥炸捲餅",
+  "icon": "croptopia:chimichanga",
+  "category": "croptopia:meals",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:chimichanga",
+      "text": "合成表指南。"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "終界能發電機",
+  "icon": "rftoolspower:endergenic",
+  "category": "rftoolsbase:category_rftoolspower_powergeneration",
+  "extra_recipe_mappings": {
+    "rftoolspower:endergenic": 0,
+    "rftoolspower:ender_monitor": 0
+  },
+  "sortnum": 30,
+  "pages": [
+    {
+      "type": "text",
+      "text": "終界能發電基於時序。終界珍珠填充器會生成一顆終界能珍珠，各發電機負責接收併發射它，而精準的時序控制能讓珍珠到達時轉化為 FE。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolspower:endergenic",
+      "recipe2": "rftoolspower:ender_monitor"
+    },
+    {
+      "type": "text",
+      "text": "一個基礎裝置至少需要兩臺終界能發電機、一臺終界珍珠填充器、紅石計時裝置，以及用扳手設定好目標位置。"
+    },
+    {
+      "type": "image",
+      "images": [
+        "rftoolspower:textures/manual/endergenic.png"
+      ]
+    },
+    {
+      "type": "text",
+      "text": "發電機的狀態：空閒即等待中。充能狀態下可以接收珍珠。擴容狀態表示已捕獲珍珠，並正在消耗FE能量直到再次發射。"
+    },
+    {
+      "type": "text",
+      "text": "第一步：脈衝啟用終界珍珠填充器，將珍珠注入第一臺發電機。第二步：脈衝啟用該發電機，把珍珠發射向與之配對的另一臺發電機。"
+    },
+    {
+      "type": "text",
+      "text": "第3步：在珍珠到達之前，讓接收端發電機脈衝進入充能狀態。最佳捕獲點是它15 tick充能週期中的第10個tick。"
+    },
+    {
+      "type": "text",
+      "text": "步驟4：快速向前發射珍珠。手中的珍珠每tick會消耗FE，如果持有時間過長或發電機耗盡電力，珍珠可能會丟失。"
+    },
+    {
+      "type": "text",
+      "text": "使用扳手來配對發電機。聊天欄資訊會顯示以tick為單位的旅行時間，最長為4 tick。這個旅行時間就是你進行紅石計時的關鍵數值。"
+    },
+    {
+      "type": "text",
+      "text": "終界顯示器可以透過監控發電機狀態來幫助實現自動化計時。即使是調校良好的裝置也可能丟失珍珠，因此要隨時留意珍珠供應和啟動邏輯。"
+    }
+  ]
+}

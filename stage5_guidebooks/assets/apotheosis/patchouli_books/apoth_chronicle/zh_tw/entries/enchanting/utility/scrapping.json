@@ -1,0 +1,29 @@
+{
+  "name": "拆解寶典",
+  "icon": "apothic_enchanting:scrap_tome",
+  "category": "apotheosis:enchanting/utility",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "拆解寶典是一種從物品中獲取魔咒的方法。$(p)在鐵砧中把它和另一件物品結合起來，會銷燬另一件物品，並隨機製造出一本帶有一些魔咒的書。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apothic_enchanting:scrap_tome",
+      "text": "你總會獲得一半數量的魔咒（向上取整）。$(p)選擇的魔咒是基於你的$(l:apotheosis:enchanting/table/seed)附魔種子$()。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "高階拆解",
+      "item": "apothic_enchanting:improved_scrap_tome",
+      "text": "$(9)高階拆解寶典$()是拆解寶典的升級版本。$(p)它會提取物品上的所有魔咒，而不是一半。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "apothic_enchanting:extraction_tome",
+      "text": "$(9)提取寶典$()是拆解寶典的完美版本。$(p)它會提取物品上的所有魔咒，並且在此過程中不會銷燬該物品。"
+    }
+  ]
+}

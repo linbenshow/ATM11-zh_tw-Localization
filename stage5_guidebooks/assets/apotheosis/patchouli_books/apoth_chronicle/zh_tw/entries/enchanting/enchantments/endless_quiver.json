@@ -1,0 +1,17 @@
+{
+  "name": "無盡箭袋",
+  "icon": "minecraft:enchanted_book",
+  "category": "apotheosis:enchanting/enchantments",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(2)無盡箭袋$()是對弓的極品魔咒。$(p)當發射箭矢時，無論什麼型別的箭都不會被消耗。$(p)它被認為是$(9)無限$()的直接升級。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "這個魔咒甚至應該使其他模組的箭矢變得無限。"
+    }
+  ]
+}

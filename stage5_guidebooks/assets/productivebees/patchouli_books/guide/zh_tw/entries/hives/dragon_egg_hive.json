@@ -1,0 +1,22 @@
+{
+  "name": "龍蛋蜂箱",
+  "icon": "productivebees:dragon_egg_hive",
+  "category": "productivebees:hives",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "productivebees:dragon_egg_hive",
+      "text": "一種為終界龍蜜蜂特製的蜂箱，讓玩家可以收穫原本難以獲得的終界龍蜜脾。終界龍蜜蜂在自然界中棲息於黑曜石蜂巢，但也會居住在被掏空的龍蛋中。它們也可以被說服住進高階蜂箱，但在那裡不會產出任何龍息。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "productivebees:nests/dragon_egg_hive",
+      "text": "你可以用剩餘的邊角料製作一份令人滿足的蛋卷"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "居住在終界中龍蛋蜂巢裡的終界龍蜜蜂不需要任何授粉，因為它們正從空氣中吸收龍精華。而在其他任何地點運作時，終界龍蜜蜂必須有其他授粉來源。$(br2)龍蛋蜂巢不支援升級卡"
+    }
+  ]
+}

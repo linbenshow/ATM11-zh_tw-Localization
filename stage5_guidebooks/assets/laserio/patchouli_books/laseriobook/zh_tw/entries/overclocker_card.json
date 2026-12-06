@@ -1,0 +1,17 @@
+{
+  "name": "卡超頻元件",
+  "icon": "laserio:overclocker_card",
+  "sortnum": 2,
+  "category": "laserio:items",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "卡超頻元件允許一張卡更快運作。$(br2)例如，物品卡每 20 刻（1 秒）只能抽取 8 個物品。安裝 4 個超頻元件後每刻就能抽取 64 個物品！$(br2)檢視關於卡的條目獲取每種卡超頻後的詳細資料。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "卡超頻元件",
+      "recipe": "laserio:overclocker_card"
+    }
+  ]
+}

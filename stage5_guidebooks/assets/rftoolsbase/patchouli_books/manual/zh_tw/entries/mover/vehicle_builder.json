@@ -1,0 +1,15 @@
+{
+  "name": "載具建造機",
+  "icon": "rftoolsbuilder:vehicle_builder",
+  "category": "rftoolsbase:category_rftoolsbuilder_mover",
+  "extra_recipe_mappings": {
+    "rftoolsbuilder:vehicle_builder": 0
+  },
+  "sortnum": 30,
+  "pages": [
+    {
+      "type": "text",
+      "text": "載具建造機利用空間方塊來製造載具。$(br2)首先構建一個形狀正確的空間方塊，然後使用載具建造機將其轉化為載具。"
+    }
+  ]
+}

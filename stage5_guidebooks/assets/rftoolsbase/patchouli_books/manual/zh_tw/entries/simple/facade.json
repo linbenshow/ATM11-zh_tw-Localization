@@ -1,0 +1,23 @@
+{
+  "name": "偽裝面板",
+  "icon": "xnet:facade",
+  "category": "rftoolsbase:category_xnet_simple",
+  "extra_recipe_mappings": {
+    "xnet:facade": 0
+  },
+  "sortnum": 40,
+  "pages": [
+    {
+      "type": "text",
+      "text": "偽裝板透過模仿其他方塊來隱藏XNet線纜。對準一個方塊使用偽裝板物品來複制它，然後將其放置在XNet線纜上。"
+    },
+    {
+      "type": "text",
+      "text": "聯結器也可以用偽裝板隱藏起來。破壞偽裝板即可顯現或恢復其背後的線路佈局。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "xnet:facade"
+    }
+  ]
+}

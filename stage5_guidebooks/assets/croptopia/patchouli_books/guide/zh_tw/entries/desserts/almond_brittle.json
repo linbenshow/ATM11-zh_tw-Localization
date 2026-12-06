@@ -1,0 +1,12 @@
+{
+  "name": "扁桃仁脆餅",
+  "icon": "croptopia:almond_brittle",
+  "category": "croptopia:desserts",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:almond_brittle",
+      "text": "扁桃仁脆餅的配方。"
+    }
+  ]
+}

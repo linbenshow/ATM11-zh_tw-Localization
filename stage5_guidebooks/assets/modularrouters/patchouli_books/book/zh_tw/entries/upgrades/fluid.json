@@ -1,0 +1,15 @@
+{
+  "name": "流體傳輸升級",
+  "category": "modularrouters:upgrades",
+  "icon": "modularrouters:fluid_upgrade",
+  "pages": [
+    {
+      "type": "text",
+      "text": "此升級僅影響$(l:modules/fluid)流體模組1型/$和$(l:modules/fluid_2)流體模組2型/$。$(p)它將$(l:router/modular_router)路由器/$的整體流體傳輸速率（每個方向；&流出路由器）從 50mB/tick 的基礎速率提升 10mB/tick，最高至 400mB/tick。因此，路由器中最多可安裝 35 個流體傳輸升級。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modularrouters:fluid_upgrade"
+    }
+  ]
+}

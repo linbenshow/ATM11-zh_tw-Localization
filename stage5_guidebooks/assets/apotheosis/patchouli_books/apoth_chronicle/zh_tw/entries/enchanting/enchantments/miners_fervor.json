@@ -1,0 +1,17 @@
+{
+  "name": "礦工熱忱",
+  "icon": "minecraft:enchanted_book",
+  "category": "apotheosis:enchanting/enchantments",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(5)礦工熱忱$()是一個扭曲魔咒，可以應用於所有工具。$(p)它能使你很快地破壞方塊，但絕不會瞬間破壞。$(p)它與$(9)效率$()互斥。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "儘管有速度上限，但每級的提升要比$(9)效率$()高得多。$(p)這使得它成為基礎速度較慢的工具的理想選擇。"
+    }
+  ]
+}

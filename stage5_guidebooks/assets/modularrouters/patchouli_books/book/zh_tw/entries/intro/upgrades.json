@@ -1,0 +1,11 @@
+{
+  "name": "升級",
+  "icon": "modularrouters:speed_upgrade",
+  "category": "modularrouters:intro",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(thing)升級卡/$能以多種方式增強$(l:intro/modular_router)模組化路由器/$的功能。共有8種不同的升級卡型別，且模組化路由器有5個升級槽。$(p)你可以在一個升級槽中放入多張升級卡，但特定型別的升級卡插入數量有一定限制；詳情請參閱各個升級卡頁面或升級卡物品的提示資訊。"
+    }
+  ]
+}

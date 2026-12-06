@@ -1,0 +1,37 @@
+{
+  "name": "充能傳送器",
+  "icon": "rftoolsutility:charged_porter",
+  "category": "rftoolsbase:category_rftoolsutility_machines",
+  "extra_recipe_mappings": {
+    "rftoolsutility:charged_porter": 0,
+    "rftoolsutility:advanced_charged_porter": 0,
+    "rftoolsutility:teleport_probe": 0
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "充能傳送器是行動式傳送工具，使用$(l:rftoolsbase:machines/matter_receiver)物質接收器$(/l)作為目的地。使用前必須先充入FE能量。"
+    },
+    {
+      "type": "crafting",
+      "heading": "搬運工",
+      "recipe": "rftoolsutility:charged_porter",
+      "recipe2": "rftoolsutility:advanced_charged_porter"
+    },
+    {
+      "type": "text",
+      "title": "聲望目標",
+      "text": "手持傳送器右鍵點選物質接收器即可儲存該目的地。基礎傳送器只能儲存一個目標；高階傳送器可以儲存多個目標並在它們之間迴圈切換。"
+    },
+    {
+      "type": "text",
+      "title": "使用",
+      "text": "使用充能好的傳送器即可開始傳送。接收器必須仍然存在且可用。對於在多個基地之間往返的玩家來說，高階傳送器是更好的選擇。"
+    },
+    {
+      "type": "text",
+      "title": "傳送探測器",
+      "text": "傳送探測器可幫助檢視接收器資訊和傳送門目標，在除錯大型傳送機網路時非常有用。"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "野生蜜蜂",
+  "description": "野生蜜蜂和獨居蜜蜂一樣，棲息在分佈在世界各地的蜂巢中，但與獨居蜜蜂不同的是，它們也很樂意搬進蜂箱裡居住。野生蜜蜂主要生活在地獄和終界。",
+  "icon": "minecraft:lily_of_the_valley",
+  "parent": "productivebees:bees"
+}

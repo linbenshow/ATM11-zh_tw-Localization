@@ -1,0 +1,7 @@
+{
+  "artifacts.config.client.showArtifactsOnPlayers.description.0": "是否在玩家身上顯示穿戴中的奇異飾品",
+  "artifacts.config.client.showArtifactsOnPlayers.description.1": "此設定僅影響客戶端，不會改變其他玩家看到的畫面",
+  "artifacts.config.client.showArtifactsOnPlayers.title": "在玩家身上顯示奇異飾品",
+  "artifacts.config.items.scarf_of_invisibility.hidesEffectParticles.description": "隱形圍巾是否應阻止所有狀態效果產生粒子",
+  "artifacts.config.items.scarf_of_invisibility.hidesEffectParticles.title": "隱藏效果粒子"
+}

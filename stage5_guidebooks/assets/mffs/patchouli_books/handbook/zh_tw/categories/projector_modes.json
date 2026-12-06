@@ -1,0 +1,6 @@
+{
+  "name": "投影模式",
+  "description": "力場投射器的各種可用力場形狀。",
+  "sortnum": 3,
+  "icon": "mffs:cube_mode"
+}

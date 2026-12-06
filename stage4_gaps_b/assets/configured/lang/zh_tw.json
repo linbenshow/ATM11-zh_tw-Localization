@@ -1,0 +1,4 @@
+{
+  "configured.gui.unsupported_property": "不支援的屬性，請直接編輯原始設定檔以變更此項目",
+  "configured.chat.failed_config_update": "更新設定 %s（由 %s 傳送）時發生錯誤"
+}

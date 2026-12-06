@@ -1,0 +1,6 @@
+{
+  "name": "智慧過濾器",
+  "description": "智慧過濾器是一組物品，可以放置在任何模組的過濾欄位中來替代普通物品，並提供更復雜的物品匹配功能。",
+  "icon": "modularrouters:bulk_item_filter",
+  "sortnum": 5
+}

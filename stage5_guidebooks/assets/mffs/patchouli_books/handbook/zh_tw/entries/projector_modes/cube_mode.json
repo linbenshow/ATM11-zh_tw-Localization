@@ -1,0 +1,32 @@
+{
+  "name": "立體模式",
+  "icon": "mffs:cube_mode",
+  "category": "mffs:projector_modes",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "mffs:cube_mode",
+      "link_recipe": true,
+      "text": "預設情況下，$(2)立方模式$() 會將力場投射器設定為生成一個恰好 1 格厚的立方體力場。每個 $(l:mffs:upgrade_modules/scale_module)$(5)尺寸模組$() 都會使力場在所有方向上各擴大 1 格。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mffs:cube_mode",
+      "text": "合成 $(2)立方模式$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "力場調節",
+      "text": "還可以使用 $(2)立方模式$() 物品來建立長方體（或直角長方體）形狀的力場。將一個 $(l:mffs:upgrade_modules/scale_module)$(5)尺寸模組$() 放入帶有方向箭頭標記的物品槽中，只會使力場在該方向上擴充套件 1 格。例如，若要將力場的高度增加 1 格，請將一個 $(l:mffs:upgrade_modules/scale_module)$(5)尺寸模組$() 放入 GUI 介面中標有指向左上角或右上角方向箭頭的物品槽中。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "mffs:textures/gui/handbook/cube_mode.png"
+      ],
+      "border": true,
+      "title": "對映",
+      "text": "正在投射一個縮放後的 $(2)立方模式$() 力場。"
+    }
+  ]
+}

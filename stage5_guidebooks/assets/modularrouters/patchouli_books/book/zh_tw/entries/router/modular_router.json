@@ -1,0 +1,58 @@
+{
+  "name": "模組化路由器",
+  "icon": "modularrouters:modular_router",
+  "category": "modularrouters:router",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(thing)模組化路由器/$是路由系統的核心。它負責執行插入其中的所有模組，以各種方式移動物品、方塊和流體。"
+    },
+    {
+      "type": "image",
+      "images": [
+        "modularrouters:textures/patchouli/router_gui.png"
+      ],
+      "text": "$(italic)一個安裝了多個模組和升級的模組化路由器圖形介面",
+      "border": true
+    },
+    {
+      "type": "text",
+      "title": "1. 快取",
+      "text": "$(thing)模組化路由器/$擁有一個單格緩衝區，可容納最多一組物品。該緩衝區以普通容器的形式暴露，因此可以透過$(item)漏斗/$和其他模組的管道系統與之互動。$(p)此外，放置在路由器旁邊的$(item)比較器/$會按預期測量該格子的填充程度。"
+    },
+    {
+      "type": "text",
+      "title": "2. 模組欄",
+      "text": "$(thing)模組化路由器/$有九個$(l:intro/modules)模組/$欄位。路由器每次執行時（根據速度升級，每秒執行1到10次），會從左到右依次$(thing)執行/$每個模組。$(p)將滑鼠懸停在已安裝的模組上時，按下 $(4)$(bold)[$(k:modularrouters.configure)]/$，或在 GUI 中$(thing)中鍵點選/$該模組，即可在不將其從路由器中取出的情況下進行配置。"
+    },
+    {
+      "type": "text",
+      "title": "3. 升級槽",
+      "text": "$(thing)模組化路由器/$有五個$(l:intro/upgrades)升級卡/$欄位。升級卡能以多種方式增強路由器的功能；例如，每插入一張$(l:upgrades/speed)速度升級/$都能讓路由器執行得更快一些，而每張$(l:upgrades/stack)堆疊升級/$則能讓它在每次操作中處理更多物品。"
+    },
+    {
+      "type": "text",
+      "title": "4. 紅石控制",
+      "text": "$(thing)模組化路由器/$ 對紅石輸入的響應方式有一定的靈活性，可透過右上角的按鈕進行控制：$(li)預設：始終執行，無視紅石訊號$(li)僅在沒有/$紅石訊號$(italic)時執行$(li)僅在/$有$(italic)紅石訊號時執行$(li)從不執行$(li)收到紅石脈衝（任何比之前更高的訊號）時執行$(italic)一次/$。"
+    },
+    {
+      "type": "text",
+      "title": "5. 低耗模式",
+      "text": "本著環保的精神，路由器有一個選項，可在空閒一段時間後自動減速。$(p)啟用低耗模式後，如果路由器在過去$(ttcolor)$(t:Adjustable in mod config - 'ecoTimeout')5秒/$內沒有進行任何工作，它就會減速，每$(ttcolor)$(t:Adjustable in mod config - 'lowPowerTickRate')5秒/$才執行一次（無視$(l:upgrades/speed)速度升級/$）。不過，只要它一執行任何工作，就會立即恢復正常執行速度。"
+    },
+    {
+      "type": "text",
+      "title": "低耗模式（續）",
+      "text": "這主要是為繁忙的伺服器設計的，以節省 CPU 週期，但對於任何不常執行、且對物品快速傳輸要求不高的路由器來說，這也是個不錯的選擇（例如在羊農場中，你可能會用一個$(l:modules/vacuum)虛空模組/$來定期收集剪下的羊毛）。"
+    },
+    {
+      "type": "text",
+      "title": "假玩家",
+      "text": "幾個模組（$(l:modules/placer)放置器/$、$(l:modules/breaker)破壞器/$、$(l:modules/activator)執行模組/$）作為$(thing)假玩家/$進行工作。這個假玩家使用放置路由器的玩家的遊戲檔案；在使用 FTB 領地等領地保護模組的多人伺服器上，瞭解這一點很重要。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modularrouters:modular_router"
+    }
+  ]
+}

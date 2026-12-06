@@ -1,0 +1,23 @@
+{
+  "name": "預設形狀卡",
+  "icon": "rftoolsbuilder:shape_card_def",
+  "category": "rftoolsbase:category_rftoolsbuilder_shape_cards",
+  "extra_recipe_mappings": {
+    "rftoolsbuilder:shape_card_def": 1
+  },
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "text",
+      "text": "預設塑形卡片儲存形狀、尺寸、偏移量以及實心或空心模式。在建築機器人中使用它來放置方塊，或在護盾投射儀中定義異形護盾。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsbuilder:shape_card_def"
+    },
+    {
+      "type": "text",
+      "text": "右鍵點選此卡可編輯方塊、球體、圓柱、圓錐、圓環、稜柱、掃描或組合等形狀。潛行使用可幫助你在世界中選取位置。"
+    }
+  ]
+}

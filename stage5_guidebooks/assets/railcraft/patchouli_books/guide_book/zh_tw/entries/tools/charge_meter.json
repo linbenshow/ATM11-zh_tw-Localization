@@ -1,0 +1,11 @@
+{
+  "name": "電錶",
+  "icon": "railcraft:charge_meter",
+  "category": "railcraft:tools",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "電錶是[RC]鐵路的一種工具，用於測量使用或傳輸鐵路電荷的各類機器、電線或軌道中的電荷，包括電力機車、電力供給裝置以及各種電力軌道。它會記錄網路在5秒內的使用情況。"
+    }
+  ]
+}

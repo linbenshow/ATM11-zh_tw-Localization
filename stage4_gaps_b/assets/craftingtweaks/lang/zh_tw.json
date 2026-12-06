@@ -1,0 +1,6 @@
+{
+  "craftingtweaks.configuration.client.vanillaCraftingGuideOffsetX": "原版配方書 X 軸偏移",
+  "craftingtweaks.configuration.client.vanillaCraftingGuideOffsetX.tooltip": "重新定位原版配方書按鈕時，自右側起算的水平偏移。",
+  "craftingtweaks.configuration.client.vanillaCraftingGuideOffsetY": "原版配方書 Y 軸偏移",
+  "craftingtweaks.configuration.client.vanillaCraftingGuideOffsetY.tooltip": "重新定位原版配方書按鈕時，自上方起算的垂直偏移。"
+}

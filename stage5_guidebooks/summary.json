@@ -1,0 +1,121 @@
+{
+  "patchouli_books": {
+    "apotheosis/apoth_chronicle": {
+      "jar_cn_s2twp": 121,
+      "hand_tw": 2
+    },
+    "arsmagicalegacy/arcane_compendium": {
+      "bbsmc_cn_s2twp": 175
+    },
+    "buildinggadgets2/buildinggadgets2book": {
+      "jar_cn_s2twp": 29
+    },
+    "croptopia/guide": {
+      "bbsmc_cn_s2twp": 172
+    },
+    "enderio/guide": {
+      "bbsmc_cn_s2twp": 2
+    },
+    "iceandfire/iceandfire": {
+      "bbsmc_cn_s2twp": 2
+    },
+    "justdirethings/justdirethingsbook": {
+      "jar_cn_s2twp": 164,
+      "hand_tw": 1
+    },
+    "laserio/laseriobook": {
+      "jar_cn_s2twp": 34,
+      "cfpa_cn_s2twp": 6
+    },
+    "livingthings/lexicon": {
+      "bbsmc_cn_s2twp": 41
+    },
+    "mffs/handbook": {
+      "bbsmc_cn_s2twp": 50
+    },
+    "modularrouters/book": {
+      "bbsmc_cn_s2twp": 61
+    },
+    "mysticalagriculture/guide": {
+      "bbsmc_cn_s2twp": 86
+    },
+    "productivebees/guide": {
+      "bbsmc_cn_s2twp": 81
+    },
+    "productivemetalworks/guide": {
+      "bbsmc_cn_s2twp": 15
+    },
+    "productivetrees/guide": {
+      "bbsmc_cn_s2twp": 13
+    },
+    "railcraft/guide_book": {
+      "bbsmc_cn_s2twp": 42
+    },
+    "rftoolsbase/manual": {
+      "bbsmc_cn_s2twp": 94
+    },
+    "silentgear/gears_guide": {
+      "hand_tw": 1
+    }
+  },
+  "guideme_books": {
+    "advanced_ae/ae2guide": {
+      "bbsmc_cn_s2twp": 13
+    },
+    "ae2/ae2guide": {
+      "bbsmc_cn_s2twp": 125,
+      "jar_tw": 1
+    },
+    "ae2netanalyser/ae2guide": {
+      "bbsmc_cn_s2twp": 2
+    },
+    "ae2wtlib/ae2guide": {
+      "bbsmc_cn_s2twp": 7
+    },
+    "appliedflowanalytics/ae2guide": {
+      "bbsmc_cn_s2twp": 1
+    },
+    "deepnullreforged/guides/deepnullreforged/guide": {
+      "bbsmc_cn_s2twp": 27
+    },
+    "energymeter/guides/energymeter/guide": {
+      "bbsmc_cn_s2twp": 2
+    },
+    "extendedae/ae2guide": {
+      "bbsmc_cn_s2twp": 47
+    },
+    "little_big_redstone/guides/little_big_redstone/guide": {
+      "jar_cn_s2twp": 25,
+      "hand_tw": 1
+    },
+    "logisticsnetworks/guides/logisticsnetworks/guide": {
+      "jar_cn_s2twp": 22,
+      "bbsmc_cn_s2twp": 1
+    },
+    "merequester/ae2guide": {
+      "bbsmc_cn_s2twp": 1
+    },
+    "powah/guides/powah/book": {
+      "jar_tw": 28
+    },
+    "trainingdummy/guides/trainingdummy/guide": {
+      "bbsmc_cn_s2twp": 3
+    },
+    "auroral/auroral": {
+      "hand_tw": 30
+    }
+  },
+  "modonomicon_mods": [
+    "modonomicon",
+    "neovitae",
+    "occultism",
+    "theurgy",
+    "witchery"
+  ],
+  "totals": {
+    "patchouli_files": 1192,
+    "guideme_files": 336,
+    "patchouli_errors": 0,
+    "guideme_errors": 0
+  }
+}

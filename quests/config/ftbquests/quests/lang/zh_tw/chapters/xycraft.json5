@@ -1,0 +1,138 @@
+{
+  "quest.69F11A94D44AB5CF.title": "&f亮色Xy晶寶石",
+  "task.4EEF358CAC170CC4.title": "Xy晶寶石",
+  "quest.2278A98DCDF713D7.title": "&l儲罐",
+  "quest.7574A782DCFB87CE.quest_desc": [
+    "奇異果可以用於多種用途，主要用於裝飾和機器。",
+    "",
+    "你需要奇異果來製作機器框架和其他XyCraft機器。它可以在石匠切割臺上與Xy晶寶石一起用於製作裝飾性方塊。"
+  ],
+  "quest.0D01524F249E25D7.title": "&8暗色Xy晶寶石",
+  "quest.43F08B510FC1C06F.quest_desc": [
+    "物品IO讓我們能夠將物品匯入和匯出儲罐。它們可以切換為輸出和輸入模式。"
+  ],
+  "quest.030AC1AF8F735550.quest_desc": [
+    "要將液體匯入儲罐，你需要一些管道。",
+    "",
+    "水瀾泵可以緩慢地自動將水匯入儲罐，而且是免費的！"
+  ],
+  "quest.2B5E14A47062F83C.quest_subtitle": "RLC中的R",
+  "quest.6D0876A402C22067.title": "&6物品儲存與操作",
+  "quest.2C7D62231AD6406A.title": "&b流體儲存與操作",
+  "quest.3F68BA498E877C8C.title": "&a綠色Xy晶寶石",
+  "quest.64D0D69ADB8820DA.title": "&8流體虛空",
+  "quest.355244420EA47546.quest_desc": [
+    "合成機是自動合成器。它會從下方的庫存中取出物品並製作指定的配方。",
+    "",
+    "你可以透過Ctrl點選鎖定配方。它需要將合成的物品透過管道輸出。"
+  ],
+  "quest.355244420EA47546.quest_subtitle": "自動合成器",
+  "task.55DD09212E3DB168.title": "流體管道",
+  "quest.3F68BA498E877C8C.quest_subtitle": "Roy Biv的中間名",
+  "quest.43F08B510FC1C06F.title": "物品IO",
+  "quest.2C7D62231AD6406A.quest_desc": [
+    "XyCraft有一個很棒的流體儲罐多方塊結構！"
+  ],
+  "quest.0D01524F249E25D7.quest_subtitle": "誰關掉了燈光？",
+  "quest.623E6A855B363C8D.quest_subtitle": "固態水，冰？",
+  "quest.1E00DBAACDF4404F.quest_desc": [
+    "收集器是一種非常便宜的吸收漏斗。",
+    "",
+    "它會收集半徑3格內的所有物品，並將其放入下方的庫存或自身中。可以透過紅石關閉它！"
+  ],
+  "quest.643FB1A3ED0EA9EC.quest_desc": [
+    "閥門是儲罐的心臟。這是你用來泵入或透過管道注入流體的地方。"
+  ],
+  "quest.64D0D69ADB8820DA.quest_desc": [
+    "&8流體虛空&r是一個會阻止所有與之相連的水的方塊。",
+    "",
+    "無論是水源方塊還是流動的水，半徑1格內的所有水都會消失。"
+  ],
+  "quest.16B4A00948D1F60D.quest_desc": [
+    "這個任務由&6AllTheMods團隊&r或&2社群貢獻者&r為AllTheMods模組包編寫。",
+    "",
+    "由於所有&6AllTheMods&r模組包均受&e保留所有權利&r許可，此任務不得在未經&6AllTheMods團隊&r明確許可的情況下用於任何非AllTheMods團隊釋出的公共模組包。",
+    "",
+    "此任務被故意隱藏，如果你看到此任務，說明你正在編輯模式。"
+  ],
+  "quest.60B6E48120164587.title": "尚未實裝",
+  "quest.71D133BA3EC6F4FD.quest_desc": [
+    "提取器會“生長”下方的方塊或物品，並將其移動到上方的庫存中。",
+    "",
+    "這可以用於製作多種型別的鵝卵石生成器、紫水晶生成器，甚至龍蛋生成器，以及其他用途！"
+  ],
+  "quest.030AC1AF8F735550.title": "管道",
+  "quest.08E484DD3E751697.quest_subtitle": "RLC中的B",
+  "task.706FA543A6C675D3.title": "保留所有權利",
+  "quest.2AC7BC448C007BDB.quest_desc": [
+    "用鋁強化奇異果，你將獲得機器框架，這是製作機器所必需的。"
+  ],
+  "quest.39E4FC9BA89E44BC.quest_subtitle": "向上！",
+  "quest.643FB1A3ED0EA9EC.title": "閥門",
+  "quest.1A96C595CBA42840.title": "奇異果自動化",
+  "quest.3E970E76372AB094.title": "&2加速種植器",
+  "quest.2C4ECA4F5B1639F4.quest_desc": [
+    "光場看起來不怎麼亮，但它就像一個巨型火把。",
+    "",
+    "怪物不會在它周圍一定範圍內生成。這個範圍大約是32格半徑。"
+  ],
+  "quest.15540271BF17C2E4.quest_desc": [
+    "&l歡迎來到XyCraft！&r",
+    "",
+    "這個模組系列主要圍繞XyCraft：世界和機器！世界模組為我們提供了在採礦時可以找到的寶石。"
+  ],
+  "quest.3E970E76372AB094.quest_desc": [
+    "&2加速種植器&r的工作方式與普通農田類似，但有一些變化。",
+    "",
+    "它會自動澆水，並且比普通農田更快。"
+  ],
+  "quest.1A96C595CBA42840.quest_desc": [
+    "奇異果種子可用於種植奇異果精華，可以製作成奇異果！"
+  ],
+  "quest.643FB1A3ED0EA9EC.quest_subtitle": "流體的進出",
+  "quest.39E4FC9BA89E44BC.quest_desc": [
+    "樁上氣球是早期且受限的創造模式飛行來源。",
+    "",
+    "放置樁後，你會被連線到一個氣球上！雙擊空格鍵開始飛行，但不要飛得太遠。飛得太遠就會脫離並掉落。"
+  ],
+  "quest.69F11A94D44AB5CF.quest_subtitle": "光太強了！",
+  "quest.06B85804163DD18B.quest_desc": [
+    "Soaryn盒子（Soaryn是XyCraft的作者）是XyCraft的箱子。",
+    "",
+    "它不會因為破壞方塊而掉落物品！我想知道它上面的那些方塊是做什麼的？"
+  ],
+  "quest.5E1D4169C083ACEF.title": "&c點火板",
+  "quest.2C4ECA4F5B1639F4.title": "&f光場",
+  "quest.7574A782DCFB87CE.title": "&l&7奇異果",
+  "quest.5E1D4169C083ACEF.quest_desc": [
+    "&c點火板&r在接收到紅石訊號時會在前方生成火焰。",
+    "",
+    "當訊號停止時，火焰會熄滅。"
+  ],
+  "quest.2278A98DCDF713D7.quest_desc": [
+    "現在是時候製作儲罐了！首先你需要建築方塊和至少1個閥門。玻璃和物品IO是可選的。",
+    "",
+    "儲罐必須由建築方塊構成框架。建築方塊是任何不透明、不受重力影響或非自然的泥土或草地。",
+    "",
+    "石塊、木頭或金屬必須構成框架和邊緣。玻璃、閥門和物品IO必須放置在牆壁上，內部必須是空心的。",
+    "",
+    "儲罐最大隻能是13x13x13。完成所有這些後，右鍵點選閥門，它會顯示“已形成”或告訴你問題所在。"
+  ],
+  "quest.623E6A855B363C8D.quest_desc": [
+    "&9水方塊&r就像水一樣，但沒有流動的部分。",
+    "",
+    "可以用它製作鵝卵石生成器，給農田澆水，但你不能用它MLG操作。（魚也會試圖進入它，但仍然會死）。"
+  ],
+  "quest.15540271BF17C2E4.title": "&lXyCraft",
+  "quest.71D133BA3EC6F4FD.quest_subtitle": "岩石（及其他）的種植！",
+  "quest.08E484DD3E751697.title": "&b藍色Xy晶寶石",
+  "quest.43F08B510FC1C06F.quest_subtitle": "物品的進出",
+  "quest.6D0876A402C22067.quest_desc": [
+    "XyCraft有一些物品儲存和操作功能，但不如流體儲存和操作功能多！"
+  ],
+  "quest.4A92237E17ED5F1C.quest_desc": [
+    "虛空容器會將任何庫存變成垃圾桶。把它放在庫存上方，物品就沒了！"
+  ],
+  "quest.623E6A855B363C8D.title": "&9水方塊",
+  "quest.2B5E14A47062F83C.title": "&c紅色Xy晶寶石"
+}

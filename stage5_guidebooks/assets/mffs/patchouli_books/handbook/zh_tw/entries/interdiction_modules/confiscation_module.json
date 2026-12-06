@@ -1,0 +1,33 @@
+{
+  "name": "收繳模組",
+  "icon": "mffs:confiscation_module",
+  "category": "mffs:interdiction_modules",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "mffs:confiscation_module",
+      "link_recipe": true,
+      "text": "$(5)收繳模組$()是$(l:mffs:machines/interdiction_matrix)結界矩陣$()的可選模組，使矩陣能夠自動奪走玩家的物品。當玩家處於結界矩陣的作用範圍內時，它會掃描玩家的物品欄並沒收發現的違禁物品。無論物品是被攜帶、穿戴還是存放在物品欄中，該效果對所有物品均適用。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mffs:confiscation_module",
+      "text": "合成 $(5)收繳模組$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "過濾模式",
+      "text": "$(l:mffs:machines/interdiction_matrix)結界矩陣$()的GUI底部排列的過濾模式設定及對應的9個欄位用於配置模組的行為。過濾模式設定有兩種狀態：禁用（預設）和允許。$(br2)被繳獲的物品會被收集到與$(l:mffs:machines/interdiction_matrix)結界矩陣$()相鄰的容器中。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "禁止",
+      "text": "當切換按鈕顯示為“禁用”時，$(l:mffs:machines/interdiction_matrix)結界矩陣$()會將9個（紅色）欄位視為必須收繳的違禁物品列表。只有這些物品會被沒收，玩家可以保留其餘的物品。如果9個物品欄位全部為空，矩陣將假定必須收繳玩家的所有物品。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "允許",
+      "text": "如果切換按鈕顯示為“允許”，矩陣會將9個（綠色）欄位視為允許玩家保留的物品列表。任何其他物品都會被收繳。當9個欄位全部為空時，$(l:mffs:machines/interdiction_matrix)結界矩陣$()將假定所有物品都是被允許的，不會收繳任何物品。"
+    }
+  ]
+}

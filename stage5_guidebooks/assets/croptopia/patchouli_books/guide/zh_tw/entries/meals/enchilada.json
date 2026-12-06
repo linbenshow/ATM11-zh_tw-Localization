@@ -1,0 +1,12 @@
+{
+  "name": "香辣玉米捲餅",
+  "icon": "croptopia:enchilada",
+  "category": "croptopia:meals",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:enchilada",
+      "text": "香辣玉米捲餅的配方。"
+    }
+  ]
+}

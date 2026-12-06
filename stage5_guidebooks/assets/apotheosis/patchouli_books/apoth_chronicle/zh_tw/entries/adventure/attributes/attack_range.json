@@ -1,0 +1,13 @@
+{
+  "name": "攻擊範圍",
+  "icon": "minecraft:skeleton_skull",
+  "category": "apotheosis:adventure/attributes",
+  "flag": "apotheosis:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "你的$(9)攻擊範圍$()是你可以用近戰武器攻擊目標的最大距離。$(p)通常發現於武器。"
+    }
+  ]
+}

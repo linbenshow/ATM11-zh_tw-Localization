@@ -1,0 +1,13 @@
+{
+  "name": "生命偷取",
+  "icon": "apothic_attributes:textures/mob_effect/bleeding.png",
+  "category": "apotheosis:adventure/attributes",
+  "flag": "apotheosis:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)生命偷取$()是你造成物理傷害的百分比用來直接增加生命值。$(p)一般來說，只有武器提供這個屬性。"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "燃煤發電機",
+  "icon": "rftoolspower:coalgenerator",
+  "category": "rftoolsbase:category_rftoolspower_powergeneration",
+  "extra_recipe_mappings": {
+    "rftoolspower:coalgenerator": 0
+  },
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "text",
+      "text": "燃煤發電機是一種簡單的早期（FE）發電機。放入煤炭或煤炭方塊，它就會將其燃燒轉化為能量，供附近的機器或已連線的線纜使用。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolspower:coalgenerator"
+    },
+    {
+      "type": "text",
+      "text": "它擁有內部快取，因此即使輸出暫時受阻也能持續燃燒。若需長時間無人值守執行，使用煤炭方塊會更加方便。"
+    }
+  ]
+}

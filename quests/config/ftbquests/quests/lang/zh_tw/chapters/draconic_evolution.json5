@@ -1,0 +1,483 @@
+{
+  "quest.4B9FF9E972B0E530.title": "量子能量隧道",
+  "quest.1C8210712349A2E3.title": "基礎傷害模組",
+  "quest.2DB2A4A1182FE0BB.title": "6級",
+  "quest.4AB564420C48579B.quest_desc": [
+    "龍之進化認為沒有必要全身穿著可悲的盔甲，當你可以使用一個帶有內建護盾的胸甲。等一下，它們不是內建的，你需要模組來實現它們...抱歉。"
+  ],
+  "quest.38AD547C36BDF4C4.title": "龍族彈射物精度模組",
+  "quest.36DAFC3FECC67406.quest_desc": [
+    "DE提供的最佳能量電池。"
+  ],
+  "quest.26DF1427AC3966DE.quest_desc": [
+    "歡迎來到龍之進化，一個非常有趣且強大的模組！要開始，你需要挖掘龍礦石以獲得龍塵。它在所有（原版）維度中生成，但最多在終界！"
+  ],
+  "quest.7A4ABFCD12202A91.quest_desc": [
+    "操作潛力是龍之進化的主要能量來源。移動OP的主要方式（不是唯一方式）是透過IO中繼水晶。要將OP實際轉移到物品中，你需要一個能量傳輸。"
+  ],
+  "quest.1D3E2363CFD4C5E0.quest_desc": [
+    "融合合成有等級，由注入器決定。等級按升序排列：龍族（我稱之為基礎以幫助區分）、雙足飛龍、神龍和混沌。注入器需要放置在融合合成核心的左側和右側，距離它幾格遠。它們可以以十字形放置，每側最多5個。要給它們充能，連線到它們的中繼IO水晶會起作用，檢視水晶繫結以瞭解更多。"
+  ],
+  "quest.7B9F5EEC76FDD0D4.title": "神龍傷害模組",
+  "quest.26DF1427AC3966DE.title": "龍之進化",
+  "quest.710C7FEFAA6C0979.quest_desc": [
+    "飛龍劍的升級版。"
+  ],
+  "quest.5021D159A5EC2315.title": "龍族能量模組",
+  "quest.6B0CD6732BE0E819.quest_desc": [
+    "合法的跳躍增強。"
+  ],
+  "quest.3765485408041FC6.quest_desc": [
+    "檢視模組以瞭解如何使用和升級DE物品！鎬子作為6級鎬使用。它們可以挖掘從石頭到不可獲得的任何層級的方塊。挖掘出的物品會自動進入你的揹包。"
+  ],
+  "quest.265D0DB0E8CED73B.title": "神龍彈射物重力抵消模組",
+  "quest.6B8F2E05429C185F.quest_desc": [
+    "擊敗後會掉落經驗、龍之心，最重要的是釋放混沌碎片。觀察閃電擊中的位置，然後在下方挖掘。在那裡你會發現混沌碎片。挖掘它將獲得5個混沌碎片，可以將它們合成成更小的部分！",
+    "{image:atm:textures/questpics/draconic/draconic_shard.png width:150 height:100 align:1}"
+  ],
+  "quest.1A53B6544782442E.title": "雙足飛龍護盾控制模組",
+  "quest.7D159D333B2AC57E.quest_desc": [
+    "5億OP？完成。燃料？完成。2000攝氏度的熱量？完成。只需點選啟用按鈕，祈禱它不會熔燬！",
+    "{image:atm:textures/questpics/draconic/draconic_reactor_on_down.png width:200 height:100 align:1}",
+    "{image:atm:textures/questpics/draconic/draconic_reactor_on_up.png width:150 height:150 align:1}"
+  ],
+  "quest.6DBD81BA83B1D0A5.title": "神龍電容器",
+  "quest.04BF68E4554D69AA.quest_desc": [
+    "最後也是最好的一個，8級！你需要378個覺醒龍錠塊和786個龍錠塊！值得嗎？",
+    "{image:atm:textures/questpics/draconic/draconic_core_8off.png width:100 height:100 align:1}",
+    "{image:atm:textures/questpics/draconic/draconic_core_8on.png width:100 height:100 align:1}"
+  ],
+  "quest.1E41A5071854DEC8.title": "雙足飛龍傷害模組",
+  "quest.3BE3B54B4A681668.title": "混沌斧",
+  "quest.7F757CD6F8C57733.quest_desc": [
+    "能量核心是Minecraft中最強的能量儲存裝置之一，甚至可能是最強的。它從核心開始。這是能量核心多方塊結構的中心和心臟（確保它稍微離地）。當你放置它時，你可以看到它的GUI介面，包括：建造指南、降級、升級和組裝核心。等級決定了核心的大小和功率。建造指南會顯示如何組裝該等級的核心。如果你有所有必要的方塊，可以按下組裝核心按鈕，它會自動完成！"
+  ],
+  "quest.4E27182763DA83DC.quest_desc": [
+    "雙足飛龍胸甲的升級版。"
+  ],
+  "quest.45EE60207C466D6C.quest_desc": [
+    "要進入龍之進化，你需要混沌碎片。混沌碎片在終界的混沌島嶼上，由混沌守衛守護。前往終界時，X/Z座標必須是10k的倍數。10k, 10k / 10k, 20k / 20k, 20k等。"
+  ],
+  "quest.50013DD7370F8EDB.title": "混沌跳躍模組",
+  "task.61CCAD2018478894.title": "啟用",
+  "quest.12469CC0CCFBA1C5.title": "混沌權杖",
+  "quest.7143CE930D08F160.quest_desc": [
+    "區域效果是大多數玩家熟悉的術語。基本上它升級了工具的作用範圍。3x3區域效果的鎬會在3x3區域內挖掘。3x3區域效果的劍會擊殺該區域內所有被擊中的生物。升級越好，範圍越大。不，它不能疊加！"
+  ],
+  "quest.4EFFE300EC781C3E.quest_desc": [
+    "模組對我們的DE物品非常重要。非常重要，沒有它們它們就無法工作！大多數模組是由模組核心或之前的模組製成的。拿著一個物品並按Shift和C開啟模組選單。在那裡你會看到一些插槽和按鈕！插槽是模組實際放置的地方，網格決定了可以放置多少模組。當模組顯示1x1時，它只會佔用1個插槽，而顯示2x2的模組會佔用4個插槽。右邊最下面的按鈕會顯示可以應用於你持有的物品的模組。其餘的只是改變GUI的外觀。"
+  ],
+  "quest.6B0CD6732BE0E819.title": "基礎跳躍模組",
+  "quest.2AA08313F927981E.title": "雙足飛龍速度模組",
+  "quest.4B9FF9E972B0E530.quest_desc": [
+    "顯然，能量連結或隧道越好，它能傳輸的OP就越多，但你可能已經注意到能量連結缺少了一些東西。它不能在維度之間工作！幸運的是，更好的連結可以，只要另一側的區塊被載入。"
+  ],
+  "quest.285656AF1F870AF8.title": "龍族箱子",
+  "quest.01612963DBBAC9A1.title": "混沌胸甲",
+  "quest.715F9F7107374299.title": "飛龍能量中繼水晶",
+  "quest.60C27206F1414DD6.title": "彈射物免疫抵消模組",
+  "quest.4903BDC389C73082.title": "龍族彈射物傷害模組",
+  "quest.295EB6CFEC029AE2.quest_desc": [
+    "在你得到這個之前，你需要一個需要OP的物品：雙足飛龍弓、混沌電容、力量權杖等等。然後你需要在物品中放置一個能量模組，這決定了物品的OP儲存量，這就是物品用來充能的。一旦你有了這個，製作並放置能量轉換器，放入OP，然後將你的物品放入其中！你會知道它在工作，當OP在其中點亮並移動時。"
+  ],
+  "quest.5895B7FA5497BD68.title": "龍族斧",
+  "quest.0000A88BB40B2149.title": "這很困難，你需要做好準備",
+  "quest.421954D7D46FAAD6.title": "能量核心穩定器",
+  "quest.12BDE512C734D19A.title": "基礎（龍族）核心",
+  "quest.2AAE61752728EA8D.quest_desc": [
+    "當你“下落”時，你的挖掘速度會變慢。這包括創造模式飛行，甚至在水中彈跳。幸運的是，你可以使用空氣親和力附魔來抵消這一點！這不是原版附魔，但仍然有用！哦，等等，我本來應該談談模組……一樣！"
+  ],
+  "quest.166D2A191871F80E.quest_desc": [
+    "雙足飛龍鎬的升級版。"
+  ],
+  "quest.35767977FB9E0B1B.title": "2級",
+  "quest.3CB8F5F1D33C8F9F.title": "雙足飛龍大型護盾容量模組",
+  "quest.5BC6CC3C09F512A7.quest_desc": [
+    "反應堆核心是反應堆最重要的部分，也就是核心！將它放置在注入器和穩定器5格或更遠的地方，並右鍵點選它以檢視它的GUI。在這裡你會找到幾個條，一個球，按鈕和插槽。條從左到右：熱量、約束場、能量飽和度和燃料轉換。你已經瞭解了場和能量，你將在下一個任務中瞭解燃料。所以熱量非常重要，因為當預熱時它會升到2000°C才能準備好啟用。確保它不會太高，否則...熔燬！球是核心的影象，目前我有一個bug，核心沒有紋理，所以我無法解釋太多。按鈕會改變GUI的外觀，以啟用或關閉反應堆，併為其充電。",
+    "{image:atm:textures/questpics/draconic/draconic_reactor_off_down.png width:200 height:100 align:1}",
+    "{image:atm:textures/questpics/draconic/draconic_reactor_off_up.png width:150 height:150 align:1}"
+  ],
+  "quest.2DB2A4A1182FE0BB.quest_subtitle": "儲存：356,000,000,000 RF",
+  "quest.54F78C9A945CF0E7.title": "混沌能量模組",
+  "quest.34D3F6D54F5B26C2.quest_desc": [
+    "升級版的鋤，所以就是一位優雅而可愛的女士？"
+  ],
+  "quest.61419D230687CBB5.quest_desc": [
+    "速度是物品在某個方向上的速度。由於我們的箭矢不是來自銀河護衛隊，它基本上只是箭矢的速度。每次升級後，箭矢從你的弓到目標所需的時間會更少。代價是稍微不準確。"
+  ],
+  "quest.5ADFC45B03BAB852.quest_desc": [
+    "這就是龍族核心的作用。"
+  ],
+  "quest.5C2CF51D28F84CBE.quest_desc": [
+    "現在真正的戰鬥開始了，他有兩個血條，都需要降到0才能獲得混沌碎片。不要靠得太近，否則他會用一連串火球攻擊你！{BTW在舊版本中，混沌守衛甚至可以在創造模式下殺死玩家！幸運的是，它現在不能了)",
+    "{image:atm:textures/questpics/draconic/draconic_guardian.png width:150 height:100 align:1}"
+  ],
+  "quest.574E5806D1A98FE5.quest_desc": [
+    "能量模組是最重要的模組，是使用DE物品所必需的。它們的數量決定了物品能儲存和吸收多少OP，檢視能量注入器以瞭解更多關於充電的資訊。能量模組的等級越高，物品能儲存和使用的OP就越多。這很重要，因為當物品升級時，它們每次使用會消耗更多的OP。"
+  ],
+  "quest.16FF2219F110F50A.quest_desc": [
+    "不死效果透過恢復護符實現！當你的心跳降為0時，模組會啟用，給你吸收和再生效果，拯救你的生命。它有冷卻時間，需要使用OP來重新充能。儘量不要在那段時間內死亡！更好的升級意味著更短的冷卻時間。"
+  ],
+  "quest.7C54581562D2EA75.quest_desc": [
+    "速度模組很有趣，它們幾乎適用於所有工具並讓它們更快！劍揮動更快，鎬挖掘更快，斧頭砍伐更快，弓射擊更快，胸甲讓你移動更快。速度模組越好，它們就越快！（順便說一句，這是一個很好的時機來提到大多數屬性是可以疊加的。兩個基礎速度模組將使速度提升20%！）"
+  ],
+  "quest.3B4CEE8A8CE0D6CB.quest_subtitle": "儲存：2,140,000,000,000 RF",
+  "quest.12BDE512C734D19A.quest_desc": [
+    "龍族核心是龍之進化中許多配方的重要材料，尤其是基礎等級的物品。"
+  ],
+  "quest.20D8DA523E900A52.title": "無線能量連結",
+  "quest.37CC51B689CB8A40.title": "雙足飛龍護盾容量模組",
+  "quest.52EA9793A7100E75.title": "混沌不死模組",
+  "quest.4638F21544D6D337.title": "混沌糾纏量子能量隧道",
+  "quest.7A4ABFCD12202A91.title": "什麼是能量，或者我們稱之為OP？",
+  "quest.7496B2380A23FDC6.title": "混沌伐木模組",
+  "quest.74C715F8F24B8BAE.title": "可過濾終界收集模組",
+  "quest.131AA933D59D3017.quest_desc": [
+    "5級需要90個龍錠塊和80個紅石塊，以及4個高階穩定器或36個穩定器。",
+    "{image:atm:textures/questpics/draconic/draconic_core_5off.png width:100 height:100 align:1}",
+    "{image:atm:textures/questpics/draconic/draconic_core_5on.png width:100 height:100 align:1}"
+  ],
+  "quest.295EB6CFEC029AE2.title": "為物品新增OP",
+  "quest.594BBD31461F212D.title": "龍族護盾恢復模組",
+  "quest.763EB5C911D7E78C.title": "混沌級",
+  "quest.0817FD6E45C127E8.quest_desc": [
+    "從技術上講，這是可選的但推薦的！你可以使用更多的塔來更高效地輸入和輸出能量！"
+  ],
+  "quest.79886D63280DBBF3.title": "選擇性焚化模組",
+  "quest.51CF09EC333DB1A3.title": "雙足飛龍等級",
+  "quest.39865681B03CABAA.title": "水下適應模組",
+  "quest.389655CD41C7A691.title": "1級",
+  "quest.74C715F8F24B8BAE.quest_desc": [
+    "同樣的原理，但增加了過濾選項。"
+  ],
+  "quest.6DBD81BA83B1D0A5.quest_desc": [
+    "更多的操作潛力！"
+  ],
+  "quest.39AF9B1A996DA949.quest_desc": [
+    "它就像獄髓劍，但更好而且更酷！"
+  ],
+  "quest.3235FBD9CE21D5EE.title": "雙足飛龍鏟",
+  "quest.5895B7FA5497BD68.quest_desc": [
+    "雙足飛龍斧的升級版。"
+  ],
+  "quest.1830412AB77E9526.quest_desc": [
+    "用像弓這樣原始的東西，你不能指望完美的準確性。如果你使用這些模組，箭更有可能命中目標，而不會偏離軌道。"
+  ],
+  "quest.1F7D147C9AF6A4FC.quest_subtitle": "儲存：9,880,000,000 RF",
+  "quest.1F7D147C9AF6A4FC.title": "4級",
+  "quest.7D7E4C31DFE59E29.quest_desc": [
+    "這些模組僅適用於DE弓，與之前的模組不同。彈射物傷害模組會增加弓射出的箭矢傷害。某些模組會帶來副作用，比如這些模組會略微降低弓的精準度。所有這些模組都可以疊加！"
+  ],
+  "quest.6B8F2E05429C185F.title": "混沌碎片",
+  "quest.1C8210712349A2E3.quest_desc": [
+    "原理很簡單，斧頭和劍可以造成更多傷害。是的，它們可以疊加！"
+  ],
+  "quest.376D154F27A00BCD.title": "雙足飛龍彈射物重力抵消模組",
+  "quest.7081E9BF44EFBCB0.title": "混沌大型護盾容量模組",
+  "quest.3765485408041FC6.title": "雙足飛龍鎬",
+  "quest.3235FBD9CE21D5EE.quest_desc": [
+    "檢視模組以瞭解如何使用和升級DE物品！我知道你們這些玩家真正關心的是雙足飛龍鏟。你不需要再熬夜了，因為現在你知道了，DE鏟可以製作路徑。"
+  ],
+  "quest.7EB97C0DDE60DED4.title": "混沌弓",
+  "quest.7C54581562D2EA75.title": "基礎速度模組",
+  "quest.2D9AF97C03C5AEC7.quest_desc": [
+    "對於5-8級，你需要高階穩定器。什麼是高階穩定器？它是9個穩定器在3x1x3的區域內。製作正確後，它會變成一個圓圈！用製作1個穩定器的相同方式來做。"
+  ],
+  "quest.36F123B2A6B52A01.quest_desc": [
+    "這些可以傳輸更多能量並擁有更多連線。最高階別的能量水晶。"
+  ],
+  "quest.28AF8DD34412CBAA.title": "神龍速度模組",
+  "quest.7EB97C0DDE60DED4.quest_desc": [
+    "龍之進化中最好的弓，還有更多的模組槽！"
+  ],
+  "quest.3CB8F5F1D33C8F9F.quest_desc": [
+    "和之前的任務一樣，只是更多，多得多。"
+  ],
+  "quest.78FBB0C88182040E.quest_desc": [
+    "如果你從1.13版本開始玩Minecraft，這可能會讓你困惑，但你知道弩和穿透。它們有一個附魔，可以讓箭矢穿透多個目標並持續造成傷害。這個模組正是如此！"
+  ],
+  "quest.2D9AF97C03C5AEC7.title": "高階穩定器",
+  "quest.5D87088E8D71DB9B.title": "傳輸OP",
+  "quest.5443E15E226DFC86.quest_desc": [
+    "塔是透過能量核心進出OP的方式。將它們至少靠近核心放置，2個，1個輸入和1個輸出（你可以使用更多）。然後，在它們上面放置玻璃，它們會自動組裝並瞄準最近的能量核心。右鍵點選新形成的球體以更改它們是輸入還是輸出（你會從箭頭和設計上知道）。然後，你可以將水晶連線到它們上，以進出OP！"
+  ],
+  "quest.32EBB3D53AA91E09.quest_desc": [
+    "除非你是個使用夜視紋理包的小作弊者，否則你可能會覺得黑暗有點令人擔憂。幸運的是，DE胸甲中的夜視模組可以幫助克服在黑暗中看不見的恐懼。但不是黑暗中的東西的恐懼……"
+  ],
+  "quest.52C3F61D678B00F5.quest_desc": [
+    "一個混沌鋤，我以前約會過一個。"
+  ],
+  "quest.0252B8F77A038D17.title": "雙足飛龍自動餵食模組",
+  "quest.69986817D58AC8BE.quest_desc": [
+    "穩定器構成了包含場（圍繞反應堆核心的力場）。一旦包含場降為0且反應堆處於開啟狀態，就會開始熔燬。所有4個穩定器需要距離核心5個方塊以上，並且需要圍繞與核心相同的軸才能工作。這些也是從反應堆中排出OP的地方，但不要排出太多！"
+  ],
+  "quest.4B7840F1A8CF1378.title": "融合合成",
+  "quest.75F0405FFAB9C080.quest_desc": [
+    "這將用於最後一級，混沌級。希望你已經完成了解釋如何獲得混沌碎片的任務分支！"
+  ],
+  "quest.574E5806D1A98FE5.title": "基礎能量模組",
+  "quest.4F6A9F1AEFD535F5.title": "龍族大型護盾容量模組",
+  "quest.763EB5C911D7E78C.quest_desc": [
+    "注魔合成的終點，混沌級。一旦到達這裡，你可以製造所有東西，不僅僅是工具，還有反應堆所需的一切。"
+  ],
+  "quest.30F97EB743B0A07F.quest_desc": [
+    "檢視模組以瞭解如何使用和升級DE物品！雙足飛龍斧類似於Minecraft斧在戰鬥更新後的表現。它們可以設計成武器來斬殺敵人，或作為工具來砍伐樹木。"
+  ],
+  "quest.0E487EACA837EA9B.title": "混沌護盾控制模組",
+  "quest.715F9F7107374299.quest_desc": [
+    "飛龍（能量中繼）水晶。與基礎水晶功能相同，但能量更多，連線更多。"
+  ],
+  "quest.75F0405FFAB9C080.title": "混沌核心",
+  "quest.69396F87A09FBD85.quest_desc": [
+    "所有鎬在同一挖掘等級下挖掘，因此升級的唯一目的是更快地挖掘並獲得法杖。"
+  ],
+  "quest.7F757CD6F8C57733.title": "能量核心多方塊結構",
+  "quest.2DB2A4A1182FE0BB.quest_desc": [
+    "6級需要150個龍錠塊和178個紅石塊（別忘了36個穩定器）。",
+    "{image:atm:textures/questpics/draconic/draconic_core_6off.png width:100 height:100 align:1}",
+    "{image:atm:textures/questpics/draconic/draconic_core_6on.png width:100 height:100 align:1}"
+  ],
+  "quest.4AB564420C48579B.title": "雙足飛龍胸甲",
+  "quest.164BBBD98163F64C.title": "雙足飛龍鋤",
+  "quest.43C2B07AB25C708E.quest_desc": [
+    "飛龍弓的升級版。"
+  ],
+  "quest.070F8045CC14B50D.title": "神龍彈射物穿透模組",
+  "quest.22D383BAEF8A2B39.title": "神龍權杖",
+  "quest.120B403D56EE5C79.title": "雙足飛龍能量模組",
+  "quest.6616A62426ED4D15.title": "反應堆能量注入器",
+  "quest.3B4CEE8A8CE0D6CB.quest_desc": [
+    "快到了！7級。210個龍錠和328個紅石塊！",
+    "{image:atm:textures/questpics/draconic/draconic_core_7off.png width:100 height:100 align:1}",
+    "{image:atm:textures/questpics/draconic/draconic_core_7on.png width:100 height:100 align:1}"
+  ],
+  "quest.713D3B3954E58C4A.quest_desc": [
+    "3級需要在其周圍放置26個龍錠塊，完全包裹核心，才能製造。",
+    "{image:atm:textures/questpics/draconic/draconic_core_3off.png width:100 height:100 align:1}",
+    "{image:atm:textures/questpics/draconic/draconic_core_3on.png width:100 height:100 align:1}"
+  ],
+  "quest.2AAE61752728EA8D.title": "挖掘穩定模組",
+  "quest.376D154F27A00BCD.quest_desc": [
+    "物理和DE是怎麼了？重力會隨著時間推移將箭矢拉下。重力補償讓我們不必擔心這一點。"
+  ],
+  "quest.45EE60207C466D6C.title": "他在哪？",
+  "quest.40F34EBE09DA7752.title": "基礎自動餵食模組",
+  "quest.7143CE930D08F160.title": "基礎區域效果模組",
+  "quest.4AAADEC52D16461A.quest_desc": [
+    "基本上就是開啟自動跳躍。我個人喜歡它，但是否使用由你決定！"
+  ],
+  "quest.37241E2E0EFE5B71.title": "尚未實裝",
+  "quest.0AE930BA037DC565.title": "雙足飛龍弓",
+  "quest.30F97EB743B0A07F.title": "雙足飛龍斧",
+  "quest.4CD2ADD3601B8191.title": "雙足飛龍護盾恢復模組",
+  "quest.154D9EA863FD2A32.title": "混沌彈射物穿透模組",
+  "quest.236C936FE3BA8396.title": "混沌飛行模組",
+  "quest.79886D63280DBBF3.quest_desc": [
+    "過濾還不夠？！！你想要銷燬物品？！！你這個怪物！"
+  ],
+  "quest.37CC51B689CB8A40.quest_desc": [
+    "胸甲的作用類似於Meka-Suit。任何本應對你造成的傷害都會被抵消，並轉而從你的護盾中扣除。護盾容量是你能持有的護盾量，充能速度是它充滿的速度，OP將在充能時使用。"
+  ],
+  "quest.46C816844C513D5D.quest_desc": [
+    "飛龍鏟的升級版。"
+  ],
+  "quest.3FD19A001899D8C6.title": "龍族飛行模組",
+  "quest.131AA933D59D3017.title": "5級",
+  "quest.366431661CC43A6E.quest_desc": [
+    "這個任務由&6AllTheMods Staff&r或&2社群貢獻者&r為AllTheMods模組包編寫。",
+    "由於所有&6AllTheMods&r包均受&eAll Rights Reserved&r許可，此任務不得在未經AllTheMods團隊明確許可的情況下用於任何非AllTheMods團隊釋出的公共包中。",
+    "",
+    "",
+    "",
+    "此任務故意隱藏，如果你看到這個，你正在編輯模式。"
+  ],
+  "quest.1A53B6544782442E.quest_desc": [
+    "護盾控制會改變你實際擁有的護盾以及它的再生方式。"
+  ],
+  "quest.40F34EBE09DA7752.quest_desc": [
+    "自動餵食會在你飢餓時自動從揹包中餵你任何食物。但它有最大食物點儲存，每滿一格是2個食物點。所以基礎型只能容納8塊牛排。"
+  ],
+  "quest.52C301DF1776E0D8.title": "混沌彈射物傷害模組",
+  "quest.164BBBD98163F64C.quest_desc": [
+    "檢視模組以瞭解如何使用和升級DE物品！它可以製作農田或拿回你的錢。哦，等等，Minecraft鋤，抱歉我想到的是另一個。"
+  ],
+  "quest.69986817D58AC8BE.title": "反應堆穩定器",
+  "quest.129E09C03E40BA57.quest_desc": [
+    "反應堆以覺醒龍錠作為燃料，不用擔心，它很高效！燃料轉換決定了覺醒龍錠何時會轉化為混沌。它一次只能容納8個方塊，並且只能在反應堆關閉時進行燃料或重新加燃料。SAS模式有助於使這更容易！另外，燃料放入右下角的插槽。"
+  ],
+  "quest.2B6D71DAF72EAFA4.quest_desc": [
+    "電容器作為龍之進化的電池。它們需要能量模組來實際儲存能量，並記住，“越多越好！”。"
+  ],
+  "quest.5BC6CC3C09F512A7.title": "建造反應堆",
+  "quest.5D87088E8D71DB9B.quest_desc": [
+    "IO水晶作為可以相互連線並傳輸能量的方塊。要連結它們，Shift右鍵點選水晶繫結器來設定一個，然後右鍵點選你想連線的任何水晶。當你檢視水晶時，它會顯示輸入來自方塊或輸出到方塊。輸入是你想從中獲取OP的，輸出是你想傳送到的地方。"
+  ],
+  "quest.61419D230687CBB5.title": "雙足飛龍彈射物速度模組",
+  "quest.4E27182763DA83DC.title": "龍族胸甲",
+  "quest.36DAFC3FECC67406.title": "混沌電容",
+  "task.2AE8A0F6A6C2D453.title": "AllTheMods的任務",
+  "quest.35A674E2C6F66673.title": "混沌彈射物精度模組",
+  "quest.052E261F934AB439.title": "混沌鍬",
+  "quest.1830412AB77E9526.title": "雙足飛龍彈射物精度模組",
+  "quest.5443E15E226DFC86.title": "能量透過這些進出",
+  "quest.2E74B5149D4BD0A0.title": "基礎能量中繼水晶",
+  "quest.5E8D527DE9D7DD46.quest_desc": [
+    "在你的胸甲上，你可以滑翔！就像使用鞘翅一樣（但不需要盔甲成本）。我不喜歡稱之為飛行，而是‘優雅地墜落’。"
+  ],
+  "quest.0AE8B51D63327EC3.title": "混沌護盾恢復模組",
+  "quest.43C2B07AB25C708E.title": "龍族弓",
+  "quest.22D383BAEF8A2B39.quest_desc": [
+    "你知道傳奇的斧鎬嗎？是鎬、斧和鏟的組合？這個類似，是劍、鎬和鏟的組合！它能做所有龍族工具能做的事！"
+  ],
+  "quest.389655CD41C7A691.quest_desc": [
+    "1級只需要核心和4個穩定器即可製作。",
+    "{image:atm:textures/questpics/draconic/draconic_core_1off.png width:100 height:100 align:1}",
+    "{image:atm:textures/questpics/draconic/draconic_core_1on.png width:100 height:100 align:1}"
+  ],
+  "quest.10690FDB9E892250.title": "雙足飛龍劍",
+  "quest.5ADFC45B03BAB852.title": "龍族等級",
+  "quest.2E74B5149D4BD0A0.quest_desc": [
+    "基礎（能量中繼）水晶是透過龍之進化移動能量的起點！"
+  ],
+  "quest.32EBB3D53AA91E09.title": "夜視模組",
+  "quest.2A5C5B44E9643A5D.title": "混沌速度模組",
+  "quest.6616A62426ED4D15.quest_desc": [
+    "注入器必須位於所有穩定器的另一側，並且必須與核心共享相同的軸。這就是OP需要被泵入的地方！要啟用並使OP成為能量飽和，需要稍微提高能量飽和度。能量飽和度是儲存的能量和即將產生的能量。"
+  ],
+  "quest.20D8DA523E900A52.quest_desc": [
+    "無線能量連結有助於無線水晶為你的物品充電。模組越多，它能承受的OP越多，效率也越高。"
+  ],
+  "quest.4ABEF61DADBD0640.quest_desc": [
+    "大多數弓是半自動的。你需要拉弓弦，釋放，然後將另一支箭放入弓中，重複這個過程。相反，跳過所有這些步驟，讓弓在完全拉滿時自動發射。只需按住右鍵並觀看它發射！"
+  ],
+  "quest.5E0D78B7B2CF1729.title": "龍族核心",
+  "quest.3FD19A001899D8C6.quest_desc": [
+    "好吧，這個任務提供了滑翔和真正的飛行，更確切地說是創造模式飛行。"
+  ],
+  "quest.731A70C25C2C7281.quest_desc": [
+    "透過此工具獲得的物品將放入你的終界箱中，而不是模組的箱子。"
+  ],
+  "quest.60C27206F1414DD6.quest_desc": [
+    "由於牛頓定律，我們知道每個作用力都有一個相等且相反的反作用力。基本上，當箭矢擊中生物時，生物的力會作用在箭矢上，從而減緩它。除非你有這個模組。它不會讓每個生物都像紙一樣，而是讓每個生物都不存在。箭矢在穿透目標後不會減速。"
+  ],
+  "quest.52C3F61D678B00F5.title": "混沌鋤",
+  "quest.607337D8AA20FA18.quest_desc": [
+    "所有連線到的樹木在被砍伐時都會被連根拔起。"
+  ],
+  "task.6EAC5BBFAA0184BC.title": "準備",
+  "quest.45EE60207C466D6C.quest_subtitle": "尋找混沌島嶼",
+  "quest.1D3E2363CFD4C5E0.title": "基礎等級",
+  "quest.79FC674836B6340E.title": "神龍跳躍模組",
+  "quest.10690FDB9E892250.quest_desc": [
+    "檢視模組以瞭解如何使用和升級DE物品！揮舞它並用它擊打某物。來吧，它是一把劍，我不能再解釋更多了。"
+  ],
+  "quest.01612963DBBAC9A1.quest_desc": [
+    "希望這能保護你。"
+  ],
+  "quest.106D08542AAFA166.quest_desc": [
+    "戰鬥的第一階段是破壞支撐混沌守衛護盾的水晶。在它們被摧毀之前，你無法傷害他。沒有龍族武器，摧毀這些水晶並不容易。混沌守衛的火球可以削弱這個護盾，讓你能夠摧毀它。（是的，他需要向你射擊或擊打水晶）。你會注意到當它容易受到傷害時會產生粒子效果，被擊中時會發出聲音。水晶越接近被摧毀，聲音越深沉，水晶越暗淡。一旦它們被摧毀，你就可以真正傷害他！",
+    "{image:atm:textures/questpics/draconic/draconic_end_crystal.png width:150 height:100 align:1}"
+  ],
+  "quest.106D08542AAFA166.title": "定位並摧毀14個守衛水晶",
+  "quest.5E8D527DE9D7DD46.title": "雙足飛龍飛行模組",
+  "quest.3DF794EBCAA7AE1A.title": "龍族伐木模組",
+  "quest.69396F87A09FBD85.title": "混沌鎬",
+  "quest.131AA933D59D3017.quest_subtitle": "儲存：59,300,000,000 RF",
+  "quest.36F123B2A6B52A01.title": "龍族能量中繼水晶",
+  "quest.04695DA1BD3BF1B2.title": "混沌傷害模組",
+  "quest.16FF2219F110F50A.title": "雙足飛龍不死模組",
+  "quest.713D3B3954E58C4A.title": "3級",
+  "quest.655BE42CD5BB9D82.title": "龍族範圍模組",
+  "quest.5E0D78B7B2CF1729.quest_desc": [
+    "我知道這是飛龍等級，為什麼這裡有一個龍族物品？為了達到龍族等級，你需要龍族注入器。為了獲得龍族注入器，你需要龍族核心。現在你知道為什麼它們在這裡了？"
+  ],
+  "quest.607337D8AA20FA18.title": "雙足飛龍伐木模組",
+  "quest.4EFFE300EC781C3E.title": "模組！",
+  "quest.76064465104B1C28.title": "神龍護盾容量模組",
+  "quest.6601ACCDDF6CA5FF.title": "啟動加速",
+  "quest.421954D7D46FAAD6.quest_desc": [
+    "能量核心穩定器...穩定？核心。對於前4級核心，你只需要4個穩定器。你也可以透過穩定器訪問核心的GUI。如果它們離核心太近或放在錯誤的位置，它會告訴你這是錯誤的。"
+  ],
+  "quest.4B7840F1A8CF1378.quest_desc": [
+    "融合合成是大多數（至少是有趣的物品）的製作方式。要開始，你需要一個融合合成核心，將其放置在地面上方大約一格。核心是配方可以從JEI自動放置的地方，中間物品放的位置，以及最終物品放置的地方。它需要將注入器放在離它幾格遠的地方，朝向核心的兩側。檢視下一個任務以瞭解更多關於這些的內容。注入器還需要能量，這將在水晶繫結任務中更詳細地解釋。"
+  ],
+  "quest.529123A789D790E3.title": "雙足飛龍跳躍模組",
+  "task.1EFD3D7C04F9682A.title": "AllTheMods的任務",
+  "quest.2158A566C2F54AA9.title": "神龍護盾控制模組",
+  "quest.46C816844C513D5D.title": "龍族鏟",
+  "quest.04BF68E4554D69AA.quest_subtitle": "儲存：近乎無限",
+  "quest.35767977FB9E0B1B.quest_subtitle": "儲存：273,000,000 RF",
+  "quest.41BD497108CA109F.title": "覺醒龍錠",
+  "quest.1F7D147C9AF6A4FC.quest_desc": [
+    "4級不同。首先，它需要26個紅石塊包圍核心。然後在紅石塊上方需要56個龍錠塊。",
+    "{image:atm:textures/questpics/draconic/draconic_core_4off.png width:100 height:100 align:1}",
+    "{image:atm:textures/questpics/draconic/draconic_core_4on.png width:100 height:100 align:1}"
+  ],
+  "quest.0000A88BB40B2149.quest_desc": [
+    "在你前往混沌島之前，我建議做好準備，他看起來像終界龍，但這個要困難得多。你最好使用龍族武器或造成大量傷害的工具，這樣會更容易。他還會造成大量傷害，推薦使用優質盔甲，如Unobtainium或Meka-Suit。再生、吸收和抗性效果將有助於你生存。別擔心，如果你還沒準備好，隨時可以回來另選一天再戰。"
+  ],
+  "quest.7D159D333B2AC57E.title": "啟用反應堆",
+  "quest.7D159D333B2AC57E.quest_subtitle": "現在我們祈禱並希望……",
+  "quest.713D3B3954E58C4A.quest_subtitle": "儲存：1,640,000,000 RF",
+  "quest.7D7E4C31DFE59E29.title": "飛龍彈射物傷害模組",
+  "quest.3BE3B54B4A681668.quest_desc": [
+    "這取決於你，你喜歡像卡車一樣傷害敵人但速度更慢？還是寧願像普通人一樣使用劍。"
+  ],
+  "quest.052E261F934AB439.quest_desc": [
+    "也可以製作路徑！"
+  ],
+  "quest.04BF68E4554D69AA.title": "8級",
+  "quest.39865681B03CABAA.quest_desc": [
+    "水有點粘稠，或者至少比空氣更稠密。因此水下挖掘會更慢。你可以使用水中呼吸附魔，或者使用這個模組。你的選擇！"
+  ],
+  "quest.542AD6FD1927C3E6.title": "龍族不死模組",
+  "quest.5BC6CC3C09F512A7.quest_subtitle": "無限能量",
+  "quest.166D2A191871F80E.title": "神龍鎬",
+  "quest.39AF9B1A996DA949.title": "混沌劍",
+  "quest.129E09C03E40BA57.title": "我們反應堆的燃料",
+  "quest.0499A372F55D04C8.title": "神龍彈射物速度模組",
+  "quest.4CD2ADD3601B8191.quest_desc": [
+    "想要你的護盾在你快死時回來？那麼，你需要恢復模組。模組越多，恢復速度越快。"
+  ],
+  "quest.285656AF1F870AF8.quest_desc": [
+    "基礎等級的2個融合之一，但不要低估龍族箱子。它比雙倍箱子的空間更大，它可以冶煉和合成物品，最重要的是它可以改變顏色！這絕對是任何模組中我最喜歡的箱子！"
+  ],
+  "quest.3B4CEE8A8CE0D6CB.title": "7級",
+  "quest.78FBB0C88182040E.title": "飛龍彈射物穿透模組",
+  "quest.0AE930BA037DC565.quest_desc": [
+    "檢視模組以瞭解如何使用和升級DE物品！像普通弓一樣透過射箭來使用。每次射擊都會從弓本身消耗一定量的能量，所以是的，你至少需要能量模組。"
+  ],
+  "quest.51CF09EC333DB1A3.quest_desc": [
+    "為了在龍之進化融合合成中升級，配方所需的注入器必須至少是該等級或更高。例如，如果你想製作雙足飛龍斧，你需要至少6個雙足飛龍注入器，每側3個。別擔心，合成核心保持不變！"
+  ],
+  "quest.33D2901594655A77.title": "混沌範圍模組",
+  "quest.5E671F1F370DDE43.title": "龍族自動餵食模組",
+  "quest.0817FD6E45C127E8.title": "更多塔（可選）",
+  "quest.10E4ADA1D0063EB7.title": "混沌彈射物速度模組",
+  "quest.389655CD41C7A691.quest_subtitle": "儲存：45,500,000 RF",
+  "quest.2B6D71DAF72EAFA4.title": "雙足飛龍電容",
+  "quest.7F757CD6F8C57733.quest_subtitle": "龍之能量儲存",
+  "quest.5C2CF51D28F84CBE.title": "擊殺混沌守衛",
+  "quest.4A3A5684302C8627.title": "混沌護盾容量模組",
+  "quest.41BD497108CA109F.quest_desc": [
+    "覺醒龍錠來自將方塊融合合成。方塊可以分解成9個錠。這些是龍之進化中第二重要的錠，對於飛龍和龍族等級非常重要。"
+  ],
+  "quest.6601ACCDDF6CA5FF.quest_desc": [
+    "反應堆只能儲存10億OP，雖然這可能看起來是一個很大的數字，但很快就會用完。當能量飽和度達到100%時，它會大幅增加熱量，可能導致熔燬。它需要5億OP來啟用，一個通量門將有助於限制進出的OP量。（BTW 1 RF = 1 OP）它們需要紅石來啟用，可以用於新增OP和取出OP。你需要能量輸出來防止熔燬，嘗試將它放入能量核心！"
+  ],
+  "quest.731A70C25C2C7281.title": "終界收集模組",
+  "quest.710C7FEFAA6C0979.title": "神龍劍",
+  "quest.35767977FB9E0B1B.quest_desc": [
+    "2級需要6個龍錠塊，每個核心兩側各1個。然後，顯然需要製作4個穩定器。",
+    "{image:atm:textures/questpics/draconic/draconic_core_2off.png width:100 height:100 align:1}",
+    "{image:atm:textures/questpics/draconic/draconic_core_2on.png width:100 height:100 align:1}"
+  ],
+  "quest.165030137EF59299.title": "雙足飛龍範圍模組",
+  "quest.4ABEF61DADBD0640.title": "自動發射模組",
+  "quest.12469CC0CCFBA1C5.quest_desc": [
+    "最好的劍加上最快的鎬加上鏟子？？？？你還想要什麼！"
+  ],
+  "quest.4AAADEC52D16461A.title": "躍步模組",
+  "quest.7EB1C1AE52A0027F.title": "混沌彈射物重力抵消模組",
+  "quest.34D3F6D54F5B26C2.title": "神龍鋤"
+}

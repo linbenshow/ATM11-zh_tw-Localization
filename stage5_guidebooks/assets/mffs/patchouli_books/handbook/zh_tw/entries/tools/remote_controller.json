@@ -1,0 +1,28 @@
+{
+  "name": "遠端控制器",
+  "icon": "mffs:remote_controller",
+  "category": "mffs:tools",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "mffs:remote_controller",
+      "link_recipe": true,
+      "text": "$(5)遠端控制器$()是一件站在遠端配置技術前沿的非凡裝置。它不僅僅是簡單地開啟或關閉 MFFS 機器，還能讓你直接訪問機器的實際 GUI。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mffs:remote_controller",
+      "text": "合成$(5)遠端控制器$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "操作",
+      "text": "啟用後，遙控器會與其被設定控制的機器建立雙向物質流。這樣，玩家不僅可以訪問該機器的所有配置選項，還能新增和移除其中的物品——就像親身站在機器旁一樣。$(5)遠端控制器$()無需充電；它直接使用相同頻率從附近的MFFS機器汲取能量。因此，如果可用的$(l:mffs:getting_started/fortron)力場子$()不足，遙控器將無法工作。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "用法",
+      "text": "$(li)開啟要控制的 MFFS 機器的 GUI，將控制器放入其頻率槽中以設定控制器的頻率。$(li)Shift+右鍵點選目標機器，將遠端控制器與之連線。控制器將顯示已連線機器的名稱和座標。$(li)離開機器後，右鍵點選遠端控制器即可訪問該機器的 GUI。"
+    }
+  ]
+}

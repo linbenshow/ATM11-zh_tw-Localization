@@ -1,0 +1,16 @@
+{
+  "name": "藥水罐",
+  "sortnum": 20,
+  "category": "justdirethings:items",
+  "icon": "justdirethings:potion_canister",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "右鍵點選藥水罐可開啟其介面，其中會接受藥水瓶。放入的藥水會裝入罐內的儲罐。$(br2)可以把藥水罐放到弓中，該弓發射出的箭矢便會攜帶藥水效果。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "弓若要使用藥水罐，其上應預先加裝相應的升級。$(br2)藥水罐也應放入弓設定介面中相應的欄位。"
+    }
+  ]
+}

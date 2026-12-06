@@ -1,0 +1,15 @@
+{
+  "laserbridges.deimosconfig.title": "雷射橋樑與門設定",
+  "laserbridges.deimosconfig.max_length": "最大紅石訊號強度下的橋樑長度",
+  "laserbridges.deimosconfig.blocks_cut_through_by_lasers": "可被雷射取代的方塊",
+  "block.laserbridges.laser_source_block": "雷射發射源",
+  "item.laserbridges.laser_source_block": "雷射發射源",
+  "block.laserbridges.laser_fence_source_block": "雷射柵欄發射源",
+  "item.laserbridges.laser_fence_source_block": "雷射柵欄發射源",
+  "block.laserbridges.laser_source_fullblock": "雷射發射源方塊",
+  "item.laserbridges.laser_source_fullblock": "雷射發射源方塊",
+  "block.laserbridges.laser_fence_source_fullblock": "雷射柵欄發射源方塊",
+  "item.laserbridges.laser_fence_source_fullblock": "雷射柵欄發射源方塊",
+  "block.laserbridges.laser_block_powered": "雷射方塊",
+  "block.laserbridges.laser_fence_powered": "雷射方塊"
+}

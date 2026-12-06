@@ -1,0 +1,7 @@
+{
+  "name": "移動者",
+  "description": "用於建造和控制移動載具的方塊",
+  "parent": "rftoolsbase:category_rftoolsbuilder",
+  "icon": "rftoolsbuilder:mover_controller",
+  "sortnum": 50
+}

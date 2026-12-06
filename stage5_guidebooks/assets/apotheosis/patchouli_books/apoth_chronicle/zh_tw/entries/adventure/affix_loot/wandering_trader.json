@@ -1,0 +1,25 @@
+{
+  "name": "流浪商人",
+  "icon": "minecraft:emerald",
+  "category": "apotheosis:adventure/affix_loot",
+  "flag": "apotheosis:adventure",
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "你是否曾經遇過那些突然出現在自家草坪上的可疑商人？$(p)他們被稱為$(9)流浪商人$()。$(p)通常情況下，他們賣的都是一些毫無用處的垃圾。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "然而，神化（Apotheosis）為他們的交易列表新增了大量新商品，讓他們變得真正值得交易。$(p)這些商品包含$(9)烽火台$()與$(9)不死圖騰$()，以及隨機的$(9)詞綴物品$()，價格為綠寶石加上對應的修復材料。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "在$(9)頂點（Summit）$()與$(9)巔峰（Pinnacle）$()世界階級中，流浪商人還可能販售強力的預設裝備。其中大多數需要同時安裝神化附魔或神化生怪磚模組。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "神化模組也讓流浪商人更常出現、停留時間縮短，並允許他們在地下生成（可在設定檔中調整）。"
+    }
+  ]
+}

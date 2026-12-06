@@ -1,0 +1,18 @@
+{
+  "name": "反轉模組",
+  "icon": "mffs:inverter_module",
+  "category": "mffs:projector_modules",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "mffs:inverter_module",
+      "link_recipe": true,
+      "text": "將 $(5)反轉模組$()放入 $(l:mffs:machines/projector)力場投射器$()的矩陣欄位中，可以將投射出的形狀內外翻轉，從而生成一個實心的力場區域。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mffs:inverter_module",
+      "text": "合成 $(5)反轉模組$()。"
+    }
+  ]
+}

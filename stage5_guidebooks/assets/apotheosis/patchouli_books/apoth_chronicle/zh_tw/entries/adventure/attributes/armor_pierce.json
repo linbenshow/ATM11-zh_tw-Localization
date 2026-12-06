@@ -1,0 +1,13 @@
+{
+  "name": "盔甲穿透",
+  "icon": "apothic_attributes:textures/mob_effect/sundering.png",
+  "category": "apotheosis:adventure/attributes",
+  "flag": "apotheosis:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)盔甲穿透$()允許你在攻擊時無視目標一定數量的護甲值。$(p)額外盔甲穿透會導致目標的護甲值變為負值。"
+    }
+  ]
+}

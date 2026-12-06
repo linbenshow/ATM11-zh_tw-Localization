@@ -1,0 +1,18 @@
+{
+  "name": "圓頂模組",
+  "icon": "mffs:dome_module",
+  "category": "mffs:projector_modules",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "mffs:dome_module",
+      "link_recipe": true,
+      "text": "將 $(5)圓頂模組$()放入 $(l:mffs:machines/projector)力場投射器$()的矩陣插槽中，即可切斷投射器 Y 座標以下的所有投射方塊，形成圓頂形狀。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mffs:dome_module",
+      "text": "合成 $(5)圓頂模組$()。"
+    }
+  ]
+}

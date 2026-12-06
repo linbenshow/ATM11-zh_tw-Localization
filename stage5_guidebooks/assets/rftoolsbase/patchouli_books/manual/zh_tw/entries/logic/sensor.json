@@ -1,0 +1,14 @@
+{
+  "name": "感測器",
+  "icon": "rftoolsutility:sensor",
+  "category": "rftoolsbase:category_rftoolsutility_logic",
+  "extra_recipe_mappings": {
+    "rftoolsutility:sensor": 0
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "感測器可以直接檢測其輸入前方（1格、3格或5格）的各種事物。它可以探測方塊被放置、作物生長等級、實體數量等等。"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "鯊魚",
+  "icon": "livingthings:shark_spawn_egg",
+  "category": "livingthings:hostile_mobs_category",
+  "pages": [
+    {
+      "type": "text",
+      "text": "一種快速的水生生物，會追捕玩家！$(br2)$(bold)生命值：$()11顆心$(br)$(bold)攻擊傷害：$()3顆心$(br2)$(bold)掉落物：$()$(li)0-3個鯊魚利齒$(li)1-2條生鱈魚"
+    },
+    {
+      "type": "entity",
+      "entity": "livingthings:shark",
+      "rotate": false,
+      "scale": 0.5,
+      "default_rotation": 45,
+      "text": "可以在所有$(bold)海洋$()生態域中找到。"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "name": "強化",
+  "icon": "apotheosis:augmenting_table",
+  "category": "apotheosis:adventure/affix_loot",
+  "flag": "apotheosis:adventure",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)強化臺$()是一個遊戲後期合成站，用於強化物品的單個詞綴。$(p)透過它，你可以升級或重新整理單個詞綴，而其餘部分保持不變。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apotheosis:augmenting_table",
+      "text": "製作強化臺需要透過兩個$(9)神鑄珍珠$()匯聚一個$(9)地獄之星$()的能量，並使用$(9)附魔臺$()作為基礎。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "輸入格",
+      "text": "強化臺有兩個輸入格。$(p)上面一格放置你想強化的物品，該物品必須是詞綴物品。$(p)通常情況下，你應該只強化至少$(#ED7014)神話$()稀有度的物品，儘管你也可以考慮強化$(#BB00BB)史詩$()稀有度的物品。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apotheosis:sigil_of_enhancement",
+      "title": "輸入格",
+      "text": "下面一格放置$(9)強化符石$()，用於強化的燃料物品。$(p)最後，你需要從下拉選單中選擇所需的詞綴。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "升級",
+      "text": "可以在強化臺中執行的第一個操作是升級詞綴。$(p)這需要花費兩個$(9)強化符石$()，並將當前詞綴的內部強度提升25%。$(p)每個詞綴提供的提升程度各不相同。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "重新整理",
+      "text": "強化臺的第二個操作是重新整理詞綴。$(p)這需要花費一個$(9)強化符石$()並將所選詞綴替換為同一型別的另一個詞綴。$(p)替代選項將顯示在左側。"
+    }
+  ]
+}

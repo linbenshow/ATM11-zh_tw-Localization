@@ -1,0 +1,18 @@
+{
+  "name": "紅石訊號發信器",
+  "icon": "rftoolsutility:redstone_transmitter",
+  "category": "rftoolsbase:category_rftoolsutility_logic",
+  "extra_recipe_mappings": {
+    "rftoolsutility:redstone_transmitter": 0
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "當此方塊接收到紅石訊號時，會在特定頻道上無線傳送紅石訊號。請與紅石訊號接收器方塊配合使用。放置此方塊後會建立一個頻道。你也可以右鍵點選另一個傳送器或接收器，將此傳送器連線到現有頻道。"
+    },
+    {
+      "type": "text",
+      "text": "使用$(l:rftoolsbase:logic/redstone_receiver)紅石訊號接收器$(/l)來接收紅石訊號。$(br2)透過此方塊的 GUI，你可以為該頻道命名，以便更容易識別"
+    }
+  ]
+}

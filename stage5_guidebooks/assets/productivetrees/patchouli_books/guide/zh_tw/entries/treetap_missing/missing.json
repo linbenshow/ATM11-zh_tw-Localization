@@ -1,0 +1,14 @@
+{
+  "name": "木龍頭是最好的澆注口",
+  "icon": "minecraft:barrier",
+  "category": "productivetrees:treetap_missing",
+  "flag": "!mod:treetap",
+  "pages": [
+    {
+      "type": "patchouli:link",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/treetap",
+      "link_text": "點選進行校準",
+      "text": "你沒有安裝木龍頭 :sadge:"
+    }
+  ]
+}

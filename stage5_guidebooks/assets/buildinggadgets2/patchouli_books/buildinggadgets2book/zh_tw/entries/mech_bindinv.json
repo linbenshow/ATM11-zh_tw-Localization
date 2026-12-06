@@ -1,0 +1,34 @@
+{
+  "name": "繫結至儲存容器",
+  "sortnum": 1,
+  "category": "buildinggadgets2:mechanics",
+  "icon": "buildinggadgets2:textures/book/icons/bind_inventory.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "        繫結至儲存容器可以使工具遠端訪問指定容器，用以建造材料的獲取與存放。在工具的設定選單中啟用“繫結至儲存容器”，然後按住Shift並右鍵點選一個箱子或其他儲存容器。$(br2)        容器周圍出現藍色輪廓則說明繫結成功。如果需要解除繫結，按住Shift並右鍵點選一個非儲存容器方塊 (例如泥土)即可解除繫結。"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "繫結示例",
+      "images": [
+        "buildinggadgets2:textures/book/images/bindinv.png"
+      ],
+      "border": true,
+      "text": "將工具與箱子繫結！"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "        目前工具還支援與應用能源2 (Applied Energistics 2)的無線訪問點進行繫結。$(br2)        無需安裝無線訊號增幅器，工具的範圍不受限制，請盡情使用！"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "繫結示例",
+      "images": [
+        "buildinggadgets2:textures/book/images/bindinv_ae.png"
+      ],
+      "border": true,
+      "text": "將工具與無線訪問點繫結！"
+    }
+  ]
+}

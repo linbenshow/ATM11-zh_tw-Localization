@@ -1,0 +1,27 @@
+{
+  "name": "入門指南",
+  "icon": "minecraft:writable_book",
+  "category": "productivetrees:guide",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "flag": "mod:productivebees",
+      "text": "將一棵樹種在另一棵樹旁邊，並讓附近有蜜蜂，坐等收益。$(br)蜂箱可以被模擬，範圍升級每級可將工作區域擴大2格。基礎範圍為4格。$(br2)請注意，本模組尚處於測試階段，功能尚未完善。$(br)特別是樹木的生長特性（成長後的外觀）仍在開發中。"
+    },
+    {
+      "type": "patchouli:text",
+      "flag": "!mod:productivebees",
+      "text": "將一棵樹種在另一棵樹旁邊，並讓附近有蜜蜂，坐等收益。$(br)你也可以收集樹葉，將其放入花粉篩中提取花粉。對樹葉使用花粉球可使其授粉，從而獲得新的樹種。$(br2)請注意，本模組尚處於測試階段，功能尚未完善。$(br1)特別是樹木的生長特性（成長後的外觀）仍在開發中。"
+    },
+    {
+      "type": "patchouli:text",
+      "flag": "!mod:productivebees",
+      "text": "如果使用蜜蜂，你需要確保想要繁殖的兩棵樹的樹葉位於蜂巢/蜂箱4格範圍內，並且蜜蜂附近有花朵。蜜蜂每次從花朵返回蜂巢都會嘗試對附近的樹葉進行一次授粉。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:spyglass",
+      "text": "你可以使用單筒望遠鏡來更好地發現哪些樹葉已被授粉。"
+    }
+  ]
+}

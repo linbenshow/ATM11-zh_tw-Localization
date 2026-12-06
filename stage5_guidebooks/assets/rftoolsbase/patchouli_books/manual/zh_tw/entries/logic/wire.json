@@ -1,0 +1,19 @@
+{
+  "name": "電線",
+  "icon": "rftoolsutility:wire",
+  "category": "rftoolsbase:category_rftoolsutility_logic",
+  "extra_recipe_mappings": {
+    "rftoolsutility:wire": 0
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)導線$()只是將$(thing)輸入訊號$()傳輸到$(thing)輸出$()。簡單直接，且無卡頓。不過它只能直線傳輸。$(br2)好處是，與所有其他使用$(l:rftoolsbase:basics/machine_bases)機器基座$()製作的方塊一樣，它可以放置在牆壁或天花板上。"
+    },
+    {
+      "type": "crafting",
+      "heading": "電線",
+      "recipe": "rftoolsutility:wire"
+    }
+  ]
+}

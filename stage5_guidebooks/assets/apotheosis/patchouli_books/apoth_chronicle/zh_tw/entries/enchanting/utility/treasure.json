@@ -1,0 +1,19 @@
+{
+  "name": "寶藏型魔咒",
+  "icon": "apothic_enchanting:treasure_shelf",
+  "category": "apotheosis:enchanting/utility",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "寶藏型魔咒是一種特殊魔咒，通常無法在附魔臺中找到。$(p)不過，這可以用$(9)奧術寶藏深暗書架$()來彌補。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apothic_enchanting:treasure_shelf",
+      "title": "奧術寶藏深暗書架",
+      "text": "將此書架放置在有效欄位會在附魔時出現寶藏型魔咒。$(p)請注意，大多數$(4)詛咒$()都是寶藏型魔咒。"
+    }
+  ]
+}

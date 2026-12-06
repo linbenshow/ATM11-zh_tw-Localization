@@ -1,0 +1,18 @@
+{
+  "name": "紅石蜜蜂",
+  "icon": "minecraft:redstone",
+  "read_by_default": true,
+  "category": "productivebees:bees_hive",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "紅石蜜蜂",
+      "text": "由$(l:bees/wild/glowing)發光蜜蜂$(/l)與$(l:bees/solitary/chocolate_mining)巧克力開採蜜蜂$(/l)繁殖而來。",
+      "anchor": "redstone"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "productivebees:configurable_bee{type:'productivebees:redstone'}"
+    }
+  ]
+}

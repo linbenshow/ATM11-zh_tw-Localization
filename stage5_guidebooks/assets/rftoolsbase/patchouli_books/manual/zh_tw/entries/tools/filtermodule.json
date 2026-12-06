@@ -1,0 +1,18 @@
+{
+  "name": "過濾器模組",
+  "icon": "rftoolsbase:filter_module",
+  "category": "rftoolsbase:category_tools",
+  "extra_recipe_mappings": {
+    "rftoolsbase:filter_module": 0
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "儲存過濾模組是一種非常通用的物品，可用於為機器設定物品的白名單或黑名單。多種機器都支援該模組（建築機器人、模組化儲存器、合成器等）$(br2)支援方塊、物品和標籤。你可以設定黑名單或白名單，還可以要求匹配 NBT 和耐久損傷。"
+    },
+    {
+      "type": "text",
+      "text": "$(5)潛行右鍵點選$()容器（如箱子），可將該容器中的所有物品/方塊新增到過濾器中。$(br)$(5)潛行右鍵點選$()世界中的方塊，可將該方塊新增到過濾器中。$(br2)在過濾模組的 GUI 中，你還可以新增標籤，或將方塊/物品轉換為對應的標籤。"
+    }
+  ]
+}

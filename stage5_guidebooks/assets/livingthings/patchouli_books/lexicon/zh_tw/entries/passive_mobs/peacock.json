@@ -1,0 +1,20 @@
+{
+  "name": "孔雀",
+  "icon": "livingthings:peacock_spawn_egg",
+  "category": "livingthings:passive_mobs_category",
+  "pages": [
+    {
+      "type": "text",
+      "text": "孔雀是一種大型野雞，以其美麗的彩色羽毛而聞名。$(br2)$(bold)生命值：$()4顆心$(br2)$(bold)繁殖食物：$()$(li)小麥"
+    },
+    {
+      "type": "entity",
+      "entity": "livingthings:peacock",
+      "rotate": false,
+      "scale": 0.8,
+      "default_rotation": 40,
+      "offset": 0.2,
+      "text": "可以在$(bold)熱帶草原$()和$(bold)叢林$()中找到。"
+    }
+  ]
+}

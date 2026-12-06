@@ -1,0 +1,16 @@
+{
+  "name": "鴕鳥巢",
+  "icon": "livingthings:ostrich_nest",
+  "category": "livingthings:item_category",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(br)$(bold)獲取：$()$(br)如果不用絲綢之觸工具挖掘，鳥巢會散架，你只會得到幾根木棍。"
+    },
+    {
+      "type": "spotlight",
+      "item": "livingthings:ostrich_nest",
+      "text": "$(br)$(bold)用法：$()$(br)可以被放置$(br)鴕鳥可能會在裡面產下一枚蛋"
+    }
+  ]
+}

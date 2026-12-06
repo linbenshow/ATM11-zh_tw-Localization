@@ -1,0 +1,12 @@
+{
+  "name": "研缽和研棒",
+  "icon": "croptopia:mortar_and_pestle",
+  "category": "croptopia:utensils",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:mortar_and_pestle",
+      "text": "研缽的配方。"
+    }
+  ]
+}

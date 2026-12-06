@@ -1,0 +1,30 @@
+{
+  "name": "高階",
+  "icon": "rftoolsbuilder:red_shield_template_block",
+  "category": "rftoolsbase:category_rftoolsbuilder_shield",
+  "extra_recipe_mappings": {
+    "rftoolsbuilder:blue_shield_template_block": 0,
+    "rftoolsbuilder:red_shield_template_block": 0,
+    "rftoolsbuilder:green_shield_template_block": 0,
+    "rftoolsbuilder:yellow_shield_template_block": 0
+  },
+  "sortnum": 20,
+  "pages": [
+    {
+      "type": "text",
+      "text": "護盾投射儀可以利用附近的模板方塊，或透過在GUI中插入的塑形卡片來生成護盾。塑形護盾會忽略模板方塊。"
+    },
+    {
+      "type": "text",
+      "text": "可見性模式有隱形、盾牌、透明、實體和擬箱怪。擬箱怪模式會使用插入擬箱怪欄位中的方塊作為護盾的紋理。"
+    },
+    {
+      "type": "text",
+      "text": "過濾器決定對實體做什麼：放行、阻擋、傷害，或者既阻擋又傷害。過濾器型別包括所有、被動生物、敵對生物、物品和玩家。"
+    },
+    {
+      "type": "text",
+      "text": "過濾器的順序很重要。將具體規則移動到寬泛規則之上，這樣指定的玩家或物品規則會在通用的 All 規則之前被處理。"
+    }
+  ]
+}

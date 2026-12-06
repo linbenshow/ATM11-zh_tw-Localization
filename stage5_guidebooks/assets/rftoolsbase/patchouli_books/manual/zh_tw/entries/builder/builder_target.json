@@ -1,0 +1,20 @@
+{
+  "name": "目標",
+  "icon": "minecraft:compass",
+  "category": "rftoolsbase:category_rftoolsbuilder_builder",
+  "sortnum": 20,
+  "pages": [
+    {
+      "type": "text",
+      "text": "控制建築機作用的目標區域有幾種方法。"
+    },
+    {
+      "type": "text",
+      "text": "你可以直接在塑形卡片中輸入尺寸和偏移。$(br2)偏移始終是相對於建築機的。偏移量為 0,0,0 時，區域將以建築機為中心放置。"
+    },
+    {
+      "type": "text",
+      "text": "你也可以潛行右鍵點選建築機來開始區域選擇，或者在塑形卡片中設定尺寸，並使用 GUI 中的錨點按鈕來控制偏移。"
+    }
+  ]
+}

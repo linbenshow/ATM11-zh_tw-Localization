@@ -1,0 +1,12 @@
+{
+  "name": "墨西哥油條",
+  "icon": "croptopia:churros",
+  "category": "croptopia:desserts",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:churros",
+      "text": "吉拿棒的配方。"
+    }
+  ]
+}

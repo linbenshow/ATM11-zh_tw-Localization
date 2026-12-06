@@ -1,0 +1,35 @@
+{
+  "name": "安全升級",
+  "category": "modularrouters:upgrades",
+  "icon": "modularrouters:security_upgrade",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(thing)安全升級/$具有多項重要功能，詳情見以下頁面。"
+    },
+    {
+      "type": "text",
+      "title": "保護",
+      "text": "安裝了安全升級的路由器$(italic)只能/$被該升級白名單中的玩家開啟。該升級無法阻止路由器被破壞；但由於升級和模組會留在被破壞的路由器中，玩家無法透過破壞路由器來竊取模組/升級或重新配置路由器。如果你想防止路由器被破壞，可以考慮其他模組的方塊保護功能。"
+    },
+    {
+      "type": "text",
+      "title": "啟用模組攻擊模式",
+      "text": "當 $(l:modules/activator)執行模組/$ 處於 $(thing)攻擊模式/$ 時，它將忽略安裝在路由器中的安全升級所白名單的玩家。如果你的路由器中裝有高傷害武器，這通常是個好主意，可以避免痛苦 & 煎熬……"
+    },
+    {
+      "type": "spotlight",
+      "item": "modularrouters:override_card",
+      "anchor": "override",
+      "text": "$(li)有一種無法合成的物品，名為$(thing)安全覆蓋卡/$——可以在創造模式下獲得，或透過 JEI 等方式刷取。持有此卡的玩家（任意一隻手持卡即可）不受任何安全升級的影響，可以訪問任何路由器。"
+    },
+    {
+      "type": "text",
+      "text": "你可以透過$(thing)右鍵點選/$其他玩家，將他們新增到安全升級的白名單中（需在主手持有該升級）。$(p)你可以透過$(thing)潛行右鍵點選/$其他玩家，將他們從安全升級中移除。$(p)每個安全升級最多可新增 6 名額外玩家（包括建立者共 7 人），但如有需要，你可以在路由器中安裝多個安全升級。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modularrouters:security_upgrade"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "item.aquaculture.largemouth_bass": "大口黑鱸",
+  "item.aquaculture.largemouth_bass_bucket": "大口黑鱸桶",
+  "entity.aquaculture.largemouth_bass": "大口黑鱸",
+  "tag.item.aquaculture.fish_mount": "魚類展示架",
+  "tag.item.aquaculture.hook": "魚鉤",
+  "tag.item.aquaculture.tackle_box_green": "釣具箱綠色染料",
+  "tag.item.aquaculture.turtle_edible": "海龜可食用",
+  "tag.item.c.ingots.neptunium": "海王錠",
+  "tag.item.c.nuggets.neptunium": "海王粒",
+  "tag.item.c.storage_blocks.neptunium": "海王方塊",
+  "tag.item.c.tools.knife": "小刀"
+}

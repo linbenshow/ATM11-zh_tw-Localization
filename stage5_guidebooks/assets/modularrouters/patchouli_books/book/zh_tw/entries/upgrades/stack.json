@@ -1,0 +1,19 @@
+{
+  "name": "堆疊升級",
+  "category": "modularrouters:upgrades",
+  "icon": "modularrouters:stack_upgrade",
+  "pages": [
+    {
+      "type": "text",
+      "text": "路由器中的模組每次只處理單個物品：例如$(l:modules/sender_1)傳送模組/$在路由器的每個工作刻中只會從路由器的緩衝區傳送一個物品，無論緩衝區中有多少物品。"
+    },
+    {
+      "type": "text",
+      "text": "透過在路由器中新增堆疊升級，可以提高這一數值。每個堆疊升級使每個拓展模組可處理的物品數量翻倍，最高可達 64 或物品本身的堆疊上限（例如 $(item)終界珍珠/$ 為 16）。$(p)因此，一個路由器中可安裝的有效堆疊升級數量最多為 6 個。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modularrouters:stack_upgrade"
+    }
+  ]
+}

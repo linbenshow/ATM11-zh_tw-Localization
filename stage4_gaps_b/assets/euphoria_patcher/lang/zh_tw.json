@@ -1,0 +1,6 @@
+{
+  "euphoria_patcher.shader_error.failed": "光影包編譯失敗！請將錯誤回報給光影開發者。%s",
+  "euphoria_patcher.shader_error.copy": "複製資訊",
+  "euphoria_patcher.shader_error.report": "請於此處回報給光影開發者：%s",
+  "euphoria_patcher.shader_error.report.link": "於 Discord 回報"
+}

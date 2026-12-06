@@ -1,0 +1,158 @@
+{
+  "quest.18C0EF38430C3E67.quest_subtitle": "數字時代",
+  "quest.4A5A143A79809BB6.title": "電氣時代",
+  "quest.3B9D9CB589DB2003.quest_subtitle": "這會很有幫助",
+  "quest.162807D14C173CB4.quest_subtitle": "你抱著我旋轉不止...",
+  "quest.5B50AC47957F0CD7.quest_subtitle": "鷹鳴聲聲",
+  "task.12433760FD40CB3A.title": "仔細閱讀",
+  "quest.3CE72DAF431269CD.quest_desc": [
+    "&#D6AC2F電磁偏振器&r能夠將放入其中的材料磁化。"
+  ],
+  "quest.103728F2BAD5AE84.title": "高階元件",
+  "quest.744E620B7DEBB483.quest_subtitle": "冰冰涼",
+  "quest.54CE9493B63620C4.quest_subtitle": "液體燃料 -> 電力",
+  "quest.4E7B1B16C7CDA84C.quest_subtitle": "與蒸汽合一無異",
+  "quest.1351D0594F1E6551.title": "電路元件",
+  "quest.413F338DB07BA88C.quest_subtitle": "與蒸汽時代無異",
+  "quest.401A3FD6A3511870.title": "邏輯閘",
+  "quest.1351D0594F1E6551.quest_desc": [
+    "這些&#55EDA4基礎元件&r將引領我們邁入加工領域的下一次突破。"
+  ],
+  "quest.32D585D9F73CD9FD.quest_desc": [
+    "&#EDDF55電力高爐&r允許你熔鍊多種不同的資源。配方需要使用結構中安裝的&#B8ED55特定線圈&r。"
+  ],
+  "quest.374C06B3999BB0D3.quest_desc": [
+    "將&#C2C78B鐵&r、&#EDB2EA鉻&r、&#BEC9A3鎳&r和&7錳&r混合，可以得到&#ADF0EE不鏽鋼粉&r。"
+  ],
+  "quest.256C3DBA392B4236.quest_desc": [
+    "電解錳和鉻的酸性溶液將得到它們的粉末，可用於未來的配方。"
+  ],
+  "quest.7EDBE88A2CFAB353.quest_subtitle": "你會需要很多",
+  "quest.548274CC00E67EC4.quest_desc": [
+    "傳輸電力很簡單，只需在&#F5B027發電機&r和&#3CC1FA機器&r之間連線電纜。低壓電纜最多可傳輸&#EEFA3C256 EU/t&r。"
+  ],
+  "quest.604C003EE6B1CC6B.quest_subtitle": "與蒸汽合一無異",
+  "quest.4A5A143A79809BB6.quest_subtitle": "電池合金",
+  "quest.1A84DF4478D55C41.quest_subtitle": "與蒸汽合一無異",
+  "quest.5D404ED40C6C2690.quest_subtitle": "輸入更多電力",
+  "quest.7FE5864E59D7B827.quest_subtitle": "基礎構建塊",
+  "quest.22AD9DF2BCC04575.quest_subtitle": "創造能量",
+  "quest.256C3DBA392B4236.quest_subtitle": "9小堆粉合為1份粉末",
+  "quest.5A62260FB3850092.quest_desc": [
+    "混合&e硫磺&r、&#6ACDE6氧&r和&9水&r可以得到&#D3D955硫酸&r。這將用於處理&7錳粉&r。"
+  ],
+  "quest.6256612D46C88C0C.title": "低壓-中壓變壓器",
+  "quest.1745124F83D033B9.title": "基礎元件",
+  "quest.6256612D46C88C0C.quest_desc": [
+    "&#723CFA變壓器&r可將一種電壓範圍的電力轉換為另一種。",
+    "",
+    "&#EBC471低壓&r轉&#DDE548中壓&r &#723CFA變壓器&r：將&#EBC471低壓&r電力轉換為&#DDE548中壓&r電力，有5個輸入口和1個輸出口。",
+    "",
+    "&#DDE548中壓&r轉&#EBC471低壓&r &#723CFA變壓器&r：將&#DDE548中壓&r電力轉換為&#EBC471低壓&r電力，有1個輸入口和5個輸出口。"
+  ],
+  "quest.1E0EF28175A7424F.quest_desc": [
+    "既然你已經能生產蒸汽，何不利用它來發電呢？只需放置一臺&#6363DB渦輪機&r，輸入&7蒸汽&r，即可輸出&#DBDB63電力&r。"
+  ],
+  "quest.3B9D9CB589DB2003.quest_desc": [
+    "&#71EBB4&n現代工業化&r的機器運作方式與其他模組不同。所有機器都有一個&#E5EB71效率倍率&r，當機器持續生產同一配方時，這個倍率會上升。&#E5EB71效率&r提高機器的&#E5EB71速度&r。更換配方時&#E5EB71效率&r會重置。",
+    "",
+    "建議你為每個配方使用專用機器被動生產元件。這是模組預期的玩法。升級會讓系統變得更好。這一點將在未來介紹。",
+    "",
+    "{image:atm:textures/questpics/modernindustrialization/prod_line.png width:100 height:100 align:center}",
+    "",
+    "{@pagebreak}",
+    "本模組的所有機器都接受FE作為能源。&c16 FE&r可轉換為&#E1EB591 EU&r的能量。"
+  ],
+  "quest.5B50AC47957F0CD7.quest_desc": [
+    "&7石油鑽機&r會為你鑽取&#7A7A7A頁岩油&r和&#918686原油&r。"
+  ],
+  "quest.05C630D81FA89FB9.title": "尚未實裝",
+  "quest.1E0EF28175A7424F.quest_subtitle": "蒸汽 -> 電力",
+  "quest.162807D14C173CB4.quest_desc": [
+    "&#5599ED離心機&r證實了我們的理論：如果將某種物質高速旋轉，就會從中分離出新物質。它有很多用途，但你主要需要它來處理&#F2AAE5鉻&r和&#AD3497獨居石&r。"
+  ],
+  "task.1FE598387B609AE5.title": "電力傳輸",
+  "quest.08C870DC50CA49FC.title": "&#5C5C5C原油處理",
+  "quest.76660075F254597E.quest_desc": [
+    "&#F5B758進階升級&r每個可為最大使用量增加&#EDE02F16 EU/t&r。"
+  ],
+  "quest.55BB4005BB4CA316.title": "獨居石處理",
+  "quest.744E620B7DEBB483.quest_desc": [
+    "&#27CFF5真空冷卻機&r將用於冷卻&#E6AD1E熱錠&r或特定流體，以提高你已生產物品的產出比例。"
+  ],
+  "quest.54CE9493B63620C4.quest_desc": [
+    "&#AC59EB柴油發電機&r可將多種液體燃料轉化為電力。早期最容易獲得的是&7雜酚油&r和&8合成油&r。"
+  ],
+  "quest.5AA8D2A1F3618615.quest_subtitle": "傳輸電力",
+  "quest.401B559649C54C5C.quest_desc": [
+    "混合&#92CCF0氫&r和&#519BC9氯&r可以得到&#4FB373鹽酸&r。這將用於處理&#F2A0E1鉻粉&r。"
+  ],
+  "quest.1F3E18129B871C49.quest_subtitle": "與蒸汽合一無異",
+  "quest.6A25ED4059E224D2.quest_subtitle": "鎖定配方",
+  "quest.2EF0C033C540A7B1.title": "紅寶石處理",
+  "quest.0903F0D8642449B7.quest_desc": [
+    "從&6類比電路&r升級後，我們現在可以處理超過2位元的資訊。這為一些新機器開啟了新的可能性。"
+  ],
+  "quest.6A25ED4059E224D2.quest_desc": [
+    "&#ED5585蒸餾室&r用於蒸餾特定流體，以獲得更適合我們使用的更好產物。",
+    "",
+    "如果單一輸入會產生多種輸出，你必須鎖定配方以獲得所需產物。首先在GUI中點選鎖定圖示，然後點選箭頭，再在所需配方上點選&7'+'&r圖示。"
+  ],
+  "quest.0A9ADDE68342B987.quest_desc": [
+    "製作&#43DEC2聚乙烯&r的化學鏈條如下：",
+    "",
+    "&8原油&r -> &#D2CD2D硫酸輕燃油&r -> &#DBD658輕燃油&r -> &#E2DF78蒸汽裂解輕燃油&r -> &#44D1DB乙烯&r -> &#43DEC2聚乙烯&r。"
+  ],
+  "quest.08C870DC50CA49FC.quest_desc": [
+    "&#5C5C5C原油&r本身對我們用途不大，但經過蒸餾廠處理後，我們就能得到可用於多種用途的產品。",
+    "",
+    "我們可以用它生產&#C4C241硫酸重燃油&r、&#CECC5F硫酸輕燃油&r和&#D9D782硫酸石腦油&r。"
+  ],
+  "quest.0C94D76B87E49FFD.title": "鐵處理",
+  "quest.408EBED932656006.title": "摻雜矽",
+  "quest.408EBED932656006.quest_desc": [
+    "使用摻雜的&7矽&r能獲得比使用基礎&7矽&r好得多的產出。"
+  ],
+  "quest.72FFD9E471242D68.quest_desc": [
+    "不鏽鋼的熔鍊溫度高於普通熔爐。我們必須使用之前建造的電力高爐。"
+  ],
+  "quest.532BCAB3FBF91B1D.quest_desc": [
+    "&#44DB9C升級&r使機器能夠進入&#4467DB超頻&r狀態，進一步提升機器的最大速度。",
+    "",
+    "一臺機器最多可插入一組任何等級的升級卡。&#CEDB44基礎升級&r每個可為機器容量增加&#F7F448+2EU/t&r。"
+  ],
+  "quest.7FE5864E59D7B827.quest_desc": [
+    "&#6784EB機器框架&r控制可輸入機器的能量上限。隨著你向機器新增升級，你將需要更高等級的&#6784EB框架&r來接受更多能量。&#6784EB框架&r的等級也影響可連線的電纜等級。"
+  ],
+  "quest.6256612D46C88C0C.quest_subtitle": "\"自由是所有有知覺生物的權利\"",
+  "quest.4A5A143A79809BB6.quest_desc": [
+    "啊，你終於做到了。歡迎來到電氣時代，這真正是你冒險的開始。",
+    "",
+    "首先，我們需要電池合金...來製作電池，我知道這很驚人。"
+  ],
+  "quest.1B4CD5AC8F6C3307.quest_desc": [
+    "&#4497DB超頻模組&r即使在當前未執行配方時也能保持機器的效率。作為交換，它會將機器鎖定為該配方專用。"
+  ],
+  "quest.6647A9652EFDDCDF.quest_desc": [
+    "要冷卻&#ADF0EE熱不鏽鋼錠&r，只需將其放入&#56E3DF真空冷卻機&r中，即可轉變為可用的&#ADF0EE不鏽鋼錠&r。"
+  ],
+  "quest.7E3B19796870C2B1.quest_desc": [
+    "&#9955ED化學反應釜&r將是你未來最有用的機器之一。它將用於製造多種化學品。"
+  ],
+  "quest.3A03852E282DAA4D.quest_desc": [
+    "&#ED8055電解機&r能夠爆發式地提供足夠能量，使材料分解為更基礎的資源。"
+  ],
+  "quest.6E7DF4AF86A036EC.title": "頁岩油處理",
+  "task.1489DD401D237541.title": "電力",
+  "quest.548274CC00E67EC4.title": "低壓電纜",
+  "quest.1F21B578FAF4CCAC.quest_subtitle": "與蒸汽合一無異",
+  "quest.7EDBE88A2CFAB353.quest_desc": [
+    "&#562FD6裝配器&r用於製造大量元件和機器。它們能夠以自動化方式進行合成工作。",
+    "它們還提供了一些你已經使用過的配方的&a更便宜&r變體。"
+  ],
+  "quest.66D4256F79D5B30B.quest_subtitle": "與蒸汽合一無異",
+  "quest.401A3FD6A3511870.quest_subtitle": "芝麻開門",
+  "quest.22AD9DF2BCC04575.title": "發電",
+  "quest.548274CC00E67EC4.quest_subtitle": "電纜限制",
+  "quest.068128395837AF4F.quest_subtitle": "與蒸汽合一無異"
+}

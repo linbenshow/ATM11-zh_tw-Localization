@@ -1,0 +1,27 @@
+{
+  "name": "模式",
+  "sortnum": 1,
+  "category": "laserio:mechanics",
+  "icon": "laserio:textures/gui/buttons/modestocker.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "模式決定卡的行為。下面的內容描述目前可用的模式。$(br2)每種卡（物品/流體/能量）都支援以下 3 種模式，以物品卡為例。$(br2)紅石卡支援的是一套不同的模式。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "laserio:card_item{channel:0b,exact:0b,inv:{Items:[],Size:2},itemextractamt:1b,itemextractspeed:20,mode:0b,priority:0s,regulate:0b,roundRobin:0,sneaky:-1b}",
+      "text": "輸入模式卡是抽取模式卡的有效目標。$(br2)儲存模式卡會試圖從輸入模式卡拉取。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "laserio:card_item{channel:0b,exact:0b,inv:{Items:[],Size:2},itemextractamt:1b,itemextractspeed:20,mode:1b,priority:0s,regulate:0b,roundRobin:0,sneaky:-1b}",
+      "text": "抽取模式卡試圖從相鄰的方塊提取物件。以物品為例，物品會從箱子被抽取併傳送到一個輸入卡。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "laserio:card_item{channel:0b,exact:0b,inv:{Items:[],Size:2},itemextractamt:1b,itemextractspeed:20,mode:2b,priority:0s,regulate:0b,roundRobin:0,sneaky:-1b}",
+      "text": "儲存模式卡試圖尋找它們過濾器中設定的物品，並從網路中其他輸入模式節點拉取物品。$(br2)儲存模式卡需要過濾器才能起效。"
+    }
+  ]
+}

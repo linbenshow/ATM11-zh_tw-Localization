@@ -1,0 +1,11 @@
+{
+  "name": "鳴笛調諧器",
+  "icon": "railcraft:whistle_tuner",
+  "category": "railcraft:tools",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "為你的機車尋找完美的哨子音調？這個工具可以幫你做到。只需用它來破壞機車即可。"
+    }
+  ]
+}

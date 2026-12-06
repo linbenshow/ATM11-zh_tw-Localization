@@ -1,0 +1,41 @@
+{
+  "name": "經驗儲存器",
+  "sortnum": 3,
+  "category": "justdirethings:machines",
+  "icon": "justdirethings:experienceholder",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "經驗儲存器物如其名——它能裝經驗！$(br2)介面中會顯示當前已儲存的等級（綠色數字）和未存滿 1 級的經驗（綠色經驗條）。點選“+”和“-”按鈕會在你和機器間轉移 1 級。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "按住 Shift 點選可轉移 10 級，按住 Ctrl 則可轉移你身上的所有經驗！$(br2)這臺機器有一個看似奇怪的作用區域設定，此作用區域有兩個用途。其一是自動化分配周圍玩家的經驗等級。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "“-”按鈕左側的數字用於設定區域內玩家預期應擁有的經驗量。然後可用紅石控制按鈕決定調整的時機，預設為“脈衝訊號”，也可換為一直觸發。機器還會根據“速度（刻）”來決定調整的頻率。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "儲存器會按需給予玩家或從玩家處取走經驗，以讓其經驗等級變為目標等級；當然這需要機器記憶體有足量的經驗！$(br2)“僅限所有者”按鈕可確保受操作的物件只會是一開始放下方塊的玩家。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "回到基地時，可以用這臺機器自動儲存經驗，設定目標為 0 即可。也可在附魔臺前令經驗等級維持在 30 級！之後每次附魔完畢，儲存器都會補足你的經驗，讓你再次回到 30 級！"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "此外，機器還有一個“收集經驗”按鈕，啟用後其會自動搜尋，收集，儲存區域內的經驗球。此特性不受紅石控制，而只受此按鈕按下與否控制。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "此機器也是一個流體儲罐，每 1 點經驗可轉換為 20mB 的經驗流體，可以手持鐵桶或$(l:justdirethings:item_fluid_canister)流體罐$(/l)互動。$(br2)也可使用管道或 LaserIO 等手段取出或送入流體。$(br2)破壞方塊時，其會保留其中經驗。要換位置時不必擔心！"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "經驗儲存器",
+      "recipe": "justdirethings:experienceholder"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "反生成模組",
+  "icon": "mffs:anti_spawn_module",
+  "category": "mffs:interdiction_modules",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "mffs:anti_spawn_module",
+      "link_recipe": true,
+      "text": "$(5)反生成模組$()是$(l:mffs:machines/interdiction_matrix)結界矩陣$()的可選模組。安裝此模組後，矩陣將阻止敵對或友好的實體在其作用區域內生成。如果玩家持有生怪蛋，只要站在矩陣作用範圍之外，就能將實體生成到受保護的區域內。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mffs:anti_spawn_module",
+      "text": "合成 $(5)反生成模組$()。"
+    }
+  ]
+}

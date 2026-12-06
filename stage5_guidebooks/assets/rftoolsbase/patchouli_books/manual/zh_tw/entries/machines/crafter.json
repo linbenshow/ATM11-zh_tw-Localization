@@ -1,0 +1,20 @@
+{
+  "name": "合成器",
+  "icon": "rftoolsutility:crafter3",
+  "category": "rftoolsbase:category_rftoolsutility_machines",
+  "extra_recipe_mappings": {
+    "rftoolsutility:crafter1": 0,
+    "rftoolsutility:crafter2": 0,
+    "rftoolsutility:crafter3": 0
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "合成器可用於自動合成方塊和物品。最高階的版本最多支援8種不同的配方$(br2)共有26個輸入槽（用於放置材料）和4個輸出槽"
+    },
+    {
+      "type": "text",
+      "text": "可以按R鍵$(l)記住$()欄位中的內容。這樣輸入或輸出槽就只能存放該特定物品。按F鍵可再次忘記$(br2)$(5)注魔$()這臺機器可以降低能耗$(br2)合成機支援$(l:rftoolsbase:tools/filtermodule)儲存過濾模組$(/l)"
+    }
+  ]
+}

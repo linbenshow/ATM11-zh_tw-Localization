@@ -1,0 +1,15 @@
+{
+  "name": "構建器",
+  "icon": "rftoolsbuilder:composer",
+  "category": "rftoolsbase:category_rftoolsbuilder_projector",
+  "extra_recipe_mappings": {
+    "rftoolsbuilder:composer": 0
+  },
+  "sortnum": 30,
+  "pages": [
+    {
+      "type": "text",
+      "text": "構建器可以將多張塑形卡片組合成一張。$(br2)每個輸入形狀都可以進行新增、減去或相交操作，讓你能用更簡單的卡片構建出更復雜的形狀。"
+    }
+  ]
+}

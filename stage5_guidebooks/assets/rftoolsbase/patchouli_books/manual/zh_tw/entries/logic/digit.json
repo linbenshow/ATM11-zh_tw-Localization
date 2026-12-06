@@ -1,0 +1,19 @@
+{
+  "name": "數字",
+  "icon": "rftoolsutility:digit",
+  "category": "rftoolsbase:category_rftoolsutility_logic",
+  "extra_recipe_mappings": {
+    "rftoolsutility:digit": 0
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "這個方塊僅用於顯示一個0到F（十六進位制）的數字，對應輸入訊號的強度。"
+    },
+    {
+      "type": "crafting",
+      "heading": "數字",
+      "recipe": "rftoolsutility:digit"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "投擲器模組",
+  "category": "modularrouters:modules",
+  "icon": "modularrouters:dropper_module",
+  "pages": [
+    {
+      "type": "text",
+      "text": "此模組會嘗試從路由器的快取器中取出一個物品，以物品實體的形式丟棄到世界中。丟棄位置在模組$(l:intro/modules#direction)配置的方向/$上與路由器相鄰的位置。與原版$(item)投擲器/$會給物品附加令人煩躁的隨機速度不同，該物品實體將以零速度被放置。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modularrouters:dropper_module"
+    }
+  ]
+}

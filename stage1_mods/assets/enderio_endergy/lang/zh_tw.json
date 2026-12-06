@@ -1,0 +1,14 @@
+{
+  "conduit.enderio_endergy.copper_energy": "銅能量導管",
+  "conduit.enderio_endergy.crude_energy": "粗鋼能量導管",
+  "conduit.enderio_endergy.crystalline_energy": "晶化合金能量導管",
+  "conduit.enderio_endergy.gold_energy": "金能量導管",
+  "conduit.enderio_endergy.iron_energy": "鐵能量導管",
+  "conduit.enderio_endergy.melodic_energy": "旋律合金能量導管",
+  "conduit.enderio_endergy.stellar_energy": "恆星合金能量導管",
+  "item.enderio_endergy.crystalline_capacitor": "晶化電容",
+  "item.enderio_endergy.grainy_capacitor": "基岩粉電容",
+  "item.enderio_endergy.melodic_capacitor": "旋律電容",
+  "item.enderio_endergy.stellar_capacitor": "恆星電容",
+  "item.enderio_endergy.totemic_capacitor": "不死圖騰電容"
+}

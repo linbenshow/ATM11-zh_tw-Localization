@@ -1,0 +1,16 @@
+{
+  "name": "FTB過濾系統",
+  "category": "modularrouters:filters",
+  "icon": "ftbfiltersystem:smart_filter",
+  "flag": "|mod:ftbfiltersystem",
+  "pages": [
+    {
+      "type": "text",
+      "text": "FTB過濾系統（FTB Filter System）是一款強大的模組，允許透過直觀的圖形介面以有趣的方式組合多種型別的過濾條件。如果安裝了FFS（你正在閱讀本頁，說明已經安裝了！），來自該模組的$(item)智慧過濾器/$物品可以放入模組的過濾器欄位中，並會正確地過濾物品。"
+    },
+    {
+      "type": "text",
+      "text": "限制：FFS智慧過濾器無法像模組化路由器的過濾器那樣在安裝狀態下進行配置；你需要將過濾物品放在物品欄中才能重新配置它。"
+    }
+  ]
+}

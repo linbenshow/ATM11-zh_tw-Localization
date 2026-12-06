@@ -1,0 +1,6 @@
+{
+  "button.keybindspurger.purge": "清除此類別中的所有按鍵繫結",
+  "button.keybindspurger.purge_all": "清除所有按鍵繫結",
+  "button.keybindspurger.purge_non_vanilla": "清除所有非原版按鍵繫結",
+  "button.keybindspurger.reset": "重置該類別中的所有按鍵繫結"
+}

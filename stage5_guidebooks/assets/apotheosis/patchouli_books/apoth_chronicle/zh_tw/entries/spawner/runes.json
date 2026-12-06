@@ -1,0 +1,135 @@
+{
+  "name": "生怪磚符文",
+  "icon": "apotheosis:spawner_rune",
+  "category": "apotheosis:spawner/spawner",
+  "flag": "apotheosis:spawner",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "在閱讀完$(l:apotheosis:spawner/stats)生怪磚屬性$()後，你可能想知道該如何修改它們。$(p)這時就要用到$(9)生怪磚符文$()了。手持符文並對$(9)生怪磚$()點擊右鍵即可套用效果。$(p)每種符文及其效果都可以在 JEI 中查看生怪磚的用途得知。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "apotheosis:spawner_chain",
+      "title": "生怪磚鎖鏈",
+      "text": "符文是由$(9)生怪磚鎖鏈$()鍛造而成的，當生怪磚被爆炸摧毀時就會掉落鎖鏈。$(p)初次爆炸會引發連鎖反應，幾秒後它會徹底引爆，在地面散落大量對應怪物與許多鎖鏈。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apotheosis:spawner_rune",
+      "title": "空白符文",
+      "text": "取得一些鎖鏈後，你首先需要合成空白的$(9)生怪磚符文$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "升級符文",
+      "text": "共有四種核心升級符文，分別對應庇護所（Haven）以上的四個世界階級。$(p)這些符文會同時修改核心屬性：最小／最大生成延遲、生成數量、最大實體數以及啟動範圍。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "拓荒者符文",
+      "recipe": "apotheosis:frontier_spawner_upgrade_rune",
+      "text": "每個階級的符文皆是以該階級的$(9)稀有度材料$()圍繞合成而成。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "旅人符文",
+      "recipe": "apotheosis:ascent_spawner_upgrade_rune",
+      "text": "核心屬性的提升幅度會隨著符文階級而增強。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "登山者符文",
+      "recipe": "apotheosis:summit_spawner_upgrade_rune",
+      "text": "較高階的符文需要$(9)灌注生怪磚符文$()與更稀有的材料。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "雷鳴符文",
+      "recipe": "apotheosis:pinnacle_spawner_upgrade_rune",
+      "text": "最終階符文將打造出勢不可擋的生怪引擎。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "屬性符文",
+      "text": "要修改其他（非核心）屬性，需要使用該屬性專用的符文。每項屬性皆對應一種符文，造價取決於效果的強弱。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "生成半徑",
+      "recipe": "apotheosis:spawn_range_spawner_rune",
+      "text": "此符文可改變生怪磚的生成範圍。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "紅石控制",
+      "recipe": "apotheosis:redstone_control_spawner_rune",
+      "text": "此符文賦予生怪磚紅石控制能力。沒有紅石訊號時生怪磚不會運作。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "永恆暮色",
+      "recipe": "apotheosis:ignore_light_spawner_rune",
+      "text": "此符文會使生怪過程無視亮度等級。$(p)黑暗怪物可以在光亮處生成，反之亦然。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "安靜！",
+      "recipe": "apotheosis:silent_spawner_rune",
+      "text": "此符文會讓生成的怪物完全不會發出聲音。$(p)沒有受傷音效、沒有環境音效，鴉雀無聲。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "青春之泉",
+      "recipe": "apotheosis:youthful_spawner_rune",
+      "text": "此符文會讓生成的怪物保持幼年形態。$(p)前提是該生物具有幼年形態；若無則不會有任何變化。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "烈焰焚身！",
+      "recipe": "apotheosis:burning_spawner_rune",
+      "text": "此符文會讓生成的怪物處於著火狀態。$(p)當然，這對免疫火焰的怪物無效。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "apotheosis:infused_spawner_rune",
+      "title": "灌注符文",
+      "text": "更強大的符文需要$(9)灌注生怪磚符文$()，它必須透過灌注附魔來製作。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "失智",
+      "recipe": "apotheosis:no_ai_spawner_rune",
+      "text": "此灌注符文會移除生成怪物的實體 AI。$(p)與「真正的」無 AI 怪物不同，牠們仍可以被推動。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "無視法則",
+      "recipe": "apotheosis:ignore_conditions_spawner_rune",
+      "text": "此灌注符文是$(9)永恆暮色符文$()的直接升級版。$(p)所有生成條件（包含亮度）都會被無視，但仍需要足夠的空餘空間。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "獨行於世",
+      "recipe": "apotheosis:ignore_players_spawner_rune",
+      "text": "此灌注符文讓生怪磚在附近沒有玩家時也能持續運作。$(p)怪物們可能會有點寂寞。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "一而再，再而三",
+      "recipe": "apotheosis:echoing_spawner_rune",
+      "text": "此灌注符文賦予迴響效果，讓生成的怪物額外掉落一份戰利品表。$(p)此效果可多次疊加。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "反轉符文",
+      "text": "套用符文時在副手持有$(9)地獄石英$()即可反轉其效果。$(p)地獄石英不會被消耗。$(p)階級升級符文無法被反轉。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "備註",
+      "text": "屬性符文會受到 JEI 所示上限的限制，而階級符文則會直接設定數值。$(p)將滑鼠停留在生怪磚物品上並按住 Shift 即可查看其屬性。"
+    }
+  ]
+}

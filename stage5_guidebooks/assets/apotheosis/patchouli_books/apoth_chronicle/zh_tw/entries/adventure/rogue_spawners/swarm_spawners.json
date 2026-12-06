@@ -1,0 +1,13 @@
+{
+  "name": "叢集生怪磚",
+  "icon": "minecraft:spider_eye",
+  "category": "apotheosis:adventure/rogue_spawners",
+  "flag": "apotheosis:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "叢集生怪磚是流氓生怪磚的一種卑鄙的子型別，它能非常迅速地生成大量的怪物。$(p)通常情況下，它們只限於較弱的怪物，通常是蛛形綱的怪物，所以它們並不具有可怕的壓倒性優勢。"
+    }
+  ]
+}

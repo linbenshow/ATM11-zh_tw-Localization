@@ -1,0 +1,5 @@
+{
+  "name": "訊號盒",
+  "description": "訊號箱是訊號模組的一部分。它們可用於操控訊號機。",
+  "icon": "railcraft:signal_controller_box"
+}

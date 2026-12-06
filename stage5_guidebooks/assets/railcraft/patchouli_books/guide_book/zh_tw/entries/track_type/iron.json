@@ -1,0 +1,11 @@
+{
+  "name": "鐵",
+  "icon": "minecraft:rail",
+  "category": "railcraft:track_type",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "標準軌距鐵軌本質上與原版Minecraft的鐵軌相同。它們由標準導軌和木質軌座製成。不過，它們也可以安裝軌道套件，就像其他鐵路柔性鐵軌一樣。"
+    }
+  ]
+}

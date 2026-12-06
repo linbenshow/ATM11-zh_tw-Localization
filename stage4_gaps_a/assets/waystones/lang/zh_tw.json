@@ -1,0 +1,11 @@
+{
+  "gui.waystones.manage_waystones.hide_waystone": "隱藏傳送石碑",
+  "gui.waystones.manage_waystones.show_waystone": "顯示傳送石碑",
+  "gui.waystones.manage_groups.limit_reached": "已達群組數量上限",
+  "gui.waystones.waystone_selection.modifier_cost": "傳送石碑消耗：%d %s",
+  "gui.waystones.waystone_selection.modifier_requirement": "傳送石碑需求：%d %s",
+  "chat.waystones.requirements_not_met.specific": "失敗－%s",
+  "chat.waystones.destination_out_of_bounds": "目的地超出世界邊界。",
+  "waystones.configuration.rules.warpSettings": "傳送設定",
+  "waystones.configuration.rules.warpSettings.tooltip": "用於 warpRequirements 設定中的變數清單。"
+}

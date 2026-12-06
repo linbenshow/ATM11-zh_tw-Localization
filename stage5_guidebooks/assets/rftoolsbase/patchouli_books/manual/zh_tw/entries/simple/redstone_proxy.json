@@ -1,0 +1,28 @@
+{
+  "name": "紅石代理器",
+  "icon": "xnet:redstone_proxy",
+  "category": "rftoolsbase:category_xnet_simple",
+  "extra_recipe_mappings": {
+    "xnet:redstone_proxy": 0,
+    "xnet:redstone_proxy_upd": 0
+  },
+  "sortnum": 50,
+  "pages": [
+    {
+      "type": "text",
+      "text": "紅石代理器 (Redstone Proxy) 是一個用於紅石互動的輔助方塊。在XNet裝置需要一個簡單的面向紅石的方塊時，可以使用它。"
+    },
+    {
+      "type": "text",
+      "text": "更新變種還會傳送鄰居方塊更新。當附近的紅石需要立即收到通知時，可以使用它。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "xnet:redstone_proxy"
+    },
+    {
+      "type": "crafting",
+      "recipe": "xnet:redstoneproxy_update"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "力場子",
+  "icon": "mffs:battery",
+  "category": "mffs:getting_started",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "力場子是MFFS機器用作能量來源的一種能量形式。它最初由$(l:mffs:machines/coercion_deriver)能源轉換器$()生產並儲存，然後透過$(l:mffs:machines/fortron_capacitor)Fortron電容器$()傳輸到其他機器。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "力場子能量的另一個來源是僅創造模式可獲得的物品——$(5)無限能量卡$()。將它直接放入$(l:mffs:machines/fortron_capacitor)Fortron電容器$()（最左側物品槽）中，即可提供無限的力場子供應。力場子能夠以液體形式存在，可以直接從電容器中抽取出，並以與水或岩漿相同的方式進行處理。"
+    }
+  ]
+}

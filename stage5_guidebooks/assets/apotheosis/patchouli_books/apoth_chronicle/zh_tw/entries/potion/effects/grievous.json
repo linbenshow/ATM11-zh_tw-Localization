@@ -1,0 +1,17 @@
+{
+  "name": "重傷",
+  "icon": "apothic_attributes:textures/mob_effect/grievous.png",
+  "category": "apotheosis:potion/effects",
+  "flag": "apotheosis:potion",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(c)重傷$()是一種負面效果。$(p)獲得該效果時，所有受到的治療都會減少。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "每級減少40%治療效果。$(p)在III級或更高等級時，所有治療都將被阻止。"
+    }
+  ]
+}

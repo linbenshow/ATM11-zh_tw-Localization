@@ -1,0 +1,12 @@
+{
+  "name": "豆腐餃子湯",
+  "icon": "croptopia:tofu_and_dumplings",
+  "category": "croptopia:meals",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:tofu_and_dumplings",
+      "text": "豆腐和餃子的配方。"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "gui.jade.configuration.desc2": "§f顯示§r你§f正在注視的目標§r之相關資訊。",
+  "config.jade.plugin_jade.loot_table": "戰利品表",
+  "config.jade.plugin_jade.loot_table_desc": "需要管理員權限。",
+  "jade.lootTable": "戰利品表：%s",
+  "jade.lootTableSeed": "種子碼：%s"
+}

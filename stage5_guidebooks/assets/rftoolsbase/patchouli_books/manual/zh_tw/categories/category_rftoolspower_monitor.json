@@ -1,0 +1,7 @@
+{
+  "name": "能量監控",
+  "description": "監測能量的解決方案",
+  "parent": "rftoolsbase:category_rftoolspower",
+  "icon": "rftoolspower:power_monitor",
+  "sortnum": 30
+}

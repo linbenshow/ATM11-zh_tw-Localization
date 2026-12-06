@@ -1,0 +1,18 @@
+{
+  "name": "靜音模組",
+  "icon": "mffs:silence_module",
+  "category": "mffs:projector_modules",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "mffs:silence_module",
+      "link_recipe": true,
+      "text": "將 $(5)靜音模組$()放入 $(l:mffs:machines/projector)力場投射器$()的矩陣插槽中，即可消除其發出的聲音。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mffs:silence_module",
+      "text": "合成 $(5)靜音模組$()。"
+    }
+  ]
+}

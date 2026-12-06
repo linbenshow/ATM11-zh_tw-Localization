@@ -1,0 +1,376 @@
+{
+  "quest.2869AB982799CF0C.quest_desc": [
+    "單向軌道套件非常簡單。&7礦車&r 只能沿著箭頭所指的方向行駛。"
+  ],
+  "quest.2D00F85379A4D591.title": "物品裝載器",
+  "task.2606DDF2AE263B42.title": "軌道套件",
+  "quest.283AB56F81EF03A5.quest_desc": [
+    "為了給你的 &6電力軌道&r 和 &e電力機車&r 提供動力，你需要 &e框架。框架&r 需要被供電，並會將電力傳輸給每個連線的 &e框架&r。"
+  ],
+  "quest.53594EBA9F7BA840.quest_desc": [
+    "高階物品解除安裝器與普通物品解除安裝器一樣，但可以從任何方向使用。除了方向之外沒有其他區別。"
+  ],
+  "quest.50A286C268F38E09.title": "顏色圖例",
+  "quest.1698565EBB68DC85.quest_desc": [
+    "&6Y型軌道&r 是使用道釘錘製作的第二種軌道。它可以將兩條 &6軌道&r 合併為一條。如果你有一條 &6軌道&r 被另一條交叉，&6Y型軌道&r 會將第一條 &6軌道&r 上的 &7礦車&r 移動到交叉軌道上。",
+    "{image:atm:textures/questpics/railcraft/rail_wye.png width:100 height:100 align:center}"
+  ],
+  "quest.7F187E291C3D5BA7.quest_desc": [
+    "流體解除安裝器與流體裝載器正好相反。它不是在&6軌道&r上方，而是在下方。它不是給&3蒸汽機車&r提供水，而是從它們那裡抽水。我不知道你為什麼想這麼做，但你可以！"
+  ],
+  "quest.75DD345164EE5CD9.quest_desc": [
+    "&6高速鐵軌&r與&6強化鐵軌&r類似，但速度顯然更快。不過需要搭配&c軌道套件&r來協助加速！另外過彎時請務必小心。",
+    "{image:atm:textures/questpics/railcraft/rail_speed.png width:150 height:100 align:center}"
+  ],
+  "quest.249E5C6893387E15.title": "&c軌道套件&r 用於停止 &7礦車&r",
+  "quest.08457BEED799E600.quest_desc": [
+    "這些新的 &7礦車&r 主要用於鋪設 &6軌道&r。",
+    "",
+    "&7軌道鋪設車&r 會鋪設 &6軌道&r，而 &7軌道移除車&r 會移除 &6軌道&r。",
+    "",
+    "&7軌道替換車&r 會將 &6軌道&r 替換為其他軌道，而 &7軌道下切車&r 會替換 &6軌道&r 下方的方塊。"
+  ],
+  "quest.2A30595DC6DDBFF7.title": "&6電力軌道",
+  "task.7BB13793B38DFC2C.title": "保留所有權利",
+  "task.6A4FADC04E1C9DA7.title": "蒸汽鍋爐儲罐",
+  "quest.035C52EF63AD23A7.quest_desc": [
+    "因此這個模組的名字是 &lRailCraft&r，它圍繞的是 &5火車&r，&6軌道&r 非常重要。",
+    "",
+    "&2原版&r 的軌道可以用於很多這些功能，但我們都清楚它們很糟糕。升級後的軌道則需要一些特殊的物品來製作它們的配方！製作它們！（它們可能需要使用機器來製作物品，所以請檢視任務的這一部分！）"
+  ],
+  "task.15BD622D04888DD8.title": "車輛",
+  "quest.5F458D79D43D8842.quest_desc": [
+    "本任務由 &6AllTheMods 團隊&r 或 &2社群貢獻者&r 為 AllTheMods 模組包編寫。",
+    "",
+    "由於所有 &6AllTheMods&r 包都採用 &e保留所有權利&r 許可，因此本任務不允許在沒有 &6AllTheMods 團隊&r 明確許可的情況下用於任何公共包。",
+    "",
+    "本任務是故意隱藏的，如果你看到這個，你正在編輯模式。"
+  ],
+  "quest.475E307844E3AF7F.title": "鍋爐",
+  "quest.0A43FD0B5C76C1C5.quest_desc": [
+    "&l&7RailCraft&r 為我們將鐵轉化為鋼新增了一個高爐多塊結構！",
+    "",
+    "要建造它，你需要 34 個高爐磚。它將是 3 塊寬，3 塊長，4 塊高。中間的兩個方塊需要是空心的。當你完成建造時，它會形成一個整體並允許你訪問其 GUI。",
+    "",
+    "在那裡你可以將鐵，以任何形式，轉化為鋼和顆粒砂。",
+    "{image:atm:textures/questpics/railcraft/rail_furnace.png width:100 height:100 align:center}"
+  ],
+  "quest.184F98BE0F6710E2.quest_desc": [
+    "這兩種 &c軌道套件&r 用於使用 &7礦車&r 和紅石。",
+    "",
+    "&c啟用套件&r 會啟用任何經過它的 &7礦車&r。",
+    "",
+    "&c探測套件&r 會在任何 &7礦車&r 經過時啟用紅石訊號。",
+    "",
+    "它們與普通 &6軌道&r 的 &2原版&r 對應物類似。"
+  ],
+  "task.025A45B704969EAE.title": "Y型軌道",
+  "quest.3E8C2E7769DFBF35.title": "&e電力機車",
+  "quest.4071BBBE12CACD2D.quest_desc": [
+    "&5火車&r 發射器是 &7礦車&r 發射器的更好版本。它可以發射整個 &5機車&r 和更多！設定你想要部署的模式，然後給予一個紅石訊號。"
+  ],
+  "quest.64C105E1E2F97900.quest_desc": [
+    "道釘錘用於在普通 &6軌道&r 上切換它們的模式。對於嘗試製作交叉路口非常有用！"
+  ],
+  "quest.3E75AFE3482834C5.title": "&7&lRailCraft",
+  "quest.184F98BE0F6710E2.title": "&c軌道套件&r 用於使用紅石",
+  "quest.3E8C2E7769DFBF35.quest_desc": [
+    "與 &3蒸汽機車&r 不同，你不需要將任何東西放入 &e電力機車&r。",
+    "",
+    "它依靠 &e框架&r 下方的 &6電力軌道&r 提供的電力執行。",
+    "",
+    "是的，它只能在 &6電力軌道&r 上執行。",
+    "{image:atm:textures/questpics/railcraft/rail_electric.png width:100 height:100 align:center}"
+  ],
+  "task.6D074E91F5BFC2A8.title": "軌道套件",
+  "quest.068294A7C21DE550.quest_desc": [
+    "&c軌道套件&r 用於與 &6軌道&r 一起製作特殊的 &6軌道&r。",
+    "",
+    "這些 &6軌道&r 將對一切 &5火車&r 相關功能有幫助，例如：停止 &5火車&r，移動 &5火車&r，以及發射紅石訊號。"
+  ],
+  "quest.2D00F85379A4D591.quest_desc": [
+    "物品裝載器是 RailCraft 中最基本的發射器。它必須位於 &6軌道&r 上方，並可以配置為你想要裝載到下方 &7礦車&r 上的物品。"
+  ],
+  "quest.020E6AF37A0421C8.quest_desc": [
+    "水箱就像一個戶外的桶。只不過這個桶要大得多。它可以收集水，併為蒸汽機車提供儲水。",
+    "",
+    "水的產生量取決於生態域和天空的可見度。",
+    "",
+    "它由 3x3x3 的水箱方塊組成，中心是空心的。",
+    "{image:atm:textures/questpics/railcraft/rail_tank.png width:100 height:100 align:center}"
+  ],
+  "task.653ED58A9B65C796.title": "撬棍",
+  "quest.17F7964611D893BE.quest_desc": [
+    "流體裝載器將有助於讓你的 &3蒸汽機車&r 持續執行。它必須放置在 &6軌道&r 上方几塊的位置，並會將流體注入 &5機車&r 或 &7礦車&r。"
+  ],
+  "quest.7F4B734CFB0F0306.title": "新礦車",
+  "quest.609CA1ACFA981BD5.title": "&c軌道套件&r 路由",
+  "quest.64C105E1E2F97900.title": "'切換它們'",
+  "quest.75DD345164EE5CD9.title": "&6高速軌道",
+  "quest.61C93ABE07742DCD.quest_desc": [
+    "蒸汽渦輪機使用蒸汽來產生 FE 和 EU 能量。",
+    "",
+    "它是一個 3x2x2 的蒸汽渦輪機外殼組成的建築，並且需要一個渦輪機電機，並且需要蒸汽管道輸入。",
+    "{image:atm:textures/questpics/railcraft/rail_turbine.png width:100 height:100 align:center}"
+  ],
+  "quest.425E375A9EC127EB.quest_desc": [
+    "&6強化軌道&r 是普通 &6軌道&r 的升級版！它們稍微快一些，並且不會爆炸。",
+    "{@pagebreak}",
+    "1",
+    "{image:atm:textures/questpics/railcraft/rail_reinforced1.png width:150 height:100 align:center}",
+    "{@pagebreak}",
+    "2",
+    "{image:atm:textures/questpics/railcraft/rail_reinforced2.png width:150 height:100 align:center}",
+    "{@pagebreak}",
+    "3",
+    "{image:atm:textures/questpics/railcraft/rail_reinforced3.png width:150 height:100 align:center}",
+    "{@pagebreak}",
+    "4",
+    "{image:atm:textures/questpics/railcraft/rail_reinforced4.png width:150 height:100 align:center}"
+  ],
+  "quest.283AB56F81EF03A5.title": "&e框架",
+  "quest.5820EDEF71340A1A.title": "&6廢棄軌道",
+  "quest.55D7CD0FA8F1AE48.quest_desc": [
+    "我們所有人在這裡的原因，&5火車&r。模組的名字是 &l&7RailCraft&r，不要裝作很驚訝。",
+    "",
+    "有兩種主要的 &5火車&r 和一種特殊的採礦 &5火車&r。",
+    "",
+    "這些 &5火車&r 單獨使用可能會有點無聊，所以為什麼不把 &7礦車&r 連線到它們上！連線 &7礦車&r 與 &7礦車&r 和 &5火車&r 叫做耦合，要斷開它們則稱為解耦。要耦合 &5火車&r 和 &7礦車&r，使用一個 &4撬棍&r 或一個帶有耦合 &c軌道套件&r 的 &6軌道&r。"
+  ],
+  "quest.5180CDD196518F64.quest_desc": [
+    "&6鐵鏈軌道&r，像 &6廢棄軌道&r 一樣，非常適合吝嗇的人。它們比其他 &6軌道&r 慢得多，但沒有脫軌的風險！",
+    "{image:atm:textures/questpics/railcraft/rail_strap.png width:150 height:100 align:center}"
+  ],
+  "quest.035C52EF63AD23A7.title": "&6&l軌道&r!",
+  "quest.21693C4DE6531D73.title": "粉碎機",
+  "quest.2AB0FA084739827A.quest_desc": [
+    "要實際使用 &9隧道掘進機&r，你需要一個 &9隧道掘進機鑽頭&r。",
+    "",
+    "它們有 4 種不同的樣式，並且挖掘方式取決於 &9鑽頭&r。",
+    "",
+    "它可以附魔並有耐久度，所以你最好附魔它！"
+  ],
+  "quest.6DB65926EE6D6C2E.title": "用於驅動&7礦車&r的&c軌道套件&r",
+  "quest.6C163E005351FF6D.title": "&c軌道套件&r 鳴笛",
+  "quest.38451B61E3FC075B.quest_desc": [
+    "等等，我們又有了鋼，那是否意味著我們也能重新獲得（煤）焦炭？是的！",
+    "要獲得（煤）焦炭，你需要一個焦爐。要製作一個焦爐，你需要 26 個焦爐磚，並將它們排列成 3x3x3，中心有一個方塊是空心的。當你完成建造時，你可以訪問 GUI 並且它會形成一個整體的紋理。",
+    "",
+    "放入煤或煤塊以獲得（煤）焦炭和液態焦油！你也可以放入任何木頭以獲得木炭和焦油。",
+    "{image:atm:textures/questpics/railcraft/rail_coke.png width:100 height:100 align:center}"
+  ],
+  "task.11741300813AF742.title": "保留所有權利",
+  "quest.31094CC16E710040.quest_subtitle": "\"什麼，你要搶劫我？\"",
+  "quest.2AB0FA084739827A.title": "&9隧道掘進機，鑽頭",
+  "quest.1698565EBB68DC85.title": "&6Y型軌道",
+  "quest.068294A7C21DE550.title": "&c&l軌道套件&r!",
+  "quest.104049993CC62E7F.quest_desc": [
+    "高階物品裝載器與普通物品裝載器的功能相同，但可以從 &6軌道&r 附近任何位置使用。包括旁邊、上方、另一側。使用 &4撬棍&r 來更改其方向。"
+  ],
+  "quest.5E750DB2244A67A1.quest_desc": [
+    "&6轉轍軌道&r 是使用道釘錘擊打 &6軌道&r 的第一種軌道。它可以幫助轉向兩個方向，向前和向側面。它可以透過旁邊的切換器來切換。",
+    "{image:atm:textures/questpics/railcraft/rail_turnout.png width:100 height:100 align:center}"
+  ],
+  "quest.677C5D35DADA4A42.title": "&c軌道套件&r 聯結器",
+  "quest.54F2CB52D3A7BA87.title": "物品解除安裝器",
+  "quest.3E75AFE3482834C5.quest_desc": [
+    "&lRailCraft&r 是一個完全基於 &5火車&r 的模組！",
+    "",
+    "從 &7礦車&r 到 &e電力機車&r 再到 &9隧道掘進機&r！它擁有所有 &5火車&r 的配件！交通燈、蒸汽鍋爐為 &5火車&r 提供動力，以及所有自動化的功能。",
+    "",
+    "模型模組，為模型 &5火車&r 愛好者量身打造！"
+  ],
+  "quest.008D186B4E0ED14F.title": "蒸汽烤箱",
+  "quest.21C04A356533F955.title": "尚未實裝",
+  "task.382933BEE2BCBD64.title": "隧道掘進機鑽頭",
+  "quest.21693C4DE6531D73.quest_desc": [
+    "粉碎機正如其名稱所示。它可以粉碎方塊以獲得製作材料，例如從樓梯中獲得磚塊，或從錠中獲得粉末。",
+    "",
+    "它需要電力才能工作！",
+    "",
+    "要建造一個粉碎機，它需要 3x2x2 的粉碎機方塊。",
+    "{image:atm:textures/questpics/railcraft/rail_crusher.png width:100 height:100 align:center}"
+  ],
+  "quest.170118E3C3C072E5.title": "&6交叉軌道",
+  "quest.4A44623D8A307473.quest_desc": [
+    "&6高速電力軌道&r 與 &6電力軌道&r 類似，但更快！它們還需要正常 &6高速軌道&r 所需的以及 &6電力軌道&r 所需的。&c速度提升&r 和 &e框架&r 來為它們供電。現在你必須小心在拐彎處和接觸它們時！",
+    "{image:atm:textures/questpics/railcraft/rail_electric_speed.png width:150 height:100 align:center}"
+  ],
+  "task.2A2D77813F3127A6.title": "鐵軌",
+  "quest.17F7964611D893BE.title": "流體裝載器",
+  "quest.6C14D1B60124C2B2.title": "&9隧道掘進機",
+  "quest.08457BEED799E600.title": "&7礦車&r 和 &6軌道",
+  "quest.175D943160C10646.quest_desc": [
+    "&l&7RailCraft&r 使用許多機器來完成不同的任務，但主要是資源生成。",
+    "它們都以鐵錠開始！"
+  ],
+  "quest.6C163E005351FF6D.quest_desc": [
+    "當 &c鳴笛套件&r 啟用時，透過紅石訊號，&5機車&r 會發出鳴笛聲。"
+  ],
+  "quest.5128B119DFFF0C4C.title": "&3蒸汽機車",
+  "quest.175D943160C10646.title": "&l&7機器",
+  "quest.2869AB982799CF0C.title": "&c軌道套件&r 單向",
+  "task.6C12449632AD53DC.title": "軌道套件",
+  "task.7B128D5D8D5530A8.title": "染色",
+  "quest.31094CC16E710040.quest_desc": [
+    "&4撬棍&r 是 RailCraft 的主要工具。",
+    "",
+    "當用於 &5機車&r 時，它會改變其面對的方向。",
+    "",
+    "當按住 Shift 點選時，你可以連線 &5機車&r 和 &7礦車&r。",
+    "",
+    "當僅用於 &7礦車&r 時，它們會給予它們輕微的推力。",
+    "",
+    "當用於特殊軌道時，它們會更改其模式。",
+    "",
+    "不同的 &4撬棍&r 只是提供不同的外觀和耐久度。"
+  ],
+  "task.19E2DE9D89B89D7B.title": "尖刺錘",
+  "quest.54F2CB52D3A7BA87.quest_desc": [
+    "物品解除安裝器與物品裝載器相反。它會從 &7礦車&r 中取出物品。這個解除安裝器也必須位於 &6軌道&r 上方。"
+  ],
+  "quest.2A30595DC6DDBFF7.quest_desc": [
+    "&6電力軌道&r 用於 &e電力機車&r。它們需要由 &e框架&r 提供電力，並且是的，如果你碰到它們會受到傷害。",
+    "{image:atm:textures/questpics/railcraft/rail_electric_rail.png width:150 height:100 align:center}"
+  ],
+  "quest.38451B61E3FC075B.title": "焦爐",
+  "quest.6C14D1B60124C2B2.quest_desc": [
+    "&9隧道掘進機&r 非常適合自動鋪設 &6軌道&r，尤其是在山下或山丘下。",
+    "",
+    "它需要三樣東西才能開始工作：&9鑽頭&r、燃料如煤，以及 &6軌道&r。一旦它擁有這三樣東西，就讓它開始工作吧！",
+    "",
+    "記得跟蹤進入它的物品！",
+    "{image:atm:textures/questpics/railcraft/rail_tunnel.png width:100 height:100 align:center}"
+  ],
+  "quest.0A43FD0B5C76C1C5.title": "高爐（鍊鋼爐）",
+  "quest.541D270451DA4320.quest_desc": [
+    "切換軌道將用於在不同的特殊 &6軌道&r 之間切換軌道。箭頭顯示了去向。"
+  ],
+  "quest.008D186B4E0ED14F.quest_desc": [
+    "蒸汽烤箱是另一種利用蒸汽的機器。",
+    "",
+    "透過將蒸汽輸入蒸汽烤箱，它將作為熔爐來處理其中的物品。可以將礦石熔鍊成錠，並烹飪食物。",
+    "",
+    "它是一個 2x2x2 的蒸汽烤箱方塊組成的機器。",
+    "{image:atm:textures/questpics/railcraft/rail_oven.png width:100 height:100 align:center}"
+  ],
+  "quest.4A44623D8A307473.title": "&6高速電力軌道",
+  "quest.032B654201E71618.quest_desc": [
+    "這些 &c軌道套件&r 用於讓你的 &7礦車&r（實體即怪物）進行操作。",
+    "",
+    "&c登車套件&r 會拾取附近的怪物並將其放入 &7礦車&r 中。",
+    "",
+    "&c下車套件&r 會將礦車中的怪物解除安裝。",
+    "",
+    "&c傾倒套件&r 會將礦車中的怪物傾倒到其下方的 &6軌道&r 上。"
+  ],
+  "quest.170118E3C3C072E5.quest_desc": [
+    "&6交叉軌道&r 是使用道釘錘製作的最後一種軌道。它作為普通交叉軌道用於 &6軌道&r。&7礦車&r 會繼續以原來的方向前進，但現在 &6軌道&r 可以交叉。如果兩條 &7礦車&r 在交叉軌道上相撞會發生什麼？它們會爆炸！！！我是在開玩笑，但 &e電力機車&r 會這麼做。",
+    "{image:atm:textures/questpics/railcraft/rail_junction.png width:100 height:100 align:center}"
+  ],
+  "quest.5180CDD196518F64.title": "&6鐵鏈軌道",
+  "quest.53594EBA9F7BA840.title": "高階物品解除安裝器",
+  "quest.7F4B734CFB0F0306.quest_desc": [
+    "這些新的&7礦車&r與特殊的&2原版&r&7礦車&r類似。&7裝有儲液箱的礦車&r可以儲存並運輸任何液體。&7裝有能量單元的礦車&r則會儲存並運輸能量！"
+  ],
+  "quest.032B654201E71618.title": "&c軌道套件&r 用於移動實體",
+  "quest.78D8F40AA9568511.quest_desc": [
+    "動力滾動機是手動滾動機的更好版本。",
+    "",
+    "你不需要一直盯著機器來製作物品，它會自動製作所有內容。",
+    "",
+    "唯一的問題是它需要電力！"
+  ],
+  "quest.5E750DB2244A67A1.title": "&6轉轍軌道",
+  "quest.365D4B1DC953D406.quest_desc": [
+    "&7礦車&r 發射器會像名字一樣工作。它可以將任何 &7礦車&r 發射到它前面的 &6軌道&r 上。需要紅石訊號來發射。"
+  ],
+  "quest.609CA1ACFA981BD5.quest_desc": [
+    "&c路由套件&r 用於與車票一起使用。"
+  ],
+  "quest.50A286C268F38E09.quest_desc": [
+    "在本任務頁面中，我花了很多時間來為文字上色，以幫助你理解我所引用的內容。但後來我意識到這可能會更加令人困惑，所以這裡有一個圖例！",
+    "",
+    "&5紫色&r 代表任何火車或機車，包括電力機車和蒸汽機車以及連線的礦車。",
+    "&6金色&r 代表任何軌道和鐵軌，包括特殊鐵軌但不包括軌道套件。",
+    "&c淺紅色&r 代表任何軌道套件。",
+    "&4深紅色&r 代表撬棍。",
+    "&3青色&r 僅代表蒸汽機車。",
+    "&e黃色&r 僅代表電力機車。",
+    "&9藍色&r 代表隧道掘進機。",
+    "&7灰色&r 代表礦車和特殊礦車。"
+  ],
+  "quest.677C5D35DADA4A42.quest_desc": [
+    "&c聯結器套件&r 用於連線或斷開 &7礦車&r。連線稱為連線 &7礦車&r。",
+    "",
+    "它可以使用 &4撬棍&r 配置為連線、斷開連線或自動連線。需要紅石訊號才能工作。"
+  ],
+  "quest.5820EDEF71340A1A.quest_desc": [
+    "&6廢棄軌道&r 適合吝嗇的人和裝飾。它們可以用於在沒有支撐的情況下跨越幾個方塊。它們只能與相同方向的方塊相距 2 個方塊，或與相反方向的方塊相距 1 個方塊。但它們有脫軌的風險，基本上你的 &7礦車&r 會被從 &6軌道&r 上丟擲。",
+    "{image:atm:textures/questpics/railcraft/rail_abandoned.png width:150 height:100 align:center}"
+  ],
+  "quest.61C93ABE07742DCD.title": "蒸汽渦輪機",
+  "quest.475E307844E3AF7F.quest_desc": [
+    "鍋爐是 &l&7RailCraft&r 中最有用的機器之一。它們需要一個燃料火箱和頂部的某種鍋爐。燃料火箱可以是 1x1、2x2 或 3x3。火箱的大小決定了頂部鍋爐的大小。對於 1x1 火箱，它只能有一個 1x1 的鍋爐。對於 2x2 火箱，它可以是一個 2x2x3 的鍋爐。對於 3x3 火箱，它可以是一個 3x3x4 的鍋爐。液體燃料將使用焦油來加熱。對於固體火箱，它會使用任何熔爐可以使用的燃料。",
+    "{image:atm:textures/questpics/railcraft/rail_big_boiler.png width:100 height:100 align:center}"
+  ],
+  "task.395D321BFFDB098A.title": "交接軌道",
+  "task.1E77B21EA9F2E9A7.title": "燃料燃燒室",
+  "quest.7D40B80DBBC4E160.quest_desc": [
+    "手動滾動機將是你用於製作軌道工坊材料的小小製作機器！",
+    "",
+    "當你放入一個可以製作多於1個的配方時，它會在你仍在檢視它的過程中自動製作。當你離開滾動機時，它會中止製作，並將已製作的物品放入你的揹包中。",
+    "",
+    "你必須手動完成最後一個配方！"
+  ],
+  "quest.104049993CC62E7F.title": "高階物品裝載器",
+  "quest.5128B119DFFF0C4C.quest_desc": [
+    "&3蒸汽機車&r 是最基本的 &5機車&r。它可以透過提供水、熔爐燃料並等待來為其提供動力。它需要持續的水來保持執行。",
+    "",
+    "別擔心，這意味著從頂部排出的煙是水蒸氣，對環境是安全的。嗯，煤的部分對環境不是很好……呃，這是 &2Minecraft&r，我們還關心什麼！",
+    "{image:atm:textures/questpics/railcraft/rail_steam_locomotive.png width:100 height:100 align:center}"
+  ],
+  "task.03AE084C781CBA31.title": "軌道套件",
+  "quest.55D7CD0FA8F1AE48.title": "&7&l礦車&r 'N' &5&l火車&r!",
+  "task.3E8F4263F7053EDD.title": "車輛",
+  "quest.365D4B1DC953D406.title": "&7礦車&r 發射器",
+  "quest.425E375A9EC127EB.title": "&6強化軌道",
+  "quest.7F187E291C3D5BA7.title": "流體解除安裝器",
+  "quest.6E7C4228CD2B6BB9.quest_desc": [
+    "這把&4鐵撬&r擁有多種模式，每種都能改變&5蒸汽機車&r的外觀風格：預設模式（滑鼠停留在物品欄中時可見說明）、無塗裝（呈現&7灰色&r）、&6萬&r&5聖&r&6節&r（營造詭譎氣氛），以及&c聖&r&2誕&r&c節&r（充滿節慶氣息）！"
+  ],
+  "task.3490AE43AD653256.title": "轉轍軌道",
+  "quest.6DB65926EE6D6C2E.quest_desc": [
+    "這些 &c軌道套件&r 用於改變 &7礦車&r 的動量。",
+    "",
+    "&c過渡套件&r 會改變經過的 &5機車&r 的速度，需要紅石電源。",
+    "",
+    "&c助推套件&r 會在通電時加速 &7礦車&r，在不通電時減速。",
+    "",
+    "&c控制套件&r 會給予 &7礦車&r 一點推力，當通電時會改變推力方向。",
+    "",
+    "&c節流套件&r 會將經過的 &5機車&r 的速度調整為配置的速度，需要紅石電源。",
+    "",
+    "&c發射套件&r 會將你的 &7礦車&r 實際上丟擲去！",
+    "{'quest.6DB65926EE6D6C2E.title': '&c軌道套件&r 用於移動 &7礦車&r', 'quest.6E7C4228CD2B6BB9.quest_desc': ['這個 &4撬棍&r 有幾種不同的模式，每種模式都會改變 &5機車&r 的設計。從預設模式，描述為在你的物品欄中懸停時，無模式會變成 &7灰色&r，&6H&r&5a&r&6l&r&5l&r&6o&r&5w&r&6e&r&5e&r&6n&r 會使其變得詭異，以及 &cC&r&2h&r&cr&r&2i&r&cs&r&2t&r&cm&r&2a&r&cs&r 會使其變得節日氣氛！', {'quest.75DD345164EE5CD9.quest_desc': ['&6高速軌道&r 與 &6強化軌道&r 類似，但顯然更快。它們需要 &c軌道套件&r 來幫助加速！並且在拐彎處要小心。', '{image:atm:textures/questpics/railcraft/rail_speed.png width:150 height:100 align:center}'], 'quest.75DD345164EE5CD9.title': '&6高速軌道', 'quest.78D8F40AA9568511.quest_desc': ['動力輥壓機是手動輥壓機的更好版本。\\",
+    "\\",
+    "你不需要一直盯著機器來製作東西，它會自動製作所有東西。\\",
+    "\\",
+    "唯一的問題是它需要電力！', {'quest.7D40B80DBBC4E160.quest_desc': ['手動輥壓機將是你製作許多 RailCraft 材料的小型製作機器！\\",
+    "\\",
+    "當你放入配方並可以製作超過 1 個時，它會在你仍然看著它時自動製作。當你在製作時離開輥壓機，它會中止製作並將其放入你的揹包。\\",
+    "\\",
+    "你必須手動製作最後一個配方！', {'quest.7F187E291C3D5BA7.quest_desc': ['流體解除安裝器與流體裝載器完全相反。它不是在 &6軌道&r 上方，而是在下方。它不是給 &3蒸汽機車&r 提供水，而是從它們那裡取水。我不知道你為什麼要這麼做，但你可以！', {'quest.7F187E291C3D5BA7.title': '流體解除安裝器', 'quest.7F4B734CFB0F0306.quest_desc': ['這些新的 &7礦車&r 與特殊的 &2原版&r &7礦車&r 類似。&7帶儲水罐的礦車&r 會儲存和移動任何液體。&7帶能量單元的礦車&r 會儲存和移動能量！', {'quest.7F4B734CFB0F0306.title': '新礦車', 'task.025A45B704969EAE.title': 'Y型軌道'}]}]}]}]}]}"
+  ],
+  "quest.020E6AF37A0421C8.title": "水箱",
+  "quest.249E5C6893387E15.quest_desc": [
+    "這些 &c軌道&r 是用於停止 &5機車&r 和 &7礦車&r 的。",
+    "",
+    "&c鎖定套件&r 會停止 &7礦車&r，只有在接收到紅石脈衝時才會啟動。",
+    "",
+    "&c緩衝套件&r 用於你的 &6軌道&r 的末端，會停止它們並不會啟動。",
+    "",
+    "&c門控套件&r 會部署一個與 &6軌道&r 連線的柵欄門。"
+  ],
+  "quest.4071BBBE12CACD2D.title": "火車發射器"
+}

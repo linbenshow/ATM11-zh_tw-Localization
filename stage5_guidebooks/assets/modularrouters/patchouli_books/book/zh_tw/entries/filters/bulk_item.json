@@ -1,0 +1,27 @@
+{
+  "name": "批次物品過濾器",
+  "category": "modularrouters:filters",
+  "icon": "modularrouters:bulk_item_filter",
+  "pages": [
+    {
+      "type": "text",
+      "text": "該過濾器支援高效能匹配多達 54 種不同的物品，並可選擇匹配 NBT 資料。批次物品過濾器可以透過幾種不同的方式進行配置：$(p)$(li)$(thing)潛行+右鍵點選/$任意容器，即可將該容器內容的副本合併到過濾器中。"
+    },
+    {
+      "type": "text",
+      "text": "$(li)$(thing)右鍵點選/$過濾器可開啟一個 GUI，顯示過濾器中當前的物品。你可以在此處向過濾器新增物品（虛影形式），點選物品將其移除，或按下紅色的 $(bold)$(4)X/$ 按鈕以完全清空過濾器。"
+    },
+    {
+      "type": "text",
+      "text": "$(li)當過濾器位於路由器內的模組中時，你可以透過中擊它，或將滑鼠懸停在它上面並按下 $(bold)$(4)[$(k:modularrouters.configure)]/$ 來開啟過濾器的 GUI。$(p)$(bold)如果/$該模組鎖定了有效的容器，GUI 上會出現兩個額外的按鈕：綠色的 $(bold)$(2)+/$ 按鈕用於 $(italic)合併/$目標容器的物品，藍色的 $(bold)$(1)=/$ 按鈕用於 $(italic)裝載/$目標容器的物品（這將覆蓋過濾器當前的內容）。"
+    },
+    {
+      "type": "text",
+      "text": "這最後一種配置方法與 $(l:modules/sender_2)傳送模組/$ 結合使用時特別有用，可用於實現物品分類系統，因為即使實際容器稍後被清空，批次物品過濾器也會記住其中應該包含的物品。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modularrouters:bulk_item_filter"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "速度模組",
+  "icon": "mffs:speed_module",
+  "category": "mffs:upgrade_modules",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "mffs:speed_module",
+      "link_recipe": true,
+      "text": "$(5)速度模組$() 可放入各種 MFFS 機器的升級槽中，以提升其效能。其效果因機器而異，但最常見的包括：$(li)加快力場投射速度$(li)、提高 $(l:mffs:machines/fortron_capacitor)力場子容器$() 的 $(l:mffs:getting_started/fortron)力場子$() 傳輸上限$(li)，以及提升 $(l:mffs:machines/coercion_deriver)能源轉換器$() 的效率。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mffs:speed_module",
+      "text": "合成 $(5)速度模組$()。"
+    }
+  ]
+}

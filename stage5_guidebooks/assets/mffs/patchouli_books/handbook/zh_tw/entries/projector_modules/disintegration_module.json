@@ -1,0 +1,32 @@
+{
+  "name": "分解模組",
+  "icon": "mffs:disintegration_module",
+  "category": "mffs:projector_modules",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "mffs:disintegration_module",
+      "link_recipe": true,
+      "text": "$(5)分解模組$()可用於$(l:mffs:machines/projector)力場投射器$()，以改變力場對周圍環境的作用效果。將一個$(5)分解模組$()放入投射器的矩陣插槽後，其生成的力場會破壞所有阻擋它的方塊。被破壞的方塊會以物品形式掉落，可以被拾取。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mffs:disintegration_module",
+      "text": "合成 $(5)分解模組$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "用法",
+      "text": "$(5)分解模組$()與所有投射器模式相容，並可用來反轉$(l:mffs:projector_modules/stabilization_module)$(5)力場穩定模組$()的效果。將多個$(l:mffs:upgrade_modules/speed_module)$(5)速度模組$()新增到投射器中，可以同時分解多個方塊。它還可以與$(l:mffs:projector_modules/collection_module)$(5)收集模組$()組合，自動拾取被破壞的方塊。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "mffs:textures/gui/handbook/disintegration_module.png"
+      ],
+      "border": true,
+      "title": "對映",
+      "text": "力場投射器使用 $(5)分解模組$()破壞一堵牆。"
+    }
+  ]
+}

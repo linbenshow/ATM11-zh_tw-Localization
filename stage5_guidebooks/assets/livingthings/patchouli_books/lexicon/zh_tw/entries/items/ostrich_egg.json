@@ -1,0 +1,16 @@
+{
+  "name": "鴕鳥蛋",
+  "icon": "livingthings:ostrich_egg",
+  "category": "livingthings:item_category",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(br)$(bold)獲取：$()$(br)如果孵化巢中有蛋，玩家右鍵點選即可取出蛋$(br2)可由即將築巢的鴕鳥掉落"
+    },
+    {
+      "type": "spotlight",
+      "item": "livingthings:ostrich_egg",
+      "text": "$(br)$(bold)用法：$()$(br)可以放入鴕鳥的孵化巢中，孵化出幼年鴕鳥"
+    }
+  ]
+}

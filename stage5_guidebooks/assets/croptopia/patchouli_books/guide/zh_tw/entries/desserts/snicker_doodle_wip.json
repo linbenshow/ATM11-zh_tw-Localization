@@ -1,0 +1,12 @@
+{
+  "name": "肉桂曲奇",
+  "icon": "croptopia:snicker_doodle",
+  "category": "croptopia:desserts",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:snicker_doodle",
+      "text": "肉桂曲奇的配方。（製作中）"
+    }
+  ]
+}

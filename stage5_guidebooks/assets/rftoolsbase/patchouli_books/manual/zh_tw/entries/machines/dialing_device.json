@@ -1,0 +1,20 @@
+{
+  "name": "座標記錄儀",
+  "icon": "rftoolsutility:dialing_device",
+  "category": "rftoolsbase:category_rftoolsutility_machines",
+  "extra_recipe_mappings": {
+    "rftoolsutility:dialing_device": 0,
+    "rftoolsutility:simple_dialer": 0,
+    "rftoolsutility:destination_analyzer": 0
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "使用座標記錄儀可以將 $(l:rftoolsbase:machines/matter_transmitter)物質傳輸器$(/l) 連結到一個 $(l:rftoolsbase:machines/matter_receiver)物質接收器$(/l)。注意，物質傳輸器必須在附近，但物質接收器可以距離很遠（甚至可以在另一個維度中）$(br2)$(5)注魔$()這臺機器可以降低耗電量"
+    },
+    {
+      "type": "text",
+      "text": "要進行撥號，你首先需要選擇一臺物質傳輸器。如果附近只有一臺，它將被自動選中。之後，你需要選擇一臺物質接收器（在下方列表中），並選擇“撥號”或“撥號連結一次”。選擇“撥號連結一次”時，一旦有人傳送，連線就會立即中斷。"
+    }
+  ]
+}

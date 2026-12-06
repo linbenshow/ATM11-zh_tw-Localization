@@ -1,0 +1,50 @@
+{
+  "name": "模組",
+  "icon": "modularrouters:breaker_module",
+  "category": "modularrouters:intro",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(thing)模組/$可插入$(l:intro/modular_router)模組化路由器/$中，用於告訴路由器該做什麼。共有 20 種不同的模組型別，每種都有特定的功能。不過，所有模組都有一些共同特點：$(li)所有模組都有 9 個$(thing)過濾槽/$，用於控制模組將處理哪些物品。$(li)許多模組都有相對路由器朝向的明確$(thing)方向/$。"
+    },
+    {
+      "type": "text",
+      "text": "$(li)一些模組還有用於配置其專屬功能的額外設定。$(p)這些都可以在模組的介面中進行配置，只需$(thing)右鍵點選/$手中的模組即可開啟。$(p)你也可以在路由器介面中將滑鼠懸停在已安裝的模組上並按下 $(4)$(bold)[$(k:modularrouters.configure)]/$，或$(thing)中鍵點選/$介面中的模組來進行配置，而無需將其從路由器中取出。"
+    },
+    {
+      "type": "image",
+      "images": [
+        "modularrouters:textures/patchouli/module_gui.png"
+      ],
+      "text": "$(italic)模組介面：各部分功能的說明請見後續頁面/$",
+      "border": true
+    },
+    {
+      "type": "text",
+      "title": "1. 過濾欄位數",
+      "anchor": "filter",
+      "text": "這裡有九個過濾欄位，你可以在其中插入任意物品或方塊的幽靈副本。只有當路由器$(thing)快取器/$中的物品與模組過濾器中的物品匹配時，模組才會工作（白名單模式下如此；黑名單模式則相反）。"
+    },
+    {
+      "type": "text",
+      "anchor": "direction",
+      "title": "2. 方向選擇器",
+      "text": "大多數模組都朝一個相對路由器朝向的明確方向運作。你可以在此定義方向。$(p)有些模組（例如$(l:modules/sender2)傳送器 Mk2/$）直接以遠處的方塊為目標，因此沒有可定義的方向。這種情況下，方向選擇器將為空白。"
+    },
+    {
+      "type": "text",
+      "title": "3. 過濾器控制",
+      "text": "這裡有若干按鈕，用於控制：$(li)白名單與黑名單的切換$(li)是否匹配物品耐久（對有耐久度的物品生效）$(li)是否匹配物品 NBT，例如附魔$(li)是否按$(l:https://minecraft.gamepedia.com/Tag)物品標籤/$匹配$(p)這裡還有一個控制$(l:router/termination)終止行為/$的按鈕，其說明在單獨的一頁中。"
+    },
+    {
+      "type": "text",
+      "title": "4. 升級",
+      "text": "每個模組都有四個$(thing)強化件/$插槽，可插入強化件（模組專屬升級）。$(p)可插入的強化件取決於模組型別；並非每種模組型別都接受所有型別的強化件。"
+    },
+    {
+      "type": "text",
+      "title": "5. 更多設定",
+      "text": "某些模組具有額外的配置選項。例如，前面展示的$(l:modules/detector)檢測模組/$可以設定紅石輸出訊號強度，以及輸出訊號是弱紅石訊號還是強紅石訊號。$(p)帶有此類選項的模組，其選項會顯示在GUI的右側。"
+    }
+  ]
+}

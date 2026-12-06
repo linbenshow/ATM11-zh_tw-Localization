@@ -1,0 +1,16 @@
+{
+  "name": "基因檢索器",
+  "icon": "productivebees:gene_indexer",
+  "category": "productivebees:blocks",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "productivebees:gene_indexer",
+      "text": "你被基因樣本淹沒了嗎？融合基因讓你得了重複性勞損嗎？那這個方塊就是為你準備的！"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "把這個極大容器裝滿你隨手積攢的所有基因，然後撥動開關，看著這個自動化的內建基因檢索器小玩意兒幫你融合基因。這可能不是最有效率的方式……但它是全自動的！$(br2)需要紅石訊號。"
+    }
+  ]
+}

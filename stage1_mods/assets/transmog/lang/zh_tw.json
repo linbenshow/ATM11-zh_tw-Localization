@@ -1,0 +1,16 @@
+{
+  "block.transmog.transmogrification_table": "幻化臺",
+  "item.transmog.void_fragment": "虛空碎片",
+  "transmog.config.render": "幻化渲染",
+  "transmog.config.render.everywhere": "世界和揹包渲染",
+  "transmog.config.render.everywhere.tooltip": "同時渲染世界和揹包，物品在你的揹包裡會變化成你所選擇的物品（隱藏的物品依然會在揹包中顯示為未幻化的物品）",
+  "transmog.config.render.in_world": "世界渲染",
+  "transmog.config.render.in_world.tooltip": "僅在世界中渲染幻化，物品在揹包會顯示原樣，僅在手持，裝備，以及其他方式呈現在世界上",
+  "transmog.config.render.off": "關閉",
+  "transmog.config.render.off.tooltip": "禁止世界或揹包渲染幻化，僅保留揹包裡的幻化物品提示",
+  "transmog.config_title": "幻化",
+  "transmog.creative_tab": "幻化多端",
+  "transmog.transmog_container": "幻化臺",
+  "transmog.transmog_description": "幻化為：",
+  "transmog.transmog_hidden": "隱藏物品"
+}

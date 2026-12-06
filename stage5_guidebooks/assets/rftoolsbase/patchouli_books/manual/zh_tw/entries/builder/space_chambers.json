@@ -1,0 +1,37 @@
+{
+  "name": "空間方塊",
+  "icon": "rftoolsbuilder:space_chamber_card",
+  "category": "rftoolsbase:category_rftoolsbuilder_builder",
+  "extra_recipe_mappings": {
+    "rftoolsbuilder:space_chamber": 1,
+    "rftoolsbuilder:space_chamber_controller": 2,
+    "rftoolsbuilder:space_chamber_card": 3
+  },
+  "sortnum": 25,
+  "pages": [
+    {
+      "type": "text",
+      "text": "空間方塊用於標記一個區域，建築機或載具建造機可以複製或移動該區域。使用倉室方塊和一個控制器來定義該空間。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsbuilder:space_chamber"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsbuilder:space_chamber_controller"
+    },
+    {
+      "type": "text",
+      "text": "潛行右鍵點選攜帶空間卡的控制端以儲存其頻道。在空中右鍵點選該卡可檢視腔室內容。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsbuilder:space_chamber_card"
+    },
+    {
+      "type": "text",
+      "text": "支撐塊是掃描和建造時使用的臨時輔助方塊。它們設計得非常輕量，在不再需要時可以清除。"
+    }
+  ]
+}

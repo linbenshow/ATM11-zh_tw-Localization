@@ -1,0 +1,21 @@
+{
+  "name": "物品卡",
+  "sortnum": 1,
+  "category": "laserio:cards",
+  "icon": "laserio:card_item",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "物品卡用於在容器之間傳輸物品，比如箱子和熔爐。$(br2)超頻後的資料詳見後頁。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "超頻後的傳輸速度：$(br2)$(li)沒有超頻元件：8 個物品/20t$(li)1 個超頻元件：16 個物品/15t$(li)2 個超頻元件：32 個物品/10t$(li)3 個超頻元件：48 個物品/5t$(li)4 個超頻元件：64 個物品/1t"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "物品卡",
+      "recipe": "laserio:card_item"
+    }
+  ]
+}

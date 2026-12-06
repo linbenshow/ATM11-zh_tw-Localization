@@ -1,0 +1,37 @@
+{
+  "name": "世界層級",
+  "icon": "apotheosis:textures/gui/book/summit_icon.png",
+  "category": "apotheosis:adventure/world_tiers",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(6)世界層級$()是針對單個玩家的世界強度調節機制。每個層級都會控制出現的內容型別、敵人的強度、可能獲得的獎勵等。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "層級",
+      "text": "遊戲共分為五個層級，每提升一級，世界難度與獎勵價值都會質變提升。$(p)層級分為$(9)居所$()、$(9)邊境$()、$(9)攀升$()、$(9)高峰$()和$(9)頂點$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "層級強化",
+      "text": "每個層級都有專屬的增強效果，這些加成會同時作用於身處該層級的玩家和生成的生物。$(p)你可以在$(l:apotheosis:adventure/world_tiers/select_screen)世界層級選擇介面$()檢視每個層級的所有增強效果。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "稀有度掉落機率",
+      "text": "世界層級還能控制每種稀有度的權重。$(p)隨著層級提升，稀有度更高的物品（和入侵者）將變得更常見。$(p)具體掉落機率會顯示在$(l:apotheosis:adventure/world_tiers/select_screen)世界層級選擇介面$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "寶石",
+      "text": "世界層級還會影響可生成的寶石種類及其純度等級。$(p)和以前一樣，可以在選擇介面找到詳細純度機率。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "其他注意事項",
+      "text": "世界層級還可以調整其他物品的生成機率，如詞綴、詞綴戰利品條目和精英怪。$(p)這些機率並沒有在任何地方展示，但是在不同層級你會感受到內容的差異。"
+    }
+  ]
+}

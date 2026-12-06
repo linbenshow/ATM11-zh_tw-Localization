@@ -1,0 +1,20 @@
+{
+  "name": "優先順序",
+  "sortnum": 3,
+  "category": "laserio:mechanics",
+  "icon": "laserio:textures/gui/buttons/modeinserter.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "優先順序只在輸入模式可用。$(br2)優先順序允許你控制輸入卡的工作順序。預設情況下，輸入卡工作在“最近優先”模式，意味著抽取卡將試圖最先輸入到最近的容器。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "透過更改輸入卡的優先順序，你可以決定哪個容器最先接受輸入。擁有最高優先順序的輸入卡會被最先輸入，例如，10 的優先順序比 0 高，而 0 又 比 -10 高。$(br2)如果多個容器處於同一個優先順序，則採用“最近優先”原則。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "左鍵點選使優先順序加 1，右鍵減 1。按住 Shift 使改變數乘 10，按住 Ctrl 使改變數乘 64。$(br2)同時按住 Shift 和 Ctrl 使改變數乘 640。$(br2)例如，Shift 右鍵點選將使優先順序減少 10。"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "護甲值",
+  "icon": "minecraft:iron_chestplate",
+  "category": "apotheosis:adventure/attributes",
+  "flag": "apotheosis:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)護甲值$()衡量你對物理傷害的抵抗力。$(p)通常由盔甲物品和盾牌提供。$(p)你受到的傷害是來源的傷害和你的護甲值的函式。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "公式的第一個組成部分是$(br)A值，等於$(9)10+(傷害-20)/2$()，最小值為$(9)10$()。$(p)然後，你減少的傷害等於$(br)$(9)A/(A+護甲值)$()。$(p)上述公式不是原版Minecraft使用的公式，因為神化取代了它。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "對於原版護甲值和傷害值，你會發現自己受到的傷害會略微減少。$(p)護甲值和傷害值越高，盔甲的效果將大打折扣。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "這一改動的目的是降低高等級時的無敵狀態，並使$(9)保護$()和$(9)抗性提升$()效果更有影響。$(p)這也會使雙方都身披重甲的戰鬥變得更加激烈。"
+    }
+  ]
+}

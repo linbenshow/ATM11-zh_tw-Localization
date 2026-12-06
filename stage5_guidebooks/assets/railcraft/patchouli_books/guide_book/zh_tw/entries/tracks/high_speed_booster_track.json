@@ -1,0 +1,11 @@
+{
+  "name": "高速推進軌道",
+  "icon": "railcraft:high_speed_booster_track",
+  "category": "railcraft:tracks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "供能時，這些軌道會將小車加速至高速；未供能時，則會將其減速並保持在普通礦車的速度。$(br2)你需要使用這些軌道或高速過渡軌道，才能達到高速軌道所允許的最高速度。"
+    }
+  ]
+}

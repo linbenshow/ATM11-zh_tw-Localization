@@ -1,0 +1,18 @@
+{
+  "name": "旋轉模組",
+  "icon": "mffs:rotation_module",
+  "category": "mffs:projector_modules",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "mffs:rotation_module",
+      "link_recipe": true,
+      "text": "將 $(5)旋轉模組$()放入 $(l:mffs:machines/projector)力場投射器$()的力場欄位中，即可旋轉投射出的力場。透過將 $(5)旋轉模組$()放入對應軸向的欄位，你可以讓力場繞 x、y 或 z 軸移動。$(li)東、西 —— 調整偏航角$(li)上、下 —— 調整俯仰角$(li)南、北 —— 調整翻滾角$()"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mffs:rotation_module",
+      "text": "合成 $(5)旋轉模組$()。"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "發現漏洞？",
+  "icon": "minecraft:tnt",
+  "category": "rftoolsbase:category_basics",
+  "priority": "true",
+  "pages": [
+    {
+      "type": "text",
+      "text": "如果你在我的某個模組中發現了bug，請透過以下連結之一進行反饋！（除非你是在模組包中發現的——那種情況下你應該先向模組包作者反饋，以便他們判斷是否是模組包本身的問題。）"
+    },
+    {
+      "type": "text",
+      "text": "$(li)$(l:https://github.com/McJtyMods/DeepResonance/issues)深度共鳴$() $(li)$(l:https://github.com/McJtyMods/RFToolsBase/issues)RFTools 基礎$() $(li)$(l:https://github.com/McJtyMods/RFToolsBuilder/issues)RFTools 建築$() $(li)$(l:https://github.com/McJtyMods/RFToolsControl/issues)RFTools 控制$() $(li)$(l:https://github.com/McJtyMods/RFToolsDimensions/issues)RFTools 維度$() $(li)$(l:https://github.com/McJtyMods/RFToolsPower/issues)RFTools 能源$() $(li)$(l:https://github.com/McJtyMods/RFToolsStorage/issues)RFTools 儲存$() $(li)$(l:https://github.com/McJtyMods/RFToolsUtility/issues)RFTools 實用$() $(li)$(l:https://github.com/McJtyMods/XNet/issues)XNet$()"
+    }
+  ]
+}

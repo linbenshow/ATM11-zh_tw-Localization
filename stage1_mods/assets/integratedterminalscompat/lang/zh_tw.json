@@ -1,0 +1,14 @@
+{
+  "_comment": "Gui",
+  "gui.integratedterminalscompat.terminal_storage.craftinggrid.jeisync": "JEI搜尋同步",
+  "gui.integratedterminalscompat.terminal_storage.craftinggrid.jeisync.info": "將搜尋框與JEI同步。",
+  "gui.integratedterminalscompat.terminal_storage.craftinggrid.emisync": "EMI搜尋同步",
+  "gui.integratedterminalscompat.terminal_storage.craftinggrid.emisync.info": "將搜尋框與EMI同步。",
+  "gui.integratedterminalscompat.terminal_storage.craftinggrid.reisync": "REI搜尋同步",
+  "gui.integratedterminalscompat.terminal_storage.craftinggrid.reisync.info": "將搜尋框與REI同步。",
+  "gui.integratedterminalscompat.terminal_storage.jei.transfer.craftable": "可自動合成物品",
+  "gui.integratedterminalscompat.terminal_storage.jei.transfer.craftable_partial": "部分可自動合成物品",
+  "gui.integratedterminalscompat.terminal_storage.jei.transfer.missing": "缺失物品",
+  "gui.integratedterminalscompat.terminal_storage.jei.transfer.craft.info": "Ctrl+點選以切換自動合成",
+  "gui.integratedterminalscompat.terminal_storage.jei.transfer.craft.info_cmd": "Cmd+點選以切換自動合成"
+}

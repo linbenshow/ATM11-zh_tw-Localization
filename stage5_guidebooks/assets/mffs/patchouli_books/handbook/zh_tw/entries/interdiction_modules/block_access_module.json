@@ -1,0 +1,23 @@
+{
+  "name": "訪問攔截模組",
+  "icon": "mffs:block_access_module",
+  "category": "mffs:interdiction_modules",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "mffs:block_access_module",
+      "link_recipe": true,
+      "text": "$(5)訪問攔截模組$() 是 $(l:mffs:machines/interdiction_matrix)結界矩陣$() 的一個可選模組。它能讓結界矩陣阻止玩家右鍵點選方塊並開啟其 GUI 介面。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mffs:block_access_module",
+      "text": "合成$(5)訪問攔截模組。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "操作",
+      "text": "如果未授權的玩家試圖右鍵點選位於結界矩陣（已裝配 $(5)訪問攔截模組$()）作用範圍內的方塊或機器，將無法開啟其 GUI。正如我們所預期的那樣，作用區域外的方塊或機器仍可正常使用。"
+    }
+  ]
+}

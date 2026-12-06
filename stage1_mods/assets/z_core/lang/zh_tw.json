@@ -1,0 +1,10 @@
+{
+  "tooltip.z_core.cycle_variants": "迴圈變種：",
+  "tooltip.z_core.hold_shift_info": "按住[SHIFT]檢視資訊",
+  "tooltip.z_core.control.selection": "• 按下%s：變種選擇介面",
+  "tooltip.z_core.control.cycle": "•%s+滑鼠滾輪：快速迴圈",
+  "tooltip.z_core.control.reset": "•%s+滑鼠中鍵：重置",
+  "key.category.z_core.main": "Z-核心",
+  "key.z_core.scroll_modifier": "滑鼠滾輪修改鍵",
+  "key.z_core.selection_screen": "變種選擇介面"
+}

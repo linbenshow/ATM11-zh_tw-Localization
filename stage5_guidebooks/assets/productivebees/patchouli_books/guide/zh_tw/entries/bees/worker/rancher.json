@@ -1,0 +1,18 @@
+{
+  "name": "牧場蜜蜂",
+  "icon": "minecraft:milk_bucket",
+  "read_by_default": true,
+  "sortnum": 2,
+  "category": "productivebees:bees_worker",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "牧場蜜蜂",
+      "text": "會為附近的奶牛、綿羊或羊駝擠奶，並在蜂巢中產出乳白蜂巢。綿羊還會被剪毛。$(br2)這隻蜂的誕生讓許多奶牛付出了代價。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "productivebees:rancher_bee"
+    }
+  ]
+}

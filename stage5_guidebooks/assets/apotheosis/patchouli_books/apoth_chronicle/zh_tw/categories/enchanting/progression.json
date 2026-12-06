@@ -1,0 +1,8 @@
+{
+  "name": "等級進展",
+  "description": "本章節概述瞭如何升級你的附魔臺。",
+  "icon": "apothic_enchanting:dormant_deepshelf",
+  "flag": "apotheosis:enchanting",
+  "parent": "apotheosis:enchanting/enchanting",
+  "sortnum": -1
+}

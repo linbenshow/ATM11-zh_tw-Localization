@@ -1,0 +1,25 @@
+{
+  "name": "初級投物器",
+  "sortnum": 11,
+  "category": "justdirethings:machines",
+  "icon": "justdirethings:droppert1",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "初級投物器會將物品投出到世界中。$(br2)方向按鈕用於改變投出的方向，預設為“下”，和普通的投擲器類似。需要注意，投物器所面對的位置即是投出的位置。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "介面中的數量按鈕用於設定投出的物品數量。$(br2)預設為 1，即每次投出 1 個物品；增加該數後會同時投出更多物品。$(br2)設定為 64 時，投物器會一次投出整組。$(br2)注意：設定為 64 並不意味著要$(l)存在$() 64 個物品，而是有則投之。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "“拾取延時”按鈕控制投出物品可被拾起前的延時。$(br2)Minecraft 中投出物品後，預設需要等待一段時間才可撿起。此按鈕即控制這一延時的長短。$(br2)預設為 0，所有物品均可立即撿起。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "初級投物器",
+      "recipe": "justdirethings:droppert1"
+    }
+  ]
+}

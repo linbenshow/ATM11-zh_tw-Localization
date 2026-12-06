@@ -1,0 +1,66 @@
+{
+  "category": "arsmagicalegacy:blocks",
+  "icon": "arsmagicalegacy:chimerite_ore",
+  "name": "item.arsmagicalegacy.arcane_compendium.blocks.ores.name",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "item.arsmagicalegacy.arcane_compendium.blocks.ores.page0.text"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "chimerite",
+      "item": "arsmagicalegacy:chimerite_ore",
+      "text": "精靈石產自岩石變幻之處，常用於需要大量變化或幻術的法術。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "topaz",
+      "item": "arsmagicalegacy:topaz_ore",
+      "text": "黃寶石常見於最深處或最高的山峰上，通常被用作入門級的魔力水晶。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "vinteum",
+      "item": "arsmagicalegacy:vinteum_ore",
+      "text": "溫特姆粉末在世界的大多數地層中都相對常見，它很快就證明了自己是一種可靠的魔力資源。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "moonstone",
+      "item": "arsmagicalegacy:moonstone_ore",
+      "text": "月長石罕見地出現在很久以前墜落到世界上的隕石中，是一種擁有非凡魔力的天界材料。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "sunstone",
+      "item": "arsmagicalegacy:sunstone_ore",
+      "text": "日長玉石是在接觸地獄熔岩海的黑曜石礦脈中歷經數千年形成的。儘管如此，它們並不耐火，採集時必須格外小心。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "arsmagicalegacy:chimerite_block",
+      "recipe2": "arsmagicalegacy:chimerite"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "arsmagicalegacy:topaz_block",
+      "recipe2": "arsmagicalegacy:topaz"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "arsmagicalegacy:vinteum_block",
+      "recipe2": "arsmagicalegacy:vinteum_dust"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "arsmagicalegacy:moonstone_block",
+      "recipe2": "arsmagicalegacy:moonstone"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "arsmagicalegacy:sunstone_block",
+      "recipe2": "arsmagicalegacy:sunstone"
+    }
+  ]
+}

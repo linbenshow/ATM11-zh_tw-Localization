@@ -1,0 +1,33 @@
+{
+  "name": "天線",
+  "icon": "xnet:antenna",
+  "category": "rftoolsbase:category_xnet_wireless",
+  "extra_recipe_mappings": {
+    "xnet:antenna": 0,
+    "xnet:antenna_base": 0,
+    "xnet:antenna_dish": 0
+  },
+  "sortnum": 20,
+  "pages": [
+    {
+      "type": "text",
+      "text": "無線路由器需要在頂部安裝天線。普通天線提供短射程，天線基座可以改善射程，而天線盤則能實現無限範圍。"
+    },
+    {
+      "type": "text",
+      "text": "更高等級的天線在每個頻道上消耗的RF更多。請檢視物品提示框以瞭解配置的範圍和RF/t消耗。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "xnet:antenna"
+    },
+    {
+      "type": "crafting",
+      "recipe": "xnet:antenna_base"
+    },
+    {
+      "type": "crafting",
+      "recipe": "xnet:antenna_dish"
+    }
+  ]
+}

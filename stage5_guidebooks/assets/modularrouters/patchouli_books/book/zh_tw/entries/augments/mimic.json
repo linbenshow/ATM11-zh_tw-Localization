@@ -1,0 +1,15 @@
+{
+  "name": "模仿拓展",
+  "category": "modularrouters:augments",
+  "icon": "modularrouters:mimic_augment",
+  "pages": [
+    {
+      "type": "text",
+      "text": "此升級件只能新增到 $(l:modules/extruder_2)擠壓機模組 Mk2/$ 中。$(p)安裝後，該模組擠出的任何假方塊都會獲得其所模仿方塊的屬性，例如 $(item)黑曜石/$ 難以破壞，$(item)螢光石/$ 會發光，$(item)紅石方塊/$ 會發出紅石訊號。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modularrouters:mimic_augment"
+    }
+  ]
+}

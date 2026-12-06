@@ -1,0 +1,17 @@
+{
+  "name": "盾反",
+  "icon": "minecraft:enchanted_book",
+  "category": "apotheosis:enchanting/enchantments",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)盾反$()是一個盾牌魔咒。$(p)它使所有被格擋的攻擊對攻擊者造成部分傷害。$(p)更確切地說，被格擋的傷害有15%被反彈回來。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "反彈的傷害會轉化為魔法傷害。$(p)足夠高的$(9)盾反$()等級會造成比原來更多的傷害。"
+    }
+  ]
+}

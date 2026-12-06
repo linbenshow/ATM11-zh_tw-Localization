@@ -1,0 +1,11 @@
+{
+  "name": "測試條目",
+  "icon": "minecraft:writable_book",
+  "category": "enderio:test_category",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "這是一個測試條目，但它應該會顯示出來！"
+    }
+  ]
+}

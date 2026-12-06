@@ -1,0 +1,43 @@
+{
+  "name": "高階鐳射聯結器",
+  "icon": "laserio:laser_connector_advanced",
+  "sortnum": 2,
+  "category": "laserio:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "高階鐳射聯結器和$(l:laserio:laser_connector)鐳射聯結器$(/l)功能一致，可以連線至最遠 8 格內的基礎聯結器和節點。$(br2)但是，它們只能與一個高階聯結器相連，形成聯結器對。對內高階聯結器的連線範圍沒有距離上限——甚至能跨越維度！"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "高階鐳射聯結器",
+      "images": [
+        "laserio:textures/book/entries/laser_connector_advanced1.png"
+      ],
+      "border": true,
+      "text": "兩個互相連線的高階聯結器"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "如果某個高階聯結器已經處於對中，再試圖連線至另一個高階聯結器，則原來的連線會斷開，同時形成新連結。$(br2)手持$(l:laserio:laser_wrench)鐳射扳手$(/l)看向高階聯結器時，它會顯示相連的高階聯結器的座標。"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "相連座標",
+      "images": [
+        "laserio:textures/book/entries/laser_connector_advanced2.png"
+      ],
+      "border": true,
+      "text": "顯示相連的高階聯結器的座標"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "高階鐳射聯結器$(l)不會$()載入區塊，這一任務需要靠你去完成！未載入區塊內的節點不會運作。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "高階鐳射聯結器",
+      "recipe": "laserio:laser_connector_advanced"
+    }
+  ]
+}

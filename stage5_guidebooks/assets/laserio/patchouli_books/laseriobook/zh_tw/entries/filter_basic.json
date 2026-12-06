@@ -1,0 +1,16 @@
+{
+  "name": "基礎過濾器",
+  "sortnum": 1,
+  "category": "laserio:filters",
+  "icon": "laserio:filter_basic",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "過濾器用於限制容器中的何種物品能夠透過。$(br2)過濾器裡的欄位都是“幽靈欄位”，它們不真的儲存物品，只是顯示物品圖示而已。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "如果安裝了 JEI，你可以直接從 JEI 拖拽物品。只需在 JEI 左鍵點選某個物品放進過濾器欄位即可。"
+    }
+  ]
+}

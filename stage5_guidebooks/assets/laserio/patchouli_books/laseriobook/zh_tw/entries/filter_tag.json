@@ -1,0 +1,29 @@
+{
+  "name": "標籤過濾器",
+  "sortnum": 2,
+  "category": "laserio:filters",
+  "icon": "laserio:filter_tag",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "標籤過濾器允許根據資源的標籤進行過濾。$(br2)標籤是 Minecraft 用於分類相似物品的方法。例如，我們能在右邊看到鐵錠擁有 “forge:ingots” 標籤，金錠、銅錠、錫錠之類的也一樣。$(br2)標籤過濾器可以只用一個詞條來過濾所有的錠！"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "標籤介面",
+      "images": [
+        "laserio:textures/book/entries/filter_tag.png"
+      ],
+      "border": true,
+      "text": "標籤介面"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "首先，在右上角的欄位放置一個物品。該物品的一系列標籤將以$(#0000ff)藍色$()字顯示。點選你想新增的標籤，按下“+”按鈕。按住 Shift 點選“+”按鈕將所有標籤加入列表。$(br2)要移除標籤，選擇並點選“-”按鈕。$(br2)你也可以透過 Shift 點選來自動新增/移除標籤。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "“X”按鈕將清空列表。$(br2)此列表採用“或”邏輯，意味著一個物品只需符合列表中任意一個標籤就會被匹配到。$(br2)標籤過濾器不支援 NBT 檢測，因為沒有意義。"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "菠蘿紅腸披薩",
+  "icon": "croptopia:pineapple_pepperoni_pizza",
+  "category": "croptopia:meals",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:pineapple_pepperoni_pizza",
+      "text": "菠蘿意式臘腸披薩的配方。菠蘿屬於披薩。"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "玩家訪問器",
+  "sortnum": 21,
+  "category": "justdirethings:machines",
+  "icon": "justdirethings:playeraccessor",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "玩家訪問器是一個實用方塊，功能獨特。它能夠讓其他機器與玩家的物品欄直接互動。漏斗、管道等外部系統可由此直接向玩家物品欄輸入輸出物品，是連線玩家和自動化儲存系統的橋樑。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "介面中的按鈕可以設定各面能訪問何種欄位。$(br2)例如，可以讓“上”面用於穿戴或脫下盔甲，“下”面用於互動副手槽。"
+    }
+  ]
+}

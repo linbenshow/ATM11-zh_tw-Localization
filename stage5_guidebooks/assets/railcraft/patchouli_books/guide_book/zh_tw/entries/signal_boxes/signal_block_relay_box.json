@@ -1,0 +1,15 @@
+{
+  "name": "訊號中繼盒",
+  "icon": "railcraft:signal_block_relay_box",
+  "category": "railcraft:signal_boxes",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "訊號中繼盒最多可與另外兩個訊號機或中繼器配對。它既可以用作訊號區塊的尾部封口，也可以用作擴充套件器。當用作擴充套件器時，可以讓訊號區塊繞過拐角延伸，並作為一個單一的訊號區塊執行。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "此外，中繼器還可以配置為發出紅石訊號，並充當控制器。它也可以像訊號接收盒一樣，放置在訊號控制盒和訊號計數盒的相鄰位置。"
+    }
+  ]
+}

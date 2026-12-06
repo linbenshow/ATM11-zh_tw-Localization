@@ -1,0 +1,12 @@
+{
+  "name": "墨西哥配菜玉米餅",
+  "icon": "croptopia:tostada",
+  "category": "croptopia:meals",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:tostada",
+      "text": "墨西哥配菜玉米餅的配方。"
+    }
+  ]
+}

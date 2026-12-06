@@ -1,0 +1,20 @@
+{
+  "name": "傳送模組 Mk2",
+  "category": "modularrouters:modules",
+  "icon": "modularrouters:sender_module_2",
+  "pages": [
+    {
+      "type": "text",
+      "text": "此模組的行為類似於$(l:modules/sender_1)傳送模組 Mk1/$，但擁有更強大的容器定位能力：$(li)目標容器最遠可在 24 格之外（使用$(l:augments/range_up)範圍擴充升級/$最遠可達 48 格）。$(li)無需$(italic)保持清晰的視線/$。"
+    },
+    {
+      "type": "text",
+      "text": "$(li)要選擇目標容器，請手持傳送模組 Mk2 $(thing)潛行右鍵點選/$目標。你會收到一條確認訊息。$(li)手持已設定目標的傳送模組 Mk2 時，被選中的方塊將會高亮顯示。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modularrouters:sender_module_2",
+      "recipe2": "modularrouters:sender_module_2_x4"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "終界珍珠填充器",
+  "icon": "rftoolspower:pearl_injector",
+  "category": "rftoolsbase:category_rftoolspower_powergeneration",
+  "extra_recipe_mappings": {
+    "rftoolspower:pearl_injector": 0
+  },
+  "sortnum": 40,
+  "pages": [
+    {
+      "type": "text",
+      "text": "終界珍珠填充器會將終界珍珠注入$(l:rftoolsbase:powergeneration/endergenic)終界能發電機$(/l)中。將其朝向發電機放置，或直接放在發電機下方。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolspower:pearl_injector"
+    },
+    {
+      "type": "text",
+      "text": "收到紅石脈衝時，它會將一顆終界珍珠轉化為注能珍珠並注入其中。如果目標發電機中已持有珍珠，新的珍珠將會丟失。"
+    }
+  ]
+}

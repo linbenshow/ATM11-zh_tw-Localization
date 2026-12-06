@@ -1,0 +1,12 @@
+{
+  "config.jade.plugin_dimstorage.dim_block_base": "啟用維度箱自訂視覺化顯示",
+  "config.jade.plugin_dimstorage.dim_tank": "啟用維度儲罐自訂視覺化顯示",
+  "gui.dimstorage.amount": "存量：%s mb",
+  "gui.dimstorage.liquid": "液體：%s",
+  "gui.dimstorage.luminosity": "亮度：%s",
+  "gui.dimstorage.temperature": "溫度：%s °C",
+  "message.dimstorage.bind_dimchest": "右鍵點擊以綁定維度箱",
+  "message.dimstorage.for_details": "查看詳情",
+  "message.dimstorage.hold": "按住",
+  "message.dimstorage.press": "按下"
+}

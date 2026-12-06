@@ -1,0 +1,18 @@
+{
+  "name": "翻譯模組",
+  "icon": "mffs:translation_module",
+  "category": "mffs:projector_modules",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "mffs:translation_module",
+      "link_recipe": true,
+      "text": "$(5)移動模組$()可以放入$(l:mffs:machines/projector)力場投射器$()的力場欄位中，用於偏移所投射力場的位置。將$(5)移動模組$()放入對應方向的力場欄位，即可將力場朝各個方向移動。每個模組可使力場移動1格。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mffs:translation_module",
+      "text": "合成 $(5)識別符號翻譯 (Identifier Translation)$()。"
+    }
+  ]
+}

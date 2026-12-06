@@ -1,0 +1,175 @@
+{
+  "quest.0EA327E405EDFF02.quest_desc": [
+    "將 &#9C6C35乙炔&r 與 &#DEAB6D鹽酸&r 混合，將得到 &#F783F3氯乙烯&r。"
+  ],
+  "quest.75619C7174C6703C.quest_desc": [
+    "離心分離鈾粉將得到一些鈾的同位素，這些同位素可以進一步加工成更好的棒材。"
+  ],
+  "quest.58F7C11C241DD7A4.quest_subtitle": "效率很重要",
+  "quest.6A9AE3514B5151C9.quest_desc": [
+    "&#CFB951鐵鉻鋁合金線圈&r 將允許我們處理 &#C356C4粗鈦&r，以得到 &#DF9DE0鈦熱錠&r。這個過程需要 &#D49B70硫酸錳溶液&r。"
+  ],
+  "quest.3FE2A649F07DF28D.quest_subtitle": "你可以粉碎極限反應堆的鈽礦石以獲得鈽粉",
+  "quest.09BE81548CD81068.quest_desc": [
+    "你終於製作出了製造 &#FFEB6EAllthemods 星星&r 所需的元件！！"
+  ],
+  "quest.3891F8D4201E6BFD.quest_desc": [
+    "&#EBA844鐵鉻鋁合金錠&r 可以加工成細線，然後可以塑造成電纜，最終制成 &#EBA844鐵鉻鋁合金線圈&r。 ",
+    "",
+    "&#EBA844鐵鉻鋁合金線圈&r 允許我們的 &#816DF7電力高爐&r 在更高的 &#F76D6D溫度&r 下執行，從而允許更多的配方生效。",
+    "",
+    "你必須在 &#816DF7電力高爐&r 的GUI中切換線圈。",
+    "",
+    "{image:atm:textures/questpics/modernindustrialization/switch_to_kanthal.png width:150 height:75 align:center}"
+  ],
+  "quest.31CB278B4BA7B25E.quest_subtitle": "這很合理",
+  "quest.0B60DA8F65E5DF06.quest_desc": [
+    "你可以透過多種方式將 &#A140A1粗鎢&r 粉碎，以獲得 &#C452C4鎢粉&r。"
+  ],
+  "quest.386ABEB4249D157D.quest_desc": [
+    "一個單一的 &#919191單晶矽&r 可以被切割成 32 個 &#8FA4B5矽晶圓&r。"
+  ],
+  "quest.0C229BE9B57269EF.quest_desc": [
+    "&#EBA844鐵鉻鋁合金粉&r 必須在 &#816DF7電力高爐&r 中熔鍊。"
+  ],
+  "quest.50F97171D25CD2EE.quest_desc": [
+    "&#6EDDFF渦輪升級&r 每個升級可增加 &#FFEB6E512EU/t&r 的容量。"
+  ],
+  "quest.32D3818F3455F152.title": "尚未實裝",
+  "quest.7AF6C95816E82861.quest_desc": [
+    "將 &#5B75D4化學反應的 &#8F49C4氘&r 與 &#AABBFA氧氣&r 反應，將得到 &#9C51DB重水&r。這可以重新放入 &#45BF56反應堆&r 中。"
+  ],
+  "quest.22B8D57337944D9C.quest_desc": [
+    "現在可以將 &#DF9DE0鈦熱錠&r 在 &#5CD1CF真空冷卻機&r 中冷卻，以獲得可用的 &#F069F0鈦錠&r。"
+  ],
+  "quest.672B69448F1D458B.quest_desc": [
+    "&#FAAD28熱交換器&r 是 &#4D7DFF極限反應堆&r 渦輪愛好者的天堂。這臺機器可以產生驚人的大量蒸汽。"
+  ],
+  "quest.267A357B28228694.quest_desc": [
+    "在 &#5EC7E6化學反應釜&r 中使用 &#A1A1A1苯乙烯-丁二烯橡膠&r、&#D15EE6氬氣&r、&7銻粉&r、&#5ED2E6鋁粉&r 和 &#5D76C2矽晶圓&r，可以製造出 &#4DB85E隨機存取儲存器&r。"
+  ],
+  "quest.4F870252E9FB1A41.quest_desc": [
+    "反應堆可以透過燃料棒供能，這些是最基本的燃料棒，你可以製作它們。"
+  ],
+  "quest.75619C7174C6703C.title": "鈾粉離心分離",
+  "quest.66E78F599CD50579.quest_subtitle": "它們不會爆炸",
+  "quest.00C95A190BE2CBF9.title": "高階蒸餾",
+  "quest.3B1CDC2DD05CAE80.quest_desc": [
+    "將 &#F36EF5聚氯乙烯&r 與 &#6EBAF5鉑板、&#C4C362鎘電池&r、&#F7BB57退火銅電纜&r 和 &#57BFF7數位電路板&r 混合，將得到 &#EBE56E處理單元板&r。"
+  ],
+  "quest.31CB278B4BA7B25E.title": "空氣離心分離",
+  "quest.011B8BD02D80DDD4.quest_desc": [
+    "你可以在世界各地輕鬆找到 &#6E2D6E鎢礦石&r。將其破壞後可以獲得 &#A140A1粗鎢&r。"
+  ],
+  "quest.0CD36928116E868E.quest_desc": [
+    "&#F783F3氯乙烯&r 可以與 &#9683F7小堆鉛粉&r 或 &#FEA8FF小堆鉻粉&r 混合，以獲得 &#F36EF5聚氯乙烯&r。"
+  ],
+  "quest.3003598CE8B1FAAA.title": "更高階的元件",
+  "quest.58F7C11C241DD7A4.quest_desc": [
+    "&#6AADD9蒸餾塔&r 是 &#A3D2F0蒸餾室&r 的升級版。其主要優勢是它能為相同的輸入提供多種輸出。",
+    "",
+    "要構建這個結構，你必須開啟 &#6AADD9蒸餾塔&r 方塊的GUI並選擇高度。高度取決於你需要多少輸出。要處理 &#76759E原油&r，你需要3個方塊的高度。"
+  ],
+  "quest.5B45AB96953FA61C.title": "數字時代",
+  "quest.2A95F4F998835B43.quest_subtitle": "9 粒 → 1 錠",
+  "quest.6F183B06683D1213.quest_desc": [
+    "&#EBA844鐵鉻鋁合金熱錠&r 可以在 &#6DC0F7真空冷卻機&r 中冷卻。"
+  ],
+  "quest.6F3974CAAA555FD0.quest_subtitle": "管理這些RAM",
+  "quest.66E78F599CD50579.quest_desc": [
+    "&#49C472核反應堆&r 允許你處理更高階的資源。我們將使用它來生成 &#8F49C4氘&r 和 &#EB5266氚&r。",
+    "",
+    "這個資源列表將幫助你建造一個 \"大型\" 反應堆。任何更小的尺寸都不推薦，因為其速度和效率。",
+    "{@pagebreak}",
+    "製造高效反應堆的細節過於複雜，無法在這裡提供。不過，我將為你提供最佳的設計方案。",
+    "",
+    "這是一個 &#49C472大型反應堆&r 設計，用於生產 &#8F49C4氘&r。",
+    "{image:atm:textures/questpics/modernindustrialization/large_reactor.png width:100 height:100 align:center}",
+    "",
+    "這是一個 &#49C472極端尺寸的反應堆&r 設計，用於生產 &#EB5266氚&r。",
+    "",
+    "{image:atm:textures/questpics/modernindustrialization/largest_reactor.png width:100 height:100 align:center}"
+  ],
+  "quest.226187AA3F1B6DB1.quest_desc": [
+    "將 &#D4C35D沙子&r、&8燧石&r、&#8DF0EE氮氣&r 和 &#69C9C7甲苯&r 混合，將得到 &#D66D40工業TNT&r。"
+  ],
+  "quest.024BD22824C7F53A.quest_desc": [
+    "蒸餾 &#F0C87D蒸汽裂解石腦油&r 將會得到 &#8FD5E3甲苯&r。"
+  ],
+  "quest.3003598CE8B1FAAA.quest_subtitle": "更先進的技術",
+  "quest.282A23C3E7561796.quest_desc": [
+    "&#94C0E3處理陣列&r 是一個大型多方塊結構，允許你模擬並行執行的機器。最大並行運算元為 &#94E3A264&r。",
+    "",
+    "要構建這個多方塊結構，首先在控制器方塊的GUI中選擇你想要模擬的並行機器數量。",
+    "",
+    "{image:atm:textures/questpics/modernindustrialization/proc_array_gui.png width:175 height:100 align:center}",
+    "",
+    "{@pagebreak}",
+    "要使用這臺機器，你需要將想要模擬的機器放入GUI右側的插槽中。你需要的機器數量與你想要的運算元量相同。",
+    "",
+    "此外，&#94C0E3處理陣列&r 通常接受所有升級。"
+  ],
+  "quest.36D35C35BBC0A555.quest_subtitle": "效率最高的",
+  "quest.22B8D57337944D9C.title": "&#F069F0鈦錠",
+  "quest.4A06CCE1FE0F333C.quest_desc": [
+    "將 &#74C3DB進氣口&r 放入 &#46CAF2真空冷卻機&r 中，將得到 &#B5E7F7液態空氣&r。"
+  ],
+  "quest.23DB52ECA259F36D.quest_desc": [
+    "在 &#45BF56反應堆&r 中使用重水將產生 &#EB5266氚&r 和 &#C09EDE重水蒸汽&r。",
+    "",
+    " &#EB5266氚&r 用於高階元件，而 &#C09EDE重水蒸汽&r 可以在 &#DEAB47熱交換器&r 中回收為 &#8C47C9重水&r。"
+  ],
+  "quest.3FE489E6B1FAC24B.quest_subtitle": "回收耗盡的棒材",
+  "quest.1A83615B7E1D3540.quest_desc": [
+    "將 &9水&r 放入裝有燃料的 &#45BF56反應堆&r 中，將得到 &#8F49C4氘&r。還有其他方法可以得到它，但使用 &#45BF56反應堆&r 是最快的方式。"
+  ],
+  "quest.00C95A190BE2CBF9.quest_desc": [
+    "要獲得 &#994ABA苯乙烯&r，你必須讓 &#C2C969鐵粉&r 與 &#69C9B6乙苯&r 和 蒸汽反應。 &#69C9B6乙苯&r 是透過蒸餾 &#CDCF95蒸汽裂解石腦油&r 得到的產物。"
+  ],
+  "quest.352A226915809E1B.quest_desc": [
+    "現在，&#A57DE3打包機&r 允許我們將 &#7DD2E3不鏽鋼&r、&#B37DE3鎢&r 和 &#E37DDB鈦錠&r 合併成一種新的 &#3946E3防爆混合錠&r。 "
+  ],
+  "quest.7C73740F1B515F2C.quest_desc": [
+    "&#C452C4鎢粉&r 需要被分解成更小的顆粒，以便進行處理。"
+  ],
+  "quest.5A4406F89DB802F0.quest_desc": [
+    "&#BB95CF苯乙烯&r 與 &#D46C85丁二烯&r 反應，將得到 &#827AFF苯乙烯-丁二烯&r。"
+  ],
+  "quest.78EC7D19BE24FE06.quest_subtitle": "它不會爆炸",
+  "quest.40F2EDB9384CE782.quest_desc": [
+    "蒸餾 &#DBE37F蒸汽裂解輕燃油&r 將會得到 &#9C6C35乙炔&r 作為產物。"
+  ],
+  "quest.3601DD545E1D11B4.quest_desc": [
+    "&#DD91ED氬氣&r 與 &#83729E矽粉&r 和 &#AAA0BA小堆銥粉&r 反應，將得到 &#919191單晶矽&r。",
+    "",
+    "&#AAA0BA銥&r 是在主世界中以礦石形式存在的。"
+  ],
+  "quest.35FDC436DE07635F.quest_desc": [
+    "&#DB62DE內爆壓縮機&r 利用爆炸的力量來結合資源。它可以用來更高效地獲得 &#8762DE防爆合金錠&r，以及許多其他有用的資源。"
+  ],
+  "quest.633D6361DA680C75.quest_desc": [
+    "將 &#E6ED98輕燃油&r 與蒸汽混合，將得到 &#DBE37F蒸汽裂解輕燃油&r。"
+  ],
+  "quest.31CB278B4BA7B25E.quest_desc": [
+    "離心分離 &#B5E7F7液態空氣&r 將會得到三種產物：&#A5CAD9氧氣&r、&#78ADC2氮氣&r 和 &#DD91ED氬氣&r。我們將使用這個 &#DD91ED氬氣&r 來進行下一步操作。"
+  ],
+  "quest.4A618CA66AD6223D.quest_subtitle": "甚至更多的輸入功率",
+  "quest.39A0BA6E2A72A681.quest_desc": [
+    "將 &#99F0F0不鏽鋼&r、&#ADDBDB鋁&r 和 &#E9A8F7鉻粉&r 混合，將得到 &#EBA844鐵鉻鋁合金粉&r。"
+  ],
+  "quest.3ACC27B786CDCF22.quest_desc": [
+    "一個 &#3ABEC7電動壓縮機 允許你將 &#CE5ADB小堆鎢粉&r 轉化為 &#AF22BF鎢粒&r。"
+  ],
+  "quest.3CB05026BC4C5577.quest_desc": [
+    "目前，你可以非常低效地在 &#6F93C7電動壓縮機&r 中使用 &#3946E3防爆混合錠&r 來製造 &#986FC7防爆合金板&r。"
+  ],
+  "task.08F68CC089765088.title": "繞過技巧",
+  "quest.672B69448F1D458B.quest_subtitle": "蒸汽加速",
+  "quest.3A0C8BCE197A448B.quest_desc": [
+    "&#827AFF苯乙烯-丁二烯&r 可以與 &#9683F7小堆鉛粉&r 或 &#FEA8FF小堆鉻粉&r 混合，以獲得 &#A1A1A1苯乙烯-丁二烯橡膠&r。"
+  ],
+  "quest.3FE489E6B1FAC24B.title": "獲取鈽",
+  "quest.56A4F5D301BC1E93.quest_desc": [
+    "&#6EDDFF渦輪升級&r 每個升級可增加 &#FFEB6E64EU/t&r 的容量。"
+  ]
+}

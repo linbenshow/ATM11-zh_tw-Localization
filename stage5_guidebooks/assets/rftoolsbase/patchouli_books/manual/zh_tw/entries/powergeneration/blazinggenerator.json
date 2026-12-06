@@ -1,0 +1,27 @@
+{
+  "name": "烈焰發電機",
+  "icon": "rftoolspower:blazing_generator",
+  "category": "rftoolsbase:category_rftoolspower_powergeneration",
+  "extra_recipe_mappings": {
+    "rftoolspower:blazing_generator": 0
+  },
+  "sortnum": 20,
+  "pages": [
+    {
+      "type": "text",
+      "text": "烈焰發電機透過燃燒充能烈焰桿來產生FE。普通的烈焰桿必須先在$(l:rftoolsbase:powergeneration/blazingagitator)烈焰啟用器$(/l)中處理。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolspower:blazing_generator"
+    },
+    {
+      "type": "text",
+      "text": "充能烈焰桿有兩個重要數值：輸出功率和持續時間。品質更高的充能烈焰桿能產生更多FE/t，而持續時間更長的充能烈焰桿則能讓發電機執行更久。"
+    },
+    {
+      "type": "text",
+      "text": "發電機最多可同時使用四根充能烈焰桿，並且在持續執行時效果最佳。在達到所插入充能烈焰桿的完全潛力之前，它需要時間進行預熱。"
+    }
+  ]
+}

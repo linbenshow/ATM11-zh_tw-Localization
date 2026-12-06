@@ -1,0 +1,13 @@
+{
+  "name": "暴擊傷害",
+  "icon": "minecraft:netherite_axe",
+  "category": "apotheosis:adventure/attributes",
+  "flag": "apotheosis:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)暴擊傷害$()是你的致命一擊的傷害加成。$(p)跳躍暴擊也會使用你的暴擊傷害值，而不是通常的1.5倍乘數。$(p)發現於近戰武器。"
+    }
+  ]
+}

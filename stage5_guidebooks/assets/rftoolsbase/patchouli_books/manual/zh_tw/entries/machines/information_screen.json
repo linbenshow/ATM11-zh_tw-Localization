@@ -1,0 +1,18 @@
+{
+  "name": "資訊螢幕",
+  "icon": "rftoolsbase:information_screen",
+  "category": "rftoolsbase:category_machines",
+  "extra_recipe_mappings": {
+    "rftoolsbase:information_screen": 0
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "資訊螢幕是一塊小螢幕，可以放置在機器旁邊以顯示一些資訊。預設情況下，該螢幕會顯示能量資訊，但某些機器（例如 RF工具：能量 中的能量單元）還提供額外的檢視選項"
+    },
+    {
+      "type": "text",
+      "text": "用扳手右鍵點選資訊螢幕可以切換顯示模式（如果所連線的機器支援此功能）"
+    }
+  ]
+}

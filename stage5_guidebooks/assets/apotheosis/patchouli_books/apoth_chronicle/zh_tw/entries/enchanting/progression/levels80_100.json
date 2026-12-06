@@ -1,0 +1,32 @@
+{
+  "name": "80-100級",
+  "icon": "apothic_enchanting:endshelf",
+  "category": "apotheosis:enchanting/progression",
+  "flag": "apotheosis:enchanting",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "達到90級",
+      "item": "apothic_enchanting:infused_breath",
+      "text": "達到90級需要80級附魔臺並獲得$(9)龍息$()。$(p)有了這些，你就可以製作$(9)灌注龍息$()，是製作$(9)終界書架$()的核心材料。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "達到90級",
+      "recipe": "apothic_enchanting:endshelf",
+      "recipe2": "apothic_enchanting:pearl_endshelf"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "達到100級",
+      "item": "minecraft:dragon_head",
+      "text": "附魔臺的最高等級為100級，但只有一種書架可以提供如此強大的力量。$(p)合成這種書架需要冒險進入終界外島拿到$(9)龍首$()。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "達到100級",
+      "recipe": "apothic_enchanting:draconic_endshelf",
+      "text": "單個$(9)巨龍終界書架$()提供了足夠的原始力量，可以將附魔臺從90級提升至100級。$(p)然而，它不提供其他屬性加成。"
+    }
+  ]
+}

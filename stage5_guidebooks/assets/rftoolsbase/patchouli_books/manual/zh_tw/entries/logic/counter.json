@@ -1,0 +1,20 @@
+{
+  "name": "計數器",
+  "icon": "rftoolsutility:counter",
+  "category": "rftoolsbase:category_rftoolsutility_logic",
+  "extra_recipe_mappings": {
+    "rftoolsutility:counter": 0
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "計數器是一個簡單的方塊，用於統計紅石脈衝數量，並在達到指定數值時發出紅石訊號，隨後重新開始計數。$(br2)其圖形使用者介面包含兩個數值：'計數器'（可計數的最大值）和'電流'（當前計數值）。"
+    },
+    {
+      "type": "crafting",
+      "heading": "計數器",
+      "recipe": "rftoolsutility:counter",
+      "text": "當電流值等於計數器設定值時，它會發出紅石訊號。另一個紅石脈衝將關閉該訊號並將計數器重置為0。"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Cache & temporary extraction/translation working directories
+.cache/
+stage4_gaps_extract/
+_tmp_translations/
+*.tmp
+
+# Binary release archives (distributed via GitHub Releases, not git history)
+# Note: dist/QA_REPORT.md and dist/VERSION_COMPATIBILITY.md remain tracked.
+dist/*.zip
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

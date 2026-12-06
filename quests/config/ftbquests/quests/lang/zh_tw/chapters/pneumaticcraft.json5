@@ -1,0 +1,611 @@
+{
+  "quest.53518D4ED99A242F.quest_subtitle": "想讓你的裝置看起來更酷嗎？",
+  "quest.36D72D759C4E8823.quest_subtitle": "最大：1",
+  "quest.64D34A6C3487C5DF.quest_subtitle": "無線壓力！",
+  "quest.5AEE86EB39FD4087.title": "熱量生產",
+  "quest.0D50BDEFA0319EA1.quest_desc": [
+    "這將把成品放入你的輸出箱子。"
+  ],
+  "quest.2DE7CC686B56881F.quest_desc": [
+    "保護你免受Mekanism輻射。"
+  ],
+  "quest.40F634AC38F42B88.title": "移動壓力",
+  "quest.63F6F4EBCEB914B0.quest_desc": [
+    "&3壓力室&r是由&3壓力室牆壁&r（牆面可用&3壓力室玻璃&r替代）構成的重要多方塊結構。壓力室最小可為3x3x3，最大可為5x5x5。完成此任務需要5x5x5結構所需的方塊。",
+    "",
+    "要使用壓力室，你需要使用之前製作的&3壓力管道&r將壓力匯入&3壓力室氣閥&r，記得在氣閥中安裝安全升級。&l不同配方需要不同壓力值&r。",
+    "",
+    "你需要能夠向壓力室輸入和輸出物品，這時就需要用到&3壓力室介面&r。外部為藍色表示用於輸入物品，外部為金色則表示用於輸出物品，可在任意麵上各放置一個。"
+  ],
+  "quest.5A9D6672385D3D82.quest_subtitle": "節省青金石",
+  "quest.3D819550074CA376.quest_subtitle": "始終需要",
+  "quest.6B1C06C753C10E44.quest_desc": [
+    "&3物流組態器&r可用於配置物流框架和傳輸裝置。"
+  ],
+  "quest.13F68CA518CD287C.title": "柴油",
+  "quest.43EF5513A1C52A37.quest_subtitle": "名稱越長越好",
+  "quest.4F5348D0C83C3B0D.quest_subtitle": "太陽的細胞",
+  "quest.64E2E05B228EA53E.quest_subtitle": "全新水平！",
+  "quest.3E16CF590C911129.title": "產生壓力",
+  "task.49A8320F9EA7F4BD.title": "壓縮鐵自動化",
+  "quest.230463E830D6FFEB.quest_desc": [
+    "現在我們有了塑膠，下一步是獲取一些組裝好的印刷電路板，首先在壓力室中製作一些&3空印刷電路板&r。"
+  ],
+  "quest.0D5015B8FF482D0A.quest_subtitle": "我想知道他們有沒有一日達？",
+  "quest.495DCA49B4E80852.quest_desc": [
+    "&3機槍&r是一把需要壓力和彈藥才能工作的槍。檢視工具提示以獲取更多資訊。"
+  ],
+  "quest.2DE7CC686B56881F.quest_subtitle": "最大：1",
+  "quest.7D81F2381516204D.title": "電晶體",
+  "quest.0D2F5CC96269F9E3.quest_subtitle": "蝕刻時間到！",
+  "quest.2CC56A4F06E53307.title": "用紫外線充電",
+  "quest.3334D15766A47A46.title": "自動化印刷電路板",
+  "quest.5A0860631323B5E3.quest_desc": [
+    "用&3小麥粉&r製成。可用於製作鮭魚天婦羅和酵母麵包。"
+  ],
+  "quest.6D124ACF4AE80490.quest_desc": [
+    "使用微型導彈，你可以從遠處發射爆炸！現在沒人能逃得掉！",
+    "",
+    "製作&6ATM之星&r需要這些。"
+  ],
+  "quest.7395B41685F4BC1A.quest_subtitle": "能量 = 壓力",
+  "quest.5D71ED16FD4E725A.quest_subtitle": "最大：1",
+  "quest.7395B41685F4BC1A.title": "來自能量的壓力",
+  "quest.461C8F1E88AA58D9.quest_desc": [
+    "這些可用於使用氣動工藝液體桶裝版本的配方中。",
+    "",
+    "當一個&3流體儲罐&r放置在另一個&3流體儲罐&r上方並使用扳手連線時，它們會合併成一個大儲罐。",
+    "",
+    "{image:pneumaticcraft:textures/patchouli/small_tanks.png width:250 height:250 align:center fit:true}"
+  ],
+  "quest.3E16CF590C911129.quest_desc": [
+    "&3空氣壓縮機&r是製造壓力的簡單方法，只需放入一些可燃物品，然後見證奇蹟發生！（建議一開始至少製作3個）。"
+  ],
+  "quest.482E558BCFEE6B7E.quest_subtitle": "沒有比踩到這玩意更痛的了",
+  "quest.4B4F5341D6DBDD19.quest_subtitle": "最大：1",
+  "quest.122EDEC12C9A05D2.quest_subtitle": "要是有個簡單的解決方案就好了……",
+  "quest.68F92455A9483AD6.quest_subtitle": "你以為用鞘翅飛行就很難？",
+  "quest.54169B69725C49DF.quest_subtitle": "終於！",
+  "quest.122EDEC12C9A05D2.title": "防止爆炸？",
+  "quest.2801B7B6BF61E978.quest_desc": [
+    "&3煤油&r可用於製造汽油或用作煤油燈中的燃料。"
+  ],
+  "quest.762B8309E1A31B99.quest_desc": [
+    "每個升級增加+0.5護甲防禦和+1護甲韌性。"
+  ],
+  "quest.1427B3AB09510D20.quest_subtitle": "你做到了！",
+  "quest.0D31CD79BE6CC8D2.title": "酵母",
+  "quest.7177E49BF9ECA5CF.quest_desc": [
+    "&3溫差壓縮機&r利用熱量產生壓力！在一側放置熱源，另一側放置冷源以產生壓力。",
+    "",
+    "{image:pneumaticcraft:textures/patchouli/thermal_compressor.png width:100 height:100 align:left fit:true}"
+  ],
+  "quest.2338E5269CA23C91.quest_subtitle": "這是最好的鑽頭",
+  "quest.002163B909070CF8.quest_desc": [
+    "允許你檢視特定方塊/流體的詳細資訊，甚至能穿透牆壁。",
+    "",
+    "{image:atm:textures/questpics/pneumaticcraft/block_tracker.png width:150 height:150 align:center}"
+  ],
+  "quest.5E71F8A046C60346.title": "發電",
+  "quest.26BEA64C80ECE1A6.quest_desc": [
+    "每個&3物流框架&r可用於不同型別的自動化。"
+  ],
+  "quest.7953C87C488A2AF7.quest_desc": [
+    "讓你像鋼鐵俠一樣飛行。",
+    "",
+    "靴子一次只能安裝一級此升級。每級會比前一級消耗更多壓力。",
+    "",
+    "請使用這些升級，不要只是製作它們。"
+  ],
+  "quest.61AD2207E770CD7F.quest_desc": [
+    "讓你可以從更遠的地方拾取物品和經驗。"
+  ],
+  "quest.75D3F3C1D4A3EAA2.title": "移動熱量",
+  "quest.5C7D9BCDF19B86BD.quest_subtitle": "安全！",
+  "quest.72C09FD89C28B1EC.quest_subtitle": "現在我們有所進展了",
+  "quest.4C0D00B5305117A1.quest_desc": [
+    "&3哨戒炮&r可以放置在某處，並設定為在範圍內的生物或玩家出現時攻擊。它只需要一些機槍彈藥。",
+    "",
+    "{image:pneumaticcraft:textures/patchouli/sentry_turret.png width:100 height:100 align:left fit:true}"
+  ],
+  "quest.2E8F851A4E98F741.quest_subtitle": "壓縮鐵俠",
+  "quest.7D81F2381516204D.quest_subtitle": "成品PCB所需",
+  "quest.7386A8433698946C.quest_subtitle": "最大：1",
+  "quest.0D9560C8E247F9E7.quest_subtitle": "最大：1",
+  "quest.04BE9F63E6003475.quest_desc": [
+    "&3液化石油氣&r可用於製造熔融塑膠。"
+  ],
+  "quest.7770F0D62457096D.quest_desc": [
+    "雖然這些任務不會涉及無人機，但它們非常棒！如果你有興趣，可以研究一下如何使用它們。"
+  ],
+  "quest.64E2E05B228EA53E.quest_desc": [
+    "&3高階壓力管道&r是目前最好的壓力管道，能夠承受20 bar的壓力！",
+    "",
+    "雖然它們本身已經很出色，但還可用於一些更酷的配方中。"
+  ],
+  "quest.46BE62C20C720D10.quest_subtitle": "最大：1",
+  "quest.715B86DC82EA636B.title": "來自液體的壓力",
+  "quest.68F92455A9483AD6.title": "噴氣靴",
+  "quest.681A3F31FB242555.quest_desc": [
+    "&3乙醇&r可用於製造生物柴油。"
+  ],
+  "quest.5E71F8A046C60346.quest_desc": [
+    "誰說氣動工藝不能發電？",
+    "",
+    "&3氣動能源爐&r允許你將壓力轉換為FE。檢視工具提示或在PNC:R中閱讀以瞭解其工作原理。"
+  ],
+  "quest.0AEAEA976ED0C470.quest_subtitle": "電線在哪？",
+  "quest.423B8DA485C1308C.quest_subtitle": "氣體，氣體，氣體",
+  "quest.2801B7B6BF61E978.title": "煤油",
+  "quest.482E558BCFEE6B7E.quest_desc": [
+    "&3建築磚&r是很酷的建築方塊，小心它們會造成傷害。再次合成可以使它們變得光滑。"
+  ],
+  "quest.0E65BE9460B74000.quest_desc": [
+    "物流框架需要連線到&3物流管道模組&r才能工作。",
+    "",
+    "{image:pneumaticcraft:textures/patchouli/logistics_module.png width:100 height:100 align:left fit:true}"
+  ],
+  "quest.3CFE522A4B7CC2EC.quest_subtitle": "比普通箱子更好",
+  "quest.68F92455A9483AD6.quest_desc": [
+    "只有當你使用過噴氣靴後才會看到此任務。",
+    "",
+    "使用噴氣靴不可能不受傷，甚至不要嘗試……"
+  ],
+  "quest.32C3E14578D48E6C.quest_desc": [
+    "就像普通的&3壓力管道&r一樣，只是這些可以承受10巴的壓力。"
+  ],
+  "quest.602C3E88D96F8843.quest_desc": [
+    "將充能的空印刷電路板放入蝕刻槽中，加入一些蝕刻酸和熱量，你將得到一個&3未組裝的印刷電路板&r。"
+  ],
+  "quest.74015945716FD10A.quest_subtitle": "可配置的漏斗",
+  "quest.31BCE63F5E016323.quest_desc": [
+    "&3太陽能壓縮機&r透過使用陽光產生壓力，溫度越高，產生的壓力越多。",
+    "",
+    "但是，小心，如果它變得太熱，它會故障，你需要修復它。"
+  ],
+  "quest.7953C87C488A2AF7.quest_subtitle": "最大：1",
+  "quest.40924F0D64253A38.quest_subtitle": "消失！",
+  "quest.0672462DA3599484.quest_subtitle": "512,000mb",
+  "quest.4FCC20D9F8F87B2F.quest_desc": [
+    "&3氣動扳手&r用於移動或拆除你的機器和管道。"
+  ],
+  "quest.461C8F1E88AA58D9.quest_subtitle": "32,000mb",
+  "quest.40F634AC38F42B88.quest_subtitle": "什麼壓力？",
+  "quest.3334D15766A47A46.quest_desc": [
+    "使用鐳射組裝程式，你可以加速&3未組裝的印刷電路板&r的生產。只需將一個空印刷電路板放入輸入箱子，泵入一些壓力並等待。"
+  ],
+  "quest.521656D425E2FDBA.quest_desc": [
+    "比二級升級更快。"
+  ],
+  "quest.7040CA41C0A3C2F2.title": "&9PCB藍圖",
+  "quest.2338E5269CA23C91.quest_desc": [
+    "&3獄髓鑽頭&r是最好的鑽頭，甚至比鑽石鑽頭更好。"
+  ],
+  "quest.325483DEB0C602F8.quest_desc": [
+    "此任務由&6AllTheMods Staff&r或&2社群貢獻者&r為在AllTheMods模組包中使用而編寫。",
+    "",
+    "由於所有&6AllTheMods&r包都在&e保留所有權利&r下許可，未經明確許可，此任務不允許在任何非&6AllTheMods Team&r釋出的公共包中使用。",
+    "",
+    "此任務有意隱藏，如果你看到這個，你正處於編輯模式。"
+  ],
+  "quest.00D7BCC68D971A53.quest_subtitle": "最大：1",
+  "quest.2C5D78630C7AD57F.quest_desc": [
+    "增加範圍，在不同物品中使用時效果不同。"
+  ],
+  "quest.65E2AF881709C896.quest_desc": [
+    "你將需要的最重要材料之一是&3強化石頭&r，先用壓縮鐵和一些普通石頭製作32個開始。"
+  ],
+  "quest.2E8F851A4E98F741.title": "氣動裝甲",
+  "quest.7395B41685F4BC1A.quest_desc": [
+    "&3通量壓縮機&r可以使用能量產生大量壓力。只需泵入一些FE能量，它就會開始生成壓力。如果你有足夠的FE能量，這可能是產生壓力最簡單的方法。"
+  ],
+  "quest.521656D425E2FDBA.quest_subtitle": "最大：1",
+  "quest.7BFC24607189B6D0.quest_subtitle": "最大：1",
+  "quest.22572456571C3F8D.quest_desc": [
+    "&3充氣管道模組&r會為它指向的容器中的任何可加壓物品減壓。"
+  ],
+  "quest.39F142224D5210A9.quest_desc": [
+    "&3生物柴油&r可用於製造&3潤滑劑&r和&3熔融塑膠&r。"
+  ],
+  "quest.5D7B34761E8FD212.quest_desc": [
+    "&3靜電壓縮機&r從閃電中產生大量壓力。",
+    "",
+    "更多資訊請檢視JEI中的“資訊”標籤頁。",
+    "",
+    "{image:pneumaticcraft:textures/patchouli/electrostatic_compressor.png width:100 height:100 align:left fit:true}"
+  ],
+  "quest.61AD2207E770CD7F.quest_subtitle": "最大：6",
+  "quest.0D5015B8FF482D0A.title": "亞馬龍",
+  "quest.54169B69725C49DF.quest_desc": [
+    "將液態塑膠放置在地上，或者將一些儲存在帶有導熱框架的箱子中，就能得到&3塑膠片&r！"
+  ],
+  "quest.09BA45CBBFB4AE26.quest_subtitle": "總是需要",
+  "quest.3F9CCCFEF4E84166.title": "更好的熱量生產",
+  "quest.002163B909070CF8.quest_subtitle": "最大：1",
+  "quest.0A912B2E2BE34920.quest_subtitle": "石油鑽探",
+  "task.13266875BDB5077D.title": "保留所有權利",
+  "quest.40F634AC38F42B88.quest_desc": [
+    "要移動壓力，你需要獲得&3壓力管道&r。你可能會問什麼壓力？繼續任務線看看它們的用途。"
+  ],
+  "quest.0A912B2E2BE34920.quest_desc": [
+    "雖然你可以在地表找到原油，但鑽井是獲取大量石油的好方法。首先使用&3地震感測器&r直到在你下方找到石油，然後使用裝滿鑽桿的&3氣舉&r進行石油鑽探。（這需要壓力才能工作）。",
+    "",
+    "{image:pneumaticcraft:textures/patchouli/oil_pumping.png width:200 height:200 align:right fit:true}"
+  ],
+  "quest.0D5015B8FF482D0A.quest_desc": [
+    "我們需要使用&3亞馬龍平板電腦&r從&3亞馬龍&r訂購一些東西以繼續進展。要使用它，按住潛行右鍵點選一個箱子和一個流體儲罐，將你的貨幣（綠寶石等）放入連結的容器中，然後訂購一些東西。你會看到一個亞馬龍無人機下來取走你的錢，另一個亞馬龍無人機來交付你訂購的東西。",
+    "",
+    "{image:atm:textures/questpics/pneumaticcraft/amadron_drone.png width:300 height:150 align:center}"
+  ],
+  "quest.09BA45CBBFB4AE26.quest_desc": [
+    "這個模組的下一階段需要你建立&3流水作業&r。&3流水作業&r的主要元件是&3裝配臺&r。",
+    "",
+    "這裡是壓力將要去的地方。"
+  ],
+  "quest.6674270897997BF7.quest_desc": [
+    "讓你跳得比平時更高，並使你具有彈性，從而實現更快的移動。",
+    "",
+    "護腿一次只能安裝一級此升級。"
+  ],
+  "quest.00D7BCC68D971A53.quest_desc": [
+    "附近的生物將自動被追蹤，即使隔著牆壁。如果是敵對生物，當它盯上你時你會收到警告。"
+  ],
+  "quest.7B2008977702D0C8.quest_subtitle": "RF或FE發生了什麼？",
+  "quest.520EFA7F446AFBF2.quest_desc": [
+    "&3潤滑油&r可用於製造鑽頭。"
+  ],
+  "quest.7D6B4AEF806AF62E.quest_desc": [
+    "100%太快了！儘量別死！"
+  ],
+  "quest.495DCA49B4E80852.quest_subtitle": "砰砰！",
+  "quest.30AD7B15682E4D0E.quest_desc": [
+    "一個智慧告示牌，可以儲存和顯示任意數量的文字，縮放使文字始終適應。",
+    "",
+    "用任何染料右鍵點選可重新著色瓷磚，你可以獨立地對邊框和背景進行著色。"
+  ],
+  "quest.04BE9F63E6003475.title": "液化石油氣",
+  "quest.74AE214747A3DB1A.quest_subtitle": "調高它！",
+  "quest.00075A5F9AC120ED.quest_subtitle": "總是需要",
+  "quest.63F6F4EBCEB914B0.quest_subtitle": "加壓！",
+  "quest.2AED15E3AC0346FE.quest_subtitle": "非常有用的東西",
+  "quest.6674270897997BF7.quest_subtitle": "最大：1",
+  "quest.23737103592776C2.quest_desc": [
+    "&3煤油燈&r是一個很好的光源，使用燃料（煤油最佳）來產生光。"
+  ],
+  "quest.3D819550074CA376.quest_desc": [
+    "物品需要先放置在這裡，然後才能被重新拾取。"
+  ],
+  "quest.122EDEC12C9A05D2.quest_desc": [
+    "我是不是忘了提所有東西都可能爆炸？……",
+    "",
+    "幸運的是有一個簡單的解決方案！將&3安全升級&r放入機器中，確保它們不會爆炸，把這些放入任何可以放入的機器中。"
+  ],
+  "quest.61BA2932EC86DA2E.quest_subtitle": "最大：1",
+  "quest.21624A6500545C42.quest_desc": [
+    "&3作物架&r可以放置在作物上方以使其生長更快。",
+    "",
+    "{image:atm:textures/questpics/pneumaticcraft/crop_support.png width:200 height:100 align:center}"
+  ],
+  "quest.4CA17B0A80020B2F.quest_subtitle": "我需要更多資訊！",
+  "quest.5B9F933ECD6B24FD.quest_subtitle": "最大：1",
+  "quest.42951D14ADCD9332.title": "炸魚薯條！",
+  "quest.15D355EB164EBE68.title": "電容器",
+  "quest.54169B69725C49DF.title": "&f塑膠",
+  "task.0B54EDC9E21F2E77.title": "物流框架",
+  "quest.3A9AC6AB4407DC32.title": "使用裝配線",
+  "quest.715B86DC82EA636B.quest_desc": [
+    "&3液體壓縮機&r使用特定液體產生壓力。你可以透過右鍵點選桶放入機器、用管道泵入流體，或在GUI的上方欄位放入桶來新增燃料。",
+    "",
+    "{image:pneumaticcraft:textures/gui/gui_liquid_compressor.png width:200 height:200 align:center fit:true}"
+  ],
+  "quest.72C09FD89C28B1EC.quest_desc": [
+    "我們將要製作的&3原油精煉廠&r是一個1x1x5的多方塊結構，由1個&3精煉廠控制器&r（在底部）和四個&3精煉廠輸出端&r（在上方）組成。你需要輸入原油和熱量才能使其工作。這將產出柴油、煤油、汽油和液化石油氣。在側面放置&3隔熱板&r有助於保溫。",
+    "",
+    "{image:atm:textures/questpics/pneumaticcraft/oil_refinery.png width:300 height:150 align:center}"
+  ],
+  "quest.7040CA41C0A3C2F2.quest_desc": [
+    "&3PCB藍圖&r現特價8個綠寶石。（僅限時優惠）",
+    "{@pagebreak}",
+    "(新頁面佔位文字)"
+  ],
+  "quest.46BE62C20C720D10.quest_desc": [
+    "使終界使者不會像雕刻過的南瓜那樣對你生氣。"
+  ],
+  "quest.4E1E31EDD544EE10.quest_subtitle": "64,000mb",
+  "quest.2801B7B6BF61E978.quest_subtitle": "你見過這個嗎？",
+  "quest.7BFE7DAF18981843.quest_subtitle": "鑽頭配方所需",
+  "quest.5D64250B940BC8FD.title": "壓縮鐵盔甲",
+  "quest.0D50BDEFA0319EA1.quest_subtitle": "總是需要",
+  "quest.142C67218BD16867.quest_desc": [
+    "用這個&3機槍彈藥&r給你的機槍裝彈以使用它。"
+  ],
+  "quest.7BFC24607189B6D0.quest_desc": [
+    "讓你遊得更快。"
+  ],
+  "quest.63F6F4EBCEB914B0.title": "壓力室",
+  "quest.649167FC31EB916E.quest_subtitle": "更好的油",
+  "quest.7B2008977702D0C8.quest_desc": [
+    "在空氣壓縮機中製造壓力時，如果壓力無處可去，它就會消失。在製造壓力之前，請確保壓力有去處。"
+  ],
+  "quest.4A076530297F4A97.title": "電梯",
+  "quest.0FF050EC1EA6EAED.quest_subtitle": "誰還需要管道？",
+  "quest.520EFA7F446AFBF2.quest_subtitle": "生產潤滑油！",
+  "quest.0F49E9167B5E97C9.quest_subtitle": "最大：1",
+  "quest.440B1E1D4951F808.quest_desc": [
+    "&3智慧箱子&r是一個防爆箱子，擁有72個欄位，包含一個內建的、完全可配置的全向漏斗，並擁有升級欄位。不能合併成雙箱子。功能類似界伏盒。",
+    "{image:atm:textures/questpics/pneumaticcraft/smart_chest_ui.png width:200 height:100 align:center}"
+  ],
+  "quest.5D7B34761E8FD212.title": "來自閃電的壓力",
+  "quest.5B9F933ECD6B24FD.quest_desc": [
+    "讓你跳得比二級升級更高。"
+  ],
+  "quest.7386A8433698946C.quest_desc": [
+    "選擇一個物品，此升級將在附近的箱子或地面上搜尋它。要在箱子中找到它需要方塊追蹤升級，要在地面上找到它需要實體追蹤升級。",
+    "",
+    "{image:atm:textures/questpics/pneumaticcraft/item_search_upgrade.png width:200 height:200 align:center}"
+  ],
+  "quest.2CC56A4F06E53307.quest_subtitle": "我希望你有一副太陽鏡！",
+  "quest.187816477B732517.quest_desc": [
+    "&3傳輸裝置&r就像一個可以放置在方塊之間的漏斗。"
+  ],
+  "quest.602C3E88D96F8843.quest_subtitle": "快完成了！",
+  "quest.0D31CD79BE6CC8D2.quest_desc": [
+    "為什麼普通麵包不需要酵母？"
+  ],
+  "quest.4A076530297F4A97.quest_desc": [
+    "使用這三個元件，你可以建立一些驚人的&3電梯&r。",
+    "",
+    "{image:pneumaticcraft:textures/patchouli/elevator.png width:1 height:1 align:left fit:true}"
+  ],
+  "quest.61B479079DC1C69C.quest_subtitle": "最大：1",
+  "quest.3E16CF590C911129.quest_subtitle": "感受壓力",
+  "quest.456B9DD108CF340F.quest_desc": [
+    "使事物執行更快。"
+  ],
+  "quest.2AED15E3AC0346FE.quest_desc": [
+    "以下是一些你可以在本模組早期使用的&3升級&r。將滑鼠懸停在&3升級&r上時按住Shift檢視它可以用於什麼，或將滑鼠懸停在某物上時按住Shift檢視它可以使用什麼升級。",
+    "",
+    "注意：副標題會告訴你某物可以放入的該&3升級&r的最大數量。"
+  ],
+  "quest.5D64250B940BC8FD.quest_subtitle": "強大的擊退抗性",
+  "quest.6CA01DCE1F4A0EC3.title": "原油",
+  "quest.43EF5513A1C52A37.quest_desc": [
+    "&3熱氣動加工廠&r將用於製造熔融塑膠，只需泵入一些液化石油氣、煤炭和熱量。"
+  ],
+  "quest.0F49E9167B5E97C9.quest_desc": [
+    "你墜落時受到的任何傷害（忽略護甲）也會對附近的生物造成。"
+  ],
+  "quest.7D6B4AEF806AF62E.quest_subtitle": "最大：1",
+  "quest.39F142224D5210A9.title": "生物柴油",
+  "quest.4F5348D0C83C3B0D.quest_desc": [
+    "&3太陽能元件&r用於製造太陽能壓縮機。"
+  ],
+  "quest.3CFE522A4B7CC2EC.quest_desc": [
+    "&3強化箱子&r是一個防爆箱子，擁有36個欄位。不能合併成雙箱子。功能類似界伏盒。",
+    "{image:atm:textures/questpics/pneumaticcraft/reinforced_chest_ui.png width:200 height:100 align:center}"
+  ],
+  "quest.6CA01DCE1F4A0EC3.quest_subtitle": "通往塑膠之路",
+  "quest.5A0860631323B5E3.quest_subtitle": "你需要揉麵",
+  "quest.04BE9F63E6003475.quest_subtitle": "我們需要的那個",
+  "quest.75D3F3C1D4A3EAA2.quest_desc": [
+    "要移動渦流管產生的熱量，製作一些&3熱管&r。"
+  ],
+  "quest.6FD65139CD50A8C0.quest_subtitle": "厭倦了炸東西？",
+  "quest.0D9560C8E247F9E7.quest_desc": [
+    "右鍵點選某處，你將能夠尋路返回。如果你足夠近並且有直接路線，將會出現一條路徑。"
+  ],
+  "quest.795143471F31A64A.quest_subtitle": "鐳射配方所需",
+  "quest.02643BAD1AE747C6.quest_desc": [
+    "&3高階液體壓縮機&r與液體壓縮機工作原理相同，只是效果更好！"
+  ],
+  "quest.6CA01DCE1F4A0EC3.quest_desc": [
+    "模組的下一階段需要收集&3原油&r。這種油可以在地表自然找到。"
+  ],
+  "quest.5303509A1C2B1CCD.quest_desc": [
+    "&3氣動鑿巖錘&r使用壓力來挖掘，可以透過升級變得非常強大！"
+  ],
+  "quest.4B4F5341D6DBDD19.quest_desc": [
+    "保持水中呼吸，當你的氣泡減少到5個時，它們會被重新充滿！它還讓你在水下看得更清楚！"
+  ],
+  "quest.24042326B4632DD4.title": "物流",
+  "quest.2CC56A4F06E53307.quest_desc": [
+    "將你的空印刷電路板放入&3紫外線燈箱&r中進行充電。需要壓力和陽光照射。",
+    "{image:atm:textures/questpics/pneumaticcraft/uv_charging.png width:300 height:150 align:center}"
+  ],
+  "quest.39F142224D5210A9.quest_subtitle": "生物/柴油",
+  "quest.7FB12EC3A5888123.quest_desc": [
+    "&3管道跨接點&r透過允許你在更多方向上移動壓力管道，讓你對壓力傳輸有更多控制。"
+  ],
+  "quest.40924F0D64253A38.quest_desc": [
+    "使方塊能夠投擲物品。"
+  ],
+  "quest.00075A5F9AC120ED.quest_desc": [
+    "這會將物品從你的輸入箱子中取出。"
+  ],
+  "quest.42951D14ADCD9332.quest_subtitle": "想來點炸魚薯條嗎？",
+  "quest.718DABA6C9E5982A.quest_desc": [
+    "穿戴時賦予玩家夜視效果。"
+  ],
+  "quest.1427B3AB09510D20.quest_desc": [
+    "將你的未組裝印刷電路板與2個電容器和2個電晶體合成，得到一個&3組裝好的印刷電路板&r。"
+  ],
+  "quest.31BCE63F5E016323.title": "來自太陽的壓力",
+  "quest.36D72D759C4E8823.quest_desc": [
+    "也許甚至有點太快了。"
+  ],
+  "quest.0D31CD79BE6CC8D2.quest_subtitle": "你的問題之酵母",
+  "quest.3A9AC6AB4407DC32.quest_subtitle": "需要組裝",
+  "quest.0AEAEA976ED0C470.quest_desc": [
+    "&3充氣站&r用於使用壓力為&a氣動工藝&r中的各種工具和小裝置充氣。"
+  ],
+  "quest.0FF050EC1EA6EAED.quest_desc": [
+    "&3流體漏斗&r是一個漏斗，但是用於流體。不能替代管道。"
+  ],
+  "quest.657DB994B029F61C.quest_desc": [
+    "當&3導熱框架&r放置在裝有特定流體的容器上並冷卻到足夠低溫時，會將所述流體轉化為物品。",
+    "",
+    "將熔融塑膠轉化為塑膠。",
+    "將水轉化為冰。",
+    "將熔岩轉化為黑曜石。"
+  ],
+  "quest.4CA17B0A80020B2F.quest_desc": [
+    "&3壓力計&r用於顯示機器的額外資訊。"
+  ],
+  "quest.75D3F3C1D4A3EAA2.quest_subtitle": "我們有熱量需要移動 :)",
+  "task.1EEC7B67E037F766.title": "理解壓力",
+  "quest.7040CA41C0A3C2F2.quest_subtitle": "感謝亞馬龍！",
+  "quest.4F5348D0C83C3B0D.title": "太陽能元件",
+  "quest.65E2AF881709C896.quest_subtitle": "你需要很多這個",
+  "quest.423B8DA485C1308C.title": "汽油",
+  "quest.5AEE86EB39FD4087.quest_desc": [
+    "&3渦流管&r將壓力分離為熱空氣和冷空氣。冷空氣流向藍色側，熱空氣流向紅色側。"
+  ],
+  "quest.4FCC20D9F8F87B2F.quest_subtitle": "掰扯幾矩關於工具的車軲轆話",
+  "quest.312331F6DB0CE5F4.quest_subtitle": "最大：1",
+  "quest.24042326B4632DD4.quest_desc": [
+    "要開始物流，先製作一個&3物流核心&r，我建議閱讀PNC:R手冊以獲取關於如何使用這些物品的完整教程。"
+  ],
+  "quest.5A9D6672385D3D82.quest_desc": [
+    "只需使用1個青金石進行升級，而不是4個。"
+  ],
+  "task.2C268116DA162155.title": "保留所有權利",
+  "quest.31BCE63F5E016323.quest_subtitle": "在我掌心……",
+  "quest.440B1E1D4951F808.quest_subtitle": "箱子界的學霸",
+  "quest.0CC48C2AA553A314.quest_desc": [
+    "&3鑽頭&r可用於氣動鑿巖錘。"
+  ],
+  "quest.5103C817381181DE.quest_desc": [
+    "讓你在使用鞘翅滑翔時仍能穿戴氣動胸甲。"
+  ],
+  "quest.7770F0D62457096D.title": "程式設計無人機",
+  "quest.52D3697F1F5625C7.quest_desc": [
+    "&3蝕刻酸&r是在壓力室中用熔融塑膠……以及其他一些東西製造的。用於蝕刻槽。"
+  ],
+  "quest.2745297337E13E9E.quest_subtitle": "現在不再需要無聊的舊空氣壓縮機了！",
+  "quest.5303509A1C2B1CCD.quest_subtitle": "抱歉，傑克！",
+  "quest.4C0D00B5305117A1.quest_subtitle": "砰砰（無需你動手）",
+  "quest.5D64250B940BC8FD.quest_desc": [
+    "壓縮鐵可用於製作&3壓縮鐵盔甲&r，它與鐵盔甲相同，但具有更好的盔甲韌性和擊退抗性。",
+    "",
+    "該盔甲可以製作，也可以在戰利品箱子中常見。"
+  ],
+  "quest.15007DCAF701B361.quest_desc": [
+    "從胸甲儲存中為你物品欄中的其他可加壓物品充氣。"
+  ],
+  "quest.7177E49BF9ECA5CF.title": "來自熱量的壓力",
+  "quest.74015945716FD10A.quest_desc": [
+    "這個&3全向漏斗&r可以從任何面輸入物品，而且可以升級到比普通漏斗快得多！在不需要管道時非常好用。"
+  ],
+  "quest.371A34B297C8A8EF.quest_subtitle": "空氣之力",
+  "quest.61BA2932EC86DA2E.quest_desc": [
+    "讓你跳得非常高。"
+  ],
+  "quest.520EFA7F446AFBF2.title": "潤滑油",
+  "quest.15007DCAF701B361.quest_subtitle": "最大：6",
+  "quest.2C5D78630C7AD57F.quest_subtitle": "靠近點！",
+  "quest.5E71F8A046C60346.quest_subtitle": "壓力=能量",
+  "quest.5C7D9BCDF19B86BD.quest_desc": [
+    "防止物品爆炸。"
+  ],
+  "quest.52D3697F1F5625C7.quest_subtitle": "別問……",
+  "quest.132DF9ECEFFB3B71.quest_desc": [
+    "&3模組擴充套件卡&r讓充氣管道模組變得更好。"
+  ],
+  "quest.5AEE86EB39FD4087.quest_subtitle": "仍然不是RF……",
+  "quest.42951D14ADCD9332.quest_desc": [
+    "長官，能給我來份豌豆泥配豆子吐司嗎？"
+  ],
+  "quest.53518D4ED99A242F.quest_desc": [
+    "&3偽裝塗覆器&r可用於將氣動工藝機器隱藏在其他方塊內部。"
+  ],
+  "quest.371A34B297C8A8EF.title": "氣動工藝：再加壓",
+  "quest.6FD65139CD50A8C0.quest_desc": [
+    "這真的可能嗎？",
+    "",
+    "如果你想自動化這個過程，可以使用&e資源蜜蜂&r或&a神秘農業&r。或者，我想你也可以用……爆炸來自動化。"
+  ],
+  "task.25FF884779D98BAD.title": "建築磚塊™",
+  "quest.2AED15E3AC0346FE.title": "簡單升級",
+  "quest.24042326B4632DD4.quest_subtitle": "運輸物品/流體",
+  "quest.762B8309E1A31B99.quest_subtitle": "最大：4",
+  "quest.74AE214747A3DB1A.quest_desc": [
+    "增加物品可容納的壓力量。"
+  ],
+  "quest.230463E830D6FFEB.quest_subtitle": "印刷電路板之路",
+  "quest.0D2F5CC96269F9E3.quest_desc": [
+    "製作印刷電路板的下一步涉及使用帶有蝕刻酸的&3蝕刻器&r。需要熱量才能執行。"
+  ],
+  "quest.3F9CCCFEF4E84166.quest_desc": [
+    "要提高熱量產量，請在渦流管的冷側放置一個&3散熱片&r。"
+  ],
+  "quest.2E8F851A4E98F741.quest_desc": [
+    "&3氣動裝甲&r本身就很棒，但如果你想使這套裝甲更出色，你需要安裝升級。預設按'U'開啟升級GUI，一些升級使用壓力，一些不使用。",
+    "",
+    "就像升級氣動工藝中的其他工具一樣，要升級&3氣動裝甲&r，你需要一個有壓力的充氣站。",
+    "",
+    "注意：副標題會告訴你某物可以放入的該升級的最大數量。"
+  ],
+  "quest.187816477B732517.quest_subtitle": "更小的漏斗",
+  "quest.718DABA6C9E5982A.quest_subtitle": "最大：1",
+  "quest.13F68CA518CD287C.quest_desc": [
+    "&3柴油&r可用於製造更多煤油或製造潤滑劑。"
+  ],
+  "quest.681A3F31FB242555.title": "乙醇",
+  "quest.312331F6DB0CE5F4.quest_desc": [
+    "比一級更快。"
+  ],
+  "quest.30AD7B15682E4D0E.quest_subtitle": "告示牌？從沒聽說過！",
+  "quest.7FB12EC3A5888123.quest_subtitle": "不，走這邊！",
+  "quest.6D124ACF4AE80490.quest_subtitle": "遠端發射爆炸！",
+  "quest.15D355EB164EBE68.quest_subtitle": "組裝好的印刷電路板所需",
+  "quest.371A34B297C8A8EF.quest_desc": [
+    "氣動工藝全是關於壓力的！這些任務不會涵蓋模組的所有內容，但仍會涵蓋很多！請記得檢查JEI，閱讀工具提示並閱讀PNC:R手冊，它們都非常有用。",
+    "",
+    "要開始，你需要製作一些&3壓縮鐵錠&r！最簡單的方法是在地上挖一個洞，扔進一些鐵錠（或鐵塊），然後用一些TNT炸掉它！",
+    "",
+    "有些可能會在爆炸中丟失，但這是我們必須要承擔的風險！"
+  ],
+  "quest.6EB53CDCB80D4B66.quest_desc": [
+    "&3氣動門&r可作為自動門，可設定為僅為你開啟！",
+    "",
+    "{image:pneumaticcraft:textures/patchouli/pneumatic_door.png width:200 height:200 align:right fit:true}"
+  ],
+  "quest.649167FC31EB916E.quest_desc": [
+    "&3植物油&r可透過將農作物或種子放入&3熱氣動加工機&r製作。"
+  ],
+  "quest.5D71ED16FD4E725A.quest_desc": [
+    "使豬布林保持被動（與穿戴金盔甲相同），你只需要將升級安裝在一件裝備上。"
+  ],
+  "quest.3F9CCCFEF4E84166.quest_subtitle": "更多熱量",
+  "quest.43EF5513A1C52A37.title": "熱氣動加工",
+  "quest.2745297337E13E9E.quest_desc": [
+    "&3高階空氣壓縮機&r與空氣壓縮機工作原理相同，只是效果更好！"
+  ],
+  "quest.23737103592776C2.quest_subtitle": "巨型火把算什麼！",
+  "quest.13F68CA518CD287C.quest_subtitle": "可憐的塞爾",
+  "quest.7A50F12255EEF123.title": "尚未實裝",
+  "quest.3A9AC6AB4407DC32.quest_desc": [
+    "雖然並非每個配方都需要相同的元件，但你可以安裝所有元件來設定你的&3裝配線&r。下圖展示了一個可用於所有配方的簡單&3裝配線&r設定。請閱讀每個元件的任務說明以瞭解重要資訊。",
+    "",
+    "速度升級會讓這個過程快得多！"
+  ],
+  "quest.32C3E14578D48E6C.quest_subtitle": "升級版壓力管道",
+  "quest.72C09FD89C28B1EC.title": "原油精煉廠",
+  "quest.456B9DD108CF340F.quest_subtitle": "飛速！",
+  "quest.649167FC31EB916E.title": "植物油",
+  "quest.423B8DA485C1308C.quest_desc": [
+    "&3汽油&r可用於製造液化石油氣。"
+  ],
+  "quest.5103C817381181DE.quest_subtitle": "最大：1",
+  "quest.21624A6500545C42.quest_subtitle": "更快的作物",
+  "quest.64D34A6C3487C5DF.quest_desc": [
+    "&3空中介面&r可用於為你的可加壓物品補充壓力。現在你可以無需充電即可使用氣動裝甲！",
+    "",
+    "製作&6ATM之星&r時需要此物品。"
+  ],
+  "quest.43CDC28DC56BB3E2.quest_subtitle": "128,000mb",
+  "quest.65E2AF881709C896.title": "強化石頭",
+  "quest.61B479079DC1C69C.quest_desc": [
+    "讓你跳得比一級升級更高。"
+  ]
+}

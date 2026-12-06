@@ -1,0 +1,17 @@
+{
+  "name": "蜘蛛網",
+  "icon": "apothic_enchanting:prismatic_web",
+  "category": "apotheosis:enchanting/utility",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "海晶蜘蛛網可以與鐵砧中的物品結合，以移除所有詛咒魔咒。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apothic_enchanting:prismatic_web"
+    }
+  ]
+}

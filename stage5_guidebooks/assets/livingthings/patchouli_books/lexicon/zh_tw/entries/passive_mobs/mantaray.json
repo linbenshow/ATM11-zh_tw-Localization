@@ -1,0 +1,20 @@
+{
+  "name": "蝠鱝",
+  "icon": "livingthings:mantaray_spawn_egg",
+  "category": "livingthings:passive_mobs_category",
+  "pages": [
+    {
+      "type": "text",
+      "text": "一種看起來像在海洋中飛行的水生動物。$(br2)$(bold)生命值：$()5紅心$(br2)$(bold)掉落物:$()$(li)1-2生鱈魚"
+    },
+    {
+      "type": "entity",
+      "entity": "livingthings:mantaray",
+      "rotate": false,
+      "scale": 0.8,
+      "default_rotation": 37,
+      "offset": -0.1,
+      "text": "可以在所有$(bold)海洋$()生態域中找到。"
+    }
+  ]
+}

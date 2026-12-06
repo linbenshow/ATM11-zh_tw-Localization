@@ -1,0 +1,19 @@
+{
+  "name": "投擲模組",
+  "category": "modularrouters:modules",
+  "icon": "modularrouters:flinger_module",
+  "pages": [
+    {
+      "type": "text",
+      "text": "該模組的行為類似於$(l:modules/dropper)投擲器模組/$，但它還會為投出的物品附加一個可配置的速度， potentially 使物品被丟擲相當遠的距離。你可以透過模組的 GUI 調整物品的速度、俯仰角和偏航角。$(li)俯仰角和偏航角以度為單位，相對於基礎俯仰角或偏航角。"
+    },
+    {
+      "type": "text",
+      "text": "$(li)如果模組向上或向下彈出物品，基礎俯仰角分別為 +90° 或 -90°。否則，基礎俯仰角為 0°。$(li)如果模組向上或向下彈出物品，基礎偏航角為路由器的朝向。否則，基礎偏航角取自模組的方向。$(li)示例：速度為 1.0、俯仰角/偏航角為 0°、且模組方向為水平時，物品將被沿地面丟擲約 7 格的距離。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modularrouters:flinger_module"
+    }
+  ]
+}

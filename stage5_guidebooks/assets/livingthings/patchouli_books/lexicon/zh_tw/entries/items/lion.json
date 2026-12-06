@@ -1,0 +1,16 @@
+{
+  "name": "獅子肉",
+  "icon": "livingthings:lion",
+  "category": "livingthings:item_category",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(br)$(bold)獲取方式：$()$(br)可由獅子掉落"
+    },
+    {
+      "type": "spotlight",
+      "item": "livingthings:lion",
+      "text": "$(br)$(bold)用法：$()$(li)可食用$(li)可冶煉為烤獅子肉"
+    }
+  ]
+}

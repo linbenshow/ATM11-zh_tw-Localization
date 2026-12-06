@@ -1,0 +1,591 @@
+{
+  "quest.1815A439BA9879B7.quest_desc": [
+    "暖岸是一個相當單調的生態域，主要用於連線星照之海和陸地。",
+    "",
+    "它由暮光沙組成，下方是石頭。我還發現這裡的硝石比通常更多。",
+    "{image:atm:textures/questpics/eternal/starlight_shore.png width:200 height:100 align:center}"
+  ],
+  "quest.429785E8F64929CE.title": "守門人與傳送門",
+  "quest.41C70F0873E14307.quest_desc": [
+    "沙漠裡有樹！",
+    "",
+    "不，等等，曾經有樹……"
+  ],
+  "quest.127D085D6C9DB690.quest_desc": [
+    "硝石可在地下任何地方找到，但在暖岸群系中非常常見。",
+    "",
+    "需要用石鎬開採，開採時會掉落一些硝石粉。是的，時運附魔對其有效！",
+    "",
+    "該粉末可作為其他硝石的替代品。"
+  ],
+  "quest.36BCCF7395658A5C.quest_desc": [
+    "星光維度中的Boss居住在他們的結構中。這些結構並不常見（謝天謝地），所以您可能需要幫助，也就是尋覓之眼。",
+    "",
+    "尋覓之眼的工作方式類似於終界之眼，右鍵點選投擲它們並跟隨它們以到達結構。",
+    "",
+    "要設定結構目標，您需要在副手持有一個特定的物品，例如……"
+  ],
+  "quest.516AC1F0E0BCAE55.quest_desc": [
+    "負溫試管由傀儡鍛造廠中的凍結者掉落。",
+    "",
+    "它們可以像藥水一樣投擲，傷害被擊中的任何目標。"
+  ],
+  "quest.54DE8AAAE2181F18.quest_desc": [
+    "月珥巨劍需要用兩個Boss的掉落物合成！顯然這使得它最難獲得，也最強大！",
+    "",
+    "它的功能像一把普通的劍，只是在1.9版本之前。它可以像盾牌一樣格擋攻擊，但不能透過連續攻擊造成全額傷害。"
+  ],
+  "quest.252AD9C886DE45C8.title": "暮眼魚",
+  "quest.5466CB622A637DCD.quest_desc": [
+    "淵海果理論上可以在任何水體中生成，但它是唯一生活在微光之河中的物種。",
+    "",
+    "它像海帶一樣從水底向上生長，但也像發光漿果一樣，果實生長出來並可以從中採集。"
+  ],
+  "quest.6EC289857CDC4969.quest_desc": [
+    "樹人是另一種生成在星光維度地表的和平生物，它們生成在森林中！",
+    "",
+    "這些小傢伙死亡時會掉落木棍、月輝漿果和月輝樹葉。",
+    "",
+    "你可以使用月輝漿果來繁殖它們！",
+    "{image:atm:textures/questpics/eternal/starlight_ent.png width:100 height:100 align:center}"
+  ],
+  "quest.1815A439BA9879B7.title": "暖岸",
+  "quest.4D4DE266A2A325B0.quest_desc": [
+    "紅石、傀儡鋼和氧化傀儡鋼是用於尋找傀儡鍛造廠的物品。",
+    "",
+    "在副手持有其中之一（最可能是紅石，它在星光維度地下生成），然後使用尋覓之眼來尋找傀儡鍛造廠，順便說一下，它在地下！"
+  ],
+  "task.2510A7EE5D886B63.title": "保留所有權利",
+  "quest.01F322AEFCC6109E.quest_desc": [
+    "怨顱可從……嗯，怨顱身上掉落。",
+    "",
+    "它們可作為拋射物使用，類似於凋零發射的凋零之首。",
+    "",
+    "不過使用時會被消耗掉。"
+  ],
+  "quest.0F0D41F29386333A.quest_desc": [
+    "猩紅樹的尺寸和形狀各異，有時甚至會倒下！",
+    "",
+    "但所有猩紅樹都有粉紅色的葉子！包括地上的落葉。"
+  ],
+  "quest.0F4783FA019C4567.quest_desc": [
+    "緋夜脂可透過剝下榧樹原木的樹皮罕見地獲得。",
+    "",
+    "它可以合成錠來製作盔甲和工具，或用於其他配方，例如營火，可以為您提供生命恢復效果！"
+  ],
+  "quest.3D4032E7119AF8B7.quest_desc": [
+    "聲波炸彈由震顫膠質製成，該物品由晶化蛾掉落。",
+    "",
+    "它們可以被投擲，對巨大區域內的任何生物（和玩家）造成傷害！它還會搖晃玩家的螢幕並播放響亮的聲音效果。",
+    "",
+    "這會使人迷失方向，所以只對您的朋友使用吧！"
+  ],
+  "quest.4A54288FD22C903D.quest_desc": [
+    "黏絨蘚生成於深淵內。",
+    "",
+    "您可以開採綠色的黏絨蘚來獲得黏絨蘚球，這些球既可以食用，也可以製成史萊姆球！",
+    "",
+    "紅色的黏絨蘚會長出漂亮的植物！"
+  ],
+  "quest.3991EEEFDD263A91.title": "夜幕蜘蛛",
+  "quest.3D26E7BFE0AA964A.quest_desc": [
+    "光魨是一種發光的魚，生活在深淵中。",
+    "",
+    "它們的行為與普通魚類一樣。您可以釣到它們，用桶裝它們，甚至可以烹飪它們！",
+    "{image:atm:textures/questpics/eternal/starlight_fish1.png width:100 height:100 align:center}"
+  ],
+  "quest.713EF442D59501BA.quest_desc": [
+    "縛魂棘鎖只能用藤纏怨憎和月藤巨物的掉落物合成。",
+    "",
+    "它是一個抓鉤！輕點右鍵發射，一旦擊中某物就會開始將你拉過去。然後，你需要再次右鍵點選以脫離它。",
+    "",
+    "也是合成ATM之星所必需的！"
+  ],
+  "quest.29283BF1B6ED3634.quest_desc": [
+    "機械弩的製作方式類似於普通弩，只是使用了傀儡鋼。",
+    "",
+    "它的功能與普通弩類似，但威力更強！並且可以附魔以進一步提升威力！"
+  ],
+  "quest.6E970CF05B96EB20.title": "切斷能源",
+  "quest.4C23D7E3DC8327C2.title": "燒了它！",
+  "quest.3D26E7BFE0AA964A.title": "光魨",
+  "quest.03B40AB768FC0161.quest_desc": [
+    "微光之河是友好的河流。它們不會刻意追殺您。",
+    "",
+    "它們有時連線海洋並穿越森林。",
+    "",
+    "顯然它們含有水，但水中蘊藏著豐富的物資！",
+    "{image:atm:textures/questpics/eternal/starlight_river.png width:200 height:100 align:center}"
+  ],
+  "quest.40786B63E2901D11.title": "詛咒花園",
+  "quest.1ECD4331DDFBBB52.quest_desc": [
+    "榧樹是巨大的紫/粉色樹木，高度約為40格。",
+    "",
+    "樹葉會向各個方向伸展，榧樹藤從上面垂掛下來。"
+  ],
+  "quest.2D457E53BB6D63C7.quest_desc": [
+    "星光維度中最高的地方是位於山脈上的永凍森林。",
+    "",
+    "如此高的海拔使得它們更加寒冷，被冰雪覆蓋！",
+    "",
+    "至少友好的生物似乎很享受這種寒冷！",
+    "{image:atm:textures/questpics/eternal/starlight_permafrost.png width:200 height:100 align:center}"
+  ],
+  "quest.37355F60E45777FE.quest_desc": [
+    "先知球體可以透過合成或擊敗守門人獲得！",
+    "",
+    "它的主要用途是啟用傳送門，但將來還會有更多用途！"
+  ],
+  "quest.6314B892B569A0A5.quest_desc": [
+    "星光維度！",
+    "",
+    "一個永遠處於黃昏的維度，不，您無法改變這一點。",
+    "",
+    "這裡有數十個生態域、生物、Boss，甚至僅僅是方塊等待您去發現！您能發現所有秘密嗎？"
+  ],
+  "quest.00453FF528AA0B1C.title": "孤星骷髏",
+  "quest.63362CC33B39C627.title": "星照之海",
+  "quest.6E970CF05B96EB20.quest_desc": [
+    "要傷害傀儡，你需要關閉它的能量供應！",
+    "",
+    "為此，你需要在能量方塊變藍時右鍵點選它們。",
+    "",
+    "通常你可以在Boss房間的角落找到2個，在他上方找到另外2個！"
+  ],
+  "quest.3C74DAE7EC844A98.quest_desc": [
+    "月輝漿果是極好的食物來源，而且非常容易獲得！",
+    "",
+    "它們生長在月輝樹葉下方，您可以像採摘發光漿果一樣從藤蔓上摘下漿果。",
+    "只是這些漿果提供的飽食度和飽和度要高得多！"
+  ],
+  "quest.63362CC33B39C627.quest_desc": [
+    "星照之海是位於暖岸與陸地之間廣闊的水域。",
+    "",
+    "它們蘊藏著許多奇蹟，並孕育著豐富的生命！",
+    "",
+    "希望你已經帶好了護目鏡！",
+    "{image:atm:textures/questpics/eternal/starlight_starlitsea.png width:200 height:100 align:center}"
+  ],
+  "quest.7FF77463F2A0E210.quest_desc": [
+    "夜泥只能在黑暗沼澤中找到。",
+    "",
+    "你可以用它製作更多的方塊！"
+  ],
+  "quest.17D82EEA20D02EC8.quest_desc": [
+    "海底鋪陳著塵蒙礫石。",
+    "",
+    "它可以作為普通礫石的替代品，並有小機率掉落塵蒙碎片，用於製作其他方塊！"
+  ],
+  "quest.47CB136D7764B86D.quest_desc": [
+    "榧樹藤被發現垂掛在榧樹上。",
+    "",
+    "它們垂掛著是因為它們無法以其他方式放置……",
+    "",
+    "它們底部的球莖會發出光亮！"
+  ],
+  "quest.49DC0BD7DC1B893C.title": "深淵",
+  "quest.5424A0E1292B13EE.quest_desc": [
+    "在星光維度周圍，您可能會找到熱池。",
+    "",
+    "（這些不是一個生態域或結構，所以您需要四處尋找才能找到它們！）",
+    "",
+    "在它們內部，您可以找到熱泉石。"
+  ],
+  "quest.7FBB431AC055FE93.quest_desc": [
+    "移魂之眼由受困靈魂和夜幕蛛眼合成。",
+    "",
+    "它的功能類似於《湯姆·克蘭西：細胞分裂》中的粘性攝像頭。你可以右鍵點選發射觀察器，稍後你將能夠透過它觀察。你甚至可以用它看到自己！",
+    "",
+    "它無法提前結束，所以使用時請小心。它還具有耐久度和冷卻時間。"
+  ],
+  "quest.2DA8CE213AC3869B.quest_desc": [
+    "星光水晶遍佈各處，甚至在晶化沙漠之下也能找到。",
+    "",
+    "它們的功能類似於紫水晶，甚至聲音也像！"
+  ],
+  "quest.7E90138B0A2C3210.quest_desc": [
+    "北地樹木是永凍森林中高大堅固的樹木。",
+    "",
+    "它們看起來像雲杉，但顏色淺得多！也許它們是白化雲杉。",
+    "",
+    "它們的樹苗需要放置在泥土（而非草地）上，並且需要2x2的格局種植。"
+  ],
+  "quest.375F0A098589CF29.quest_desc": [
+    "使用您的尋覓之眼時，您可能會困惑為什麼它們突然鑽入了地下。這可能是因為傀儡鍛造廠深埋地下，比如在負Y層。",
+    "",
+    "那裡有許多蜿蜒的房間，每個房間都充滿了戰利品、熔岩和凍結者！我們要找的房間裡有星光傀儡！",
+    "{image:atm:textures/questpics/eternal/starlight_golemforge.png width:200 height:100 align:center}"
+  ],
+  "quest.6314B892B569A0A5.title": "永恆星光",
+  "quest.362F4CFD1B8B12B1.quest_desc": [
+    "所有生物在以太中都會像在熔岩中一樣死亡。有趣的是，您可以用桶裝它！",
+    "",
+    "獲得它的唯一方法是在以太河中找到它。",
+    "",
+    "當水接觸以太時，會形成石英硫方塊！"
+  ],
+  "quest.29A1E1FF02BD9219.quest_desc": [
+    "一片如海洋般湛藍的森林。",
+    "",
+    "星光森林是星光維度中最常見的生態域。",
+    "",
+    "數十棵月輝樹完全覆蓋了這裡，樹下生活著大量的生物，包括被動型和敵對型。",
+    "{image:atm:textures/questpics/eternal/starlight_forest.png width:200 height:100 align:center}"
+  ],
+  "quest.342EEB042DEC2B8C.quest_desc": [
+    "岩漿和間歇泉都生成在深淵的底部。",
+    "",
+    "岩漿將幫助您下潛並幫助維持呼吸。",
+    "",
+    "間歇泉只是看起來很酷！"
+  ],
+  "quest.2F3E7233129F2B89.title": "光角食人魚",
+  "quest.17EC65B33AC5F0B4.title": "飢渴行者",
+  "quest.4A5EA948F5DCEB73.quest_desc": [
+    "沼澤銀可以在夜幕泥中罕見地找到。",
+    "",
+    "它可以用於合成盔甲和工具！"
+  ],
+  "quest.0576C32B0FB360B0.title": "月藤巨物",
+  "quest.40C776497D68367F.quest_desc": [
+    "藤蔓、紅色和藍色晶蘚地毯、月輝漿果、洞穴苔蘚，以及紅色和藍色晶體根系。",
+    "",
+    "這些物品可以與尋覓之眼一起放在副手來尋找詛咒花園。"
+  ],
+  "quest.713548E540B18E07.quest_desc": [
+    "月珥之弓只能從月藤巨物處掉落。",
+    "",
+    "它像普通的弓一樣發射箭矢，但地面尖刺會沿著箭矢飛行的方向出現！"
+  ],
+  "quest.702BF6969CA936CC.title": "尚未實裝",
+  "quest.10AB188AC6FB24D3.title": "星光傀儡",
+  "quest.2D457E53BB6D63C7.title": "永凍森林",
+  "quest.7A16D2EB63359294.quest_desc": [
+    "極光鹿是生活在寒冷地區的友好蹄類動物。",
+    "",
+    "這些鹿不會試圖傷害你，但如果你在它們奔跑時擋在路上，你可能會感受到鹿角的威力。",
+    "",
+    "它們死亡時也會掉落鹿角，既可用作武器也可用作鋤頭！",
+    "",
+    "它們還可能掉落皮革或極光鹿肉排。",
+    "{image:atm:textures/questpics/eternal/starlight_deer.png width:200 height:100 align:center}"
+  ],
+  "quest.4C23D7E3DC8327C2.quest_desc": [
+    "要殺死月藤巨物，您需要點燃它！",
+    "",
+    "您可以使用打火石或硝石火柴盒。",
+    "",
+    "我個人認為火柴盒更合適！"
+  ],
+  "task.0AD8AC7ECCD8002A.title": "保留所有權利",
+  "quest.70A82A5D17D558FB.quest_desc": [
+    "能量劍只能從星光傀儡處掉落。",
+    "",
+    "它像普通的劍一樣工作，但右鍵點選時你可以揮舞著它向前衝刺，就像《守望先鋒》中的源氏一樣！"
+  ],
+  "quest.60FDCA2FDFE74056.title": "猩紅森林",
+  "quest.17EC65B33AC5F0B4.quest_desc": [
+    "飢渴行者是中立生物，生成於晶化沙漠的表面。",
+    "",
+    "被激怒後，它們會攻擊您並使您獲得飢餓效果。",
+    "",
+    "它們擁有20顆心的生命值，死亡時可能掉落飢渴之牙。",
+    "{image:atm:textures/questpics/eternal/starlight_thirst.png width:100 height:125 align:center}"
+  ],
+  "quest.36BCCF7395658A5C.title": "尋找Boss",
+  "quest.3CAD0701EC16C2D8.title": "黑暗沼澤",
+  "quest.4D4DE266A2A325B0.title": "傀儡相關物品",
+  "quest.252AD9C886DE45C8.quest_desc": [
+    "暮眼魚是位於深淵中的中立魚類。",
+    "",
+    "如果您攻擊其中一條，所有暮眼魚都會攻擊您，類似於狼或殭屍豬布林。如果您離深淵太遠，它們會停止追隨您並游回深處。",
+    "",
+    "它們死亡時不會掉落任何物品，所以也許最好不要攻擊它們……",
+    "{image:atm:textures/questpics/eternal/starlight_gaze.png width:150 height:100 align:center}"
+  ],
+  "quest.1533D98B3B2A758E.quest_desc": [
+    "破碎之劍可以從孤星骷髏處掉落，或使用掉落的破碎劍刃合成。",
+    "",
+    "破碎之劍的使用方式更類似於三叉戟而非劍，您不是用它劈砍，而是投擲它。然後，您可以右鍵點選召回劍刃，如同忠誠三叉戟，如果需要，可以再次右鍵點選重新裝填。"
+  ],
+  "quest.2E29DC243E8AD61E.title": "光羽蛉",
+  "quest.0BB8D556305EB307.quest_desc": [
+    "以太河是您一見便知的景象。",
+    "",
+    "它非常明亮，極其明亮，在您的地圖上可能顯示為紅色，這是個漏洞，請忽略它。",
+    "{image:atm:textures/questpics/eternal/starlight_ether.png width:200 height:100 align:center}"
+  ],
+  "quest.40786B63E2901D11.quest_desc": [
+    "讓我想想怎麼描述詛咒花園……它是一個巨大的迷宮！",
+    "",
+    "每個方向都有入口，您必須找到通往中心的路，月藤巨物就在那裡！",
+    "",
+    "在迷宮的四周，您可以找到裝滿戰利品和怨顱的箱子！",
+    "{image:atm:textures/questpics/eternal/starlight_maze.png width:150 height:150 align:center}"
+  ],
+  "quest.6EC289857CDC4969.title": "樹人",
+  "quest.5DFE3CB5B0130A7A.quest_desc": [
+    "微光之河表面有大量的植物生命，有些您甚至可以站在上面！"
+  ],
+  "quest.0C096EE635645E43.quest_desc": [
+    "水晶弩的製作方式類似於機械弩，只是用水晶代替了木棍。",
+    "",
+    "它發射箭矢，傷害與普通弩相同，但這一把會附加晶體感染效果。晶體感染每秒造成1點傷害，並會在目標身上生成水晶！是的，這會殺死它們。"
+  ],
+  "quest.0BB8D556305EB307.title": "以太河",
+  "quest.00453FF528AA0B1C.quest_desc": [
+    "孤星骷髏是敵對生物，可在任何地方生成。",
+    "",
+    "它們擁有10顆心的生命值，會向您投擲劍來攻擊。",
+    "",
+    "死亡時可能掉落骨頭、沼澤銀粒、破碎之劍，以及由Corail為亡靈生物新增的掉落物。"
+  ],
+  "quest.1AB17923F87AE264.title": "雪怪",
+  "quest.636848ED1115A0B3.title": "碩鼠獸",
+  "quest.4D0B50731FED3CEE.quest_desc": [
+    "要獲得月弧長槍，您需要用月藤巨物和藤纏怨憎掉落的物品合成，或者由月藤巨物掉落。（基本上無論如何您都得殺死它）。",
+    "",
+    "您可以像使用三叉戟一樣使用長槍攻擊生物，或者按住右鍵將自己向前猛衝。如果您用第二種攻擊擊中任何生物，附近的任何生物也會受到傷害。"
+  ],
+  "quest.6B00D5DBB3552F15.title": "藤骸",
+  "quest.770C0975CA61CE46.quest_desc": [
+    "永凍石可以在永凍森林的地下深處找到。",
+    "",
+    "它可以用來製作盔甲和工具，幫助抵禦冰凍傷害！"
+  ],
+  "quest.7B5D34650BBD97D9.quest_desc": [
+    "在星光維度中，偶爾會發生流星雨。",
+    "",
+    "大多數時候流星都很小，並在撞擊地面前消失。",
+    "",
+    "但有些較大的流星會倖存下來，在那裡你將找到天賜礦石！"
+  ],
+  "quest.7D7BD1458CF12021.quest_desc": [
+    "既然是沙漠，當然有仙人掌！",
+    "",
+    "仙人掌完全長大後，頂部會結出果實！"
+  ],
+  "quest.50674FE3C6BE9990.quest_desc": [
+    "就像普通的星光森林，只是樹木之間的間距要小得多！",
+    "{image:atm:textures/questpics/eternal/starlight_dense.png width:200 height:100 align:center}"
+  ],
+  "quest.50674FE3C6BE9990.title": "茂密星光森林",
+  "quest.4DBC3B4D38CC6152.quest_desc": [
+    "晶化蛾生成於晶化沙漠深處。",
+    "",
+    "它們是中立生物，我建議不要攻擊它們，因為它們會造成大量傷害！",
+    "",
+    "它們還有10顆心的生命值，死亡時可能掉落星光水晶或震顫膠質。",
+    "{image:atm:textures/questpics/eternal/starlight_moth.png width:125 height:100 align:center}"
+  ],
+  "quest.3CAD0701EC16C2D8.quest_desc": [
+    "黑暗沼澤散佈在星光維度的世界中。",
+    "",
+    "在這裡您可以找到大量的植物、動物，當然還有泥巴。",
+    "{image:atm:textures/questpics/eternal/starlight_swamp.png width:200 height:100 align:center}"
+  ],
+  "quest.5244B2D6B5FA0487.quest_desc": [
+    "晶化沙漠看起來像普通的沙漠，但色調偏紫。",
+    "",
+    "還有巨大的水晶，我不認為普通沙漠有這些……",
+    "{image:atm:textures/questpics/eternal/starlight_desert.png width:200 height:100 align:center}"
+  ],
+  "quest.0576C32B0FB360B0.quest_desc": [
+    "月藤巨物擁有200顆心的生命值，除非您使用火焰，否則每次攻擊只會對其造成1點傷害。",
+    "",
+    "它擁有幾種攻擊方式，包括地刺、拋射物和爆炸怨顱！",
+    "",
+    "擊殺它後，會掉落箭矢、錠、怨顱、堅韌花瓣、受困靈魂，並有機會掉落稀有武器！",
+    "{image:atm:textures/questpics/eternal/starlight_lunar.png width:100 height:125 align:center}"
+  ],
+  "quest.40C776497D68367F.title": "巨物相關物品",
+  "quest.298963543B99734E.quest_desc": [
+    "星照之海會生成它們自己版本的珊瑚！",
+    "",
+    "只是別像我一樣忘記用絲綢之觸來採集它們……"
+  ],
+  "quest.144ECED643031A9A.quest_desc": [
+    "熒光蘑菇是您可以在猩紅森林中找到的巨大蘑菇植物！",
+    "",
+    "它們的功能與棕色或紅色蘑菇類似，只是這些蘑菇發出的光更亮！",
+    "",
+    "（如果您不知道，棕色和紅色蘑菇實際上會發出亮度等級為1的光源）。"
+  ],
+  "quest.68B2D3B985FC1378.quest_desc": [
+    "一個明亮而美麗的森林，長滿了榧樹和藤蔓。",
+    "{image:atm:textures/questpics/eternal/starlight_torreya.png width:200 height:100 align:center}"
+  ],
+  "quest.7A16D2EB63359294.title": "極光鹿",
+  "quest.02B574B09AB45D09.quest_desc": [
+    "凍結者的行為類似於烈焰使者，它們會飛起來並向您發射火球。",
+    "",
+    "只是凍結者只發射一個火球，並且會讓您感到寒冷而非炎熱。",
+    "",
+    "它們擁有16顆心的生命值，死亡時會掉落負溫試管。",
+    "{image:atm:textures/questpics/eternal/starlight_freeze.png width:150 height:100 align:center}"
+  ],
+  "quest.6B00D5DBB3552F15.quest_desc": [
+    "藤骸是生成在詛咒花園內的敵對生物。",
+    "",
+    "它們擁有10顆心的生命值，會透過拍打來攻擊你。如果被擊中，你會受到少量中毒效果。",
+    "",
+    "死亡時會掉落藤蔓和骨頭，但也會生成一個怨顱！",
+    "",
+    "怨顱的行為類似於惱鬼，它們會穿過方塊飛行並攻擊你。它們只有5顆心的生命值，死亡時會掉落為物品。",
+    "{image:atm:textures/questpics/eternal/starlight_tangled.png width:150 height:100 align:center}"
+  ],
+  "quest.62F33BBE7BDFE404.quest_desc": [
+    "傳送之杖是月藤巨物的另一個掉落物，並且僅此而已！",
+    "",
+    "您可以按住右鍵啟動法杖，然後鬆開時它會將您傳送到您最後注視的方塊處！",
+    "",
+    "它有範圍限制，但相當遠。並且使用後有冷卻時間！"
+  ],
+  "quest.636848ED1115A0B3.quest_desc": [
+    "碩鼠獸是生成在地表的和平生物。",
+    "",
+    "死亡時會掉落碩鼠獸肉、皮革和洞穴苔蘚。",
+    "",
+    "後者可用於將它們繁殖在一起！",
+    "{image:atm:textures/questpics/eternal/starlight_rat.png width:100 height:100 align:center}"
+  ],
+  "quest.2E29DC243E8AD61E.quest_desc": [
+    "光羽蛉不會做任何事，也不會掉落任何物品，它們只是增添氛圍。",
+    "",
+    "它們也像我唯一能容忍的蟲子！",
+    "{image:atm:textures/questpics/eternal/starlight_shimmer.png width:150 height:100 align:center}"
+  ],
+  "quest.2F3E7233129F2B89.quest_desc": [
+    "行為與光魨完全相同，只是這些魚的頭上長著角！",
+    "{image:atm:textures/questpics/eternal/starlight_fish2.png width:100 height:100 align:center}"
+  ],
+  "quest.60FDCA2FDFE74056.quest_desc": [
+    "它是粉紅色的！",
+    "",
+    "在這裡您會發現猩紅樹，它們的落葉堆積在樹下。您還可以在這裡找到熒光蘑菇！",
+    "{image:atm:textures/questpics/eternal/starlight_scarlet.png width:200 height:100 align:center}"
+  ],
+  "quest.1BE8F864AB9147C0.quest_desc": [
+    "星核礦石可以在星光維度的地下任何地方採礦時找到。",
+    "",
+    "它不能用於製作工具或盔甲，但可以製作不同型別的燈！"
+  ],
+  "task.67690077D4273A36.title": "訪問星光維度",
+  "quest.7AB2FECE47F558F8.quest_desc": [
+    "星泉巖可以在星光維度的地下找到。",
+    "",
+    "它像普通的石頭一樣，可以製成其他方塊。",
+    "",
+    "它的熔融版本功能類似於普通的岩漿塊！"
+  ],
+  "quest.5244B2D6B5FA0487.title": "晶化沙漠",
+  "quest.4D8C9960BB675221.quest_desc": [
+    "它有個有趣的名字！"
+  ],
+  "quest.3991EEEFDD263A91.quest_desc": [
+    "夜幕蜘蛛，像孤星骷髏一樣，是敵對生物，可在任何地方生成。",
+    "",
+    "它們擁有5顆心的生命值，透過近戰攻擊您。攻擊您後，它們會使您獲得發光效果，持續幾秒鐘。",
+    "",
+    "死亡時，它們會掉落線和它們的眼睛！",
+    "{image:atm:textures/questpics/eternal/starlight_spider.png width:100 height:100 align:center}"
+  ],
+  "quest.29EC143D7E0347DE.quest_desc": [
+    "飢渴匕首由飢渴之牙製成。不，我說的不是Tooths（錯誤複數形式）。",
+    "",
+    "匕首有一個飢餓值。當您攻擊生物時，它會上升；當它閒置時，它會下降。當達到100%時，您會獲得增益。如果降至0%，它會開始殺死您。",
+    "",
+    "當您攻擊生物（或玩家）時，它還會附加飢餓效果。",
+    "",
+    "我不怪它，我餓的時候也會生氣。"
+  ],
+  "quest.4147D247E4D754D0.title": "熒蛭",
+  "quest.15195F456D8AD4C8.quest_desc": [
+    "當以太接觸水時，會形成石英硫。這可能是自然隨機生成的結果，或者您也可以手動促成！",
+    "",
+    "不過我們並非透過這種方式獲得碎片，碎片來自石英硫母巖！"
+  ],
+  "quest.02B574B09AB45D09.title": "凍結者",
+  "quest.71C58666D4BC2508.quest_desc": [
+    "功能類似於打火石！"
+  ],
+  "quest.484ABFF266C8791E.quest_desc": [
+    "海球花是從海底生長出來的植物。",
+    "",
+    "它們可以隨時收穫，但如果您想要海球花光球，您需要等待！",
+    "",
+    "當它們生長到海平面時，會開花。開花後，它們會長出光球！"
+  ],
+  "quest.4DBC3B4D38CC6152.title": "晶化蛾",
+  "quest.271A112ABDD923A6.quest_desc": [
+    "就像普通的紅樹林木，但這些並不醜陋。"
+  ],
+  "quest.0342248394E40B6A.quest_desc": [
+    "此任務由&6AllTheMods Staff&r或&2社群貢獻者&r創作，用於AllTheMods模組包。",
+    "",
+    "由於所有&6AllTheMods&r模組包均採用&e保留所有權利&r許可，未經明確許可，此任務不允許在任何非&6AllTheMods Team&r釋出的公開模組包中使用。",
+    "",
+    "此任務被故意隱藏，如果您看到此資訊，說明您正處於編輯模式。"
+  ],
+  "quest.429785E8F64929CE.quest_desc": [
+    "要進入星光維度，您需要在主世界找到傳送門遺蹟。",
+    "",
+    "在那裡您會遇到一位守門人，右鍵點選開始對話並向他們發起決鬥挑戰！小心，他們非常強大。",
+    "",
+    "一旦您贏得決鬥，您將獲得一些物品，先知球體是其中之一。用球體右鍵點選傳送門以啟用它！然後，走進去即可到達……"
+  ],
+  "quest.03B40AB768FC0161.title": "微光之河",
+  "quest.49D1EA8E812A12F6.quest_desc": [
+    "它只是一種整潔的植物。",
+    "",
+    "您需要一把沼澤銀鐮刀來收集它！",
+    "",
+    "我不知道為什麼我從不關心植物，但蘆葦對我來說很酷。也許是因為它生長在水邊，或者香蒲看起來像玉米熱狗。我不知道，但我就是喜歡它們。"
+  ],
+  "quest.49DC0BD7DC1B893C.quest_desc": [
+    "深淵是星照之海中的深溝。這些溝壑深達-50層！",
+    "",
+    "它們有多層不同顏色的石頭襯裡，並容納許多不同的方塊、苔蘚和魚類！"
+  ],
+  "quest.375F0A098589CF29.title": "傀儡鍛造廠",
+  "quest.10AB188AC6FB24D3.quest_desc": [
+    "星光傀儡擁有220顆心的生命值和2種模式。",
+    "",
+    "第一種模式是攻擊模式，此時它無法被傷害，您必須等待其攻擊結束後才能攻擊它。它會使用火球、震地攻擊或毀滅性的鐳射束進行攻擊！",
+    "",
+    "第二種模式是充能模式；在此模式下，它會開始從能量方塊汲取能量，需要關閉這些能量方塊才能對其造成傷害。",
+    "",
+    "死亡時，它會掉落大量錠和箭矢、傀儡鋼、鍛造盔甲紋飾，甚至可能掉落能量劍！",
+    "{image:atm:textures/questpics/eternal/starlight_golem.png width:150 height:100 align:center}"
+  ],
+  "quest.4D53D9BBD8279282.quest_desc": [
+    "月輝樹的範圍可以從高聳入雲的巨樹到小巧玲瓏的小樹。它們會適應並佔據儘可能多的空間！（這可以解釋茂密森林的存在）。",
+    "",
+    "它們像普通樹苗一樣種植，並且可以從它們的樹葉上長出月輝漿果！"
+  ],
+  "quest.25E782DB4309A1B8.quest_desc": [
+    "極光鹿角由極光鹿死亡時掉落。",
+    "",
+    "它可以作為劍或鋤使用。"
+  ],
+  "quest.1AB17923F87AE264.quest_desc": [
+    "雪怪這個名字讓所有探索嚴寒之地的人聞風喪膽！它是一種可怕的毛茸茸生物，生活在最嚴酷、最寒冷的氣候中，吞噬任何敢於闖入那裡的東西！",
+    "",
+    "好吧，不是這個雪怪，這些傢伙可愛又友好！它們寧願打滾也不願吃掉您。",
+    "",
+    "見鬼，它們甚至不會反擊，而且只有10顆心的生命值。",
+    "",
+    "死亡時，它們會掉落皮毛和線，前者可以作為羊毛的替代品。",
+    "{image:atm:textures/questpics/eternal/starlight_yeti.png width:100 height:100 align:center}"
+  ],
+  "quest.4147D247E4D754D0.quest_desc": [
+    "熒蛭是微小的生物，生成於晶化沙漠。",
+    "",
+    "它們無情地渴望您的血液，這意味著甚至不惜使用暴力方式。幸好它們只有4顆心的生命值！",
+    "",
+    "死亡時，它們可能掉落它們的卵，這些卵可以作為拋射物投擲。",
+    "{image:atm:textures/questpics/eternal/starlight_gleech.png width:100 height:100 align:center}"
+  ],
+  "quest.29A1E1FF02BD9219.title": "星光森林",
+  "quest.68B2D3B985FC1378.title": "榧木森林"
+}

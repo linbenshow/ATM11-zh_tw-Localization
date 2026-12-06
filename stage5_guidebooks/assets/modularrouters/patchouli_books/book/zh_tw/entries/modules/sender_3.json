@@ -1,0 +1,15 @@
+{
+  "name": "傳送模組 Mk3",
+  "category": "modularrouters:modules",
+  "icon": "modularrouters:sender_module_3",
+  "pages": [
+    {
+      "type": "text",
+      "text": "這款頂級的傳送模組與$(l:modules/sender_3)傳送模組 Mk2/$非常相似，但可以向任何容器（任意維度）傳送物品，沒有任何限制！$(p)注意：目標容器必須處於已載入區塊中；$(modr)不會為你自動載入區塊。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modularrouters:sender_module_3"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "紅石訊號接收器",
+  "icon": "rftoolsutility:redstone_receiver",
+  "category": "rftoolsbase:category_rftoolsutility_logic",
+  "extra_recipe_mappings": {
+    "rftoolsutility:redstone_receiver": 0
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "此方塊會從已連線的紅石訊號發信器接收紅石訊號。要將此接收器與發信器連線，請手持此方塊右鍵點選發信器（或另一個已連線的接收器）。啟用“模擬模式”後，傳輸訊號的能量等級將在接收端得以保留。"
+    },
+    {
+      "type": "text",
+      "text": "使用$(l:rftoolsbase:logic/redstone_transmitter)紅石訊號發信器$(/l)或$(l:rftoolsbase:machines/screen)螢幕$(/l)中的按鈕模組來傳送紅石訊號"
+    }
+  ]
+}

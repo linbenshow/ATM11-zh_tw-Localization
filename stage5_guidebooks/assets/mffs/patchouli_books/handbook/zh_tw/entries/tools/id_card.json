@@ -1,0 +1,23 @@
+{
+  "name": "身份卡",
+  "icon": "mffs:id_card",
+  "category": "mffs:tools",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "mffs:id_card",
+      "link_recipe": true,
+      "text": "MFFS $(5)身份卡$()與$(l:mffs:machines/biometric_identifier)生物識別器$()配合使用，用於管理玩家的許可權。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mffs:id_card",
+      "text": "合成$(5)身份卡$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "用法",
+      "text": "身份卡在使用前需要先繫結到一名玩家。手持身份卡時Shift+右鍵點選，即可將卡片繫結到自己身上。你也可以對其他玩家Shift+右鍵點選，將卡片繫結給他們。再次啟用卡片即可清除已儲存的身份。"
+    }
+  ]
+}

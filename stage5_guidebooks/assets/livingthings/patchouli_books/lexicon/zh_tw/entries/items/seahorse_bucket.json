@@ -1,0 +1,15 @@
+{
+  "name": "一桶海馬",
+  "icon": "livingthings:seahorse_bucket",
+  "category": "livingthings:item_category",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(br)$(bold)如何獲取：$()$(br)手持水桶右鍵點選海馬，即可用桶將其捕獲"
+    },
+    {
+      "type": "spotlight",
+      "item": "livingthings:seahorse_bucket"
+    }
+  ]
+}

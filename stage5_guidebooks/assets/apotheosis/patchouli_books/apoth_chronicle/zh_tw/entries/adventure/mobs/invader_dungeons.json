@@ -1,0 +1,17 @@
+{
+  "name": "入侵者地牢",
+  "icon": "minecraft:spawner",
+  "category": "apotheosis:adventure/mobs",
+  "flag": "apotheosis:adventure",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "在遠古洞穴深處有一些隱藏的建築，其中蘊藏著詞綴的無盡力量。如果這種力量可以自由獲取，那將是一個令人欣喜的驚喜，但可惜的是，它卻被一個籠中入侵者保衛著。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "這些建築在地下有幾種不同的變體，每個地牢都有一個籠中入侵者和幾個戰利品箱。一旦靠近籠子就會觸發，釋放入侵者。"
+    }
+  ]
+}

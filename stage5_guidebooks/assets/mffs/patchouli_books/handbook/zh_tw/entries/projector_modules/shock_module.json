@@ -1,0 +1,18 @@
+{
+  "name": "電擊模組",
+  "icon": "mffs:shock_module",
+  "category": "mffs:projector_modules",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "mffs:shock_module",
+      "link_recipe": true,
+      "text": "將 $(5)電擊模組$()放入 $(l:mffs:machines/projector)力場投射器$()中，力場就會變為帶電狀態。當玩家或實體接觸帶電力場時，會受到造成傷害的電擊。每向投射器中新增一個 $(5)電擊模組$()，對玩家或實體造成的傷害就會增加半顆心。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mffs:shock_module",
+      "text": "合成 $(5)電擊模組$()。"
+    }
+  ]
+}

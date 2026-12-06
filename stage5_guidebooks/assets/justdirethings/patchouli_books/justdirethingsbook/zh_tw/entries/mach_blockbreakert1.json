@@ -1,0 +1,17 @@
+{
+  "name": "初級方塊破壞器",
+  "sortnum": 3,
+  "category": "justdirethings:machines",
+  "icon": "justdirethings:blockbreakert1",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "初級方塊破壞器會使用鎬、鍬等工具破壞其前方的方塊。它的運作需要工具，破壞方塊時可能損傷該工具（或耗能），與玩家使用工具破壞方塊的表現一致。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "初級方塊破壞器",
+      "recipe": "justdirethings:blockbreakert1"
+    }
+  ]
+}

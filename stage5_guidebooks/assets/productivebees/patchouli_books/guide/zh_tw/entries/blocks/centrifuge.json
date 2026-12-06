@@ -1,0 +1,12 @@
+{
+  "name": "離心機",
+  "icon": "productivebees:centrifuge",
+  "category": "productivebees:blocks",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "productivebees:centrifuge",
+      "text": "將資源蜂巢加工成資源和蜂蜜。可儲存10桶液體並能將其泵出。離心機還會自動將液體輸出到旁邊放置的流體儲存方塊中。動力離心機消耗FE以提高處理速度。離心機還可用於將蜜蜂瓶中的遺傳物質分離為$(l:genetics/transferring)基因$(/l)。"
+    }
+  ]
+}

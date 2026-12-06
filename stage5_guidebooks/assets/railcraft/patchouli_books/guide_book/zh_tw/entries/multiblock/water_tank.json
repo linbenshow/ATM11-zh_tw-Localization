@@ -1,0 +1,16 @@
+{
+  "name": "水儲罐",
+  "icon": "railcraft:water_tank_siding",
+  "category": "railcraft:multiblock",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "水槽是鐵路的水源。它是一種被動系統，會從環境中收集水以保持水槽充滿。水槽本身可容納400桶水，可用於為你的蒸汽機車（或其他消耗水的裝置）補水。水槽的注水速度取決於生態域、天氣，以及水槽是否在戶外（可以看到天空）。一般建議不要嘗試讓鐵路穿過沙漠。$(br2)要建造一個水槽，請用蓄水器壁板搭建一個3x3x3的空心結構，搭建方式與焦爐類似。"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "name": "水儲罐",
+      "multiblock_id": "railcraft:water_tank"
+    }
+  ]
+}

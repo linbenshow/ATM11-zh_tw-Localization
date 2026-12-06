@@ -1,0 +1,20 @@
+{
+  "name": "三叉戟",
+  "icon": "minecraft:trident",
+  "category": "apotheosis:enchanting/changes",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "除了新的魔咒，三叉戟現在也可以獲得$(9)鋒利$()、$(9)搶奪$()和$(9)穿透$()。$(p)鋒利和搶奪的功能與它們在劍上的功能一樣。$(p)穿透使投擲的三叉戟能夠擊中額外的敵人。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "製作三叉戟",
+      "item": "apothic_enchanting:inert_trident",
+      "link_recipe": true,
+      "text": "神化還加入了一種製作三叉戟的方法。$(p)只需製作一個$(9)惰性三叉戟$()並透過$(l:apotheosis:enchanting/table/infusion)灌注附魔$()升級。"
+    }
+  ]
+}

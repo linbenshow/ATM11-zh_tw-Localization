@@ -1,0 +1,211 @@
+{
+  "quest.39B85DB54B1037FE.quest_subtitle": "厚劍",
+  "quest.222D08F43B995FED.quest_subtitle": "試著劃傷這個",
+  "quest.2BF119DD5D977409.title": "2級星光充能儀催化劑",
+  "quest.711826BBCA832EE2.title": "&8鑄模",
+  "quest.3D2C6FF462B17205.quest_subtitle": "刺刺刺",
+  "quest.52CDB46F6CBF007B.quest_subtitle": "你喜歡這個挖掘嗎？",
+  "quest.036D5767E07005BC.quest_desc": [
+    "&b分液池&r 是我們用來提取 &7液態金屬&r 的工具。是的，不幸的是它們太熱了，我們無法用手或桶來提取。",
+    "",
+    "將 &c&l熔鑄爐&r &7閥門&r 連線到 &b分液池&r 上，這樣在右鍵點選閥門時就可以排出 &7液態金屬&r。",
+    "",
+    "在檢視 &b分液池&r 時，你也可以在 &c&l熔鑄爐&r 中檢視液態金屬的量！"
+  ],
+  "task.3B23E744D3B72AE8.title": "耐火磚或鑄造廠玻璃窗",
+  "quest.158B24939A269D83.quest_subtitle": "當你找不到 3 個鑽石時",
+  "quest.6BFD7854F078BF16.quest_subtitle": "抓住這個",
+  "quest.2EB96FF06627FD9A.title": "回收器",
+  "quest.69383DA579901E7E.quest_subtitle": "讓我問你一個問題",
+  "quest.0D26E5EF6CFCFDBF.quest_desc": [
+    "比匕首有更高的耐久，但傷害和速度較低。"
+  ],
+  "quest.0947B4ED95B0267E.quest_subtitle": "完全不只是獄髓",
+  "quest.45899579D9B92D91.quest_desc": [
+    "&a控制器&r 是 &c&l熔鑄爐&r 的核心。",
+    "",
+    "每個 &c&l熔鑄爐&r 至少需要 1 個控制器。",
+    "",
+    "我們可以使用 &c&l熔鑄爐&r 來檢視 &c&l熔鑄爐&r 的 GUI。在這裡我們可以看到 &c&l熔鑄爐&r 中的液體量。",
+    "",
+    "我們也可以使用它來將物品放入和取出 &c&l熔鑄爐&r。"
+  ],
+  "quest.769D5DE66D13B256.quest_desc": [
+    "這個任務由 &6AllTheMods 團隊&r 或 &2社群貢獻者&r 為 AllTheMods 模組包編寫。",
+    "",
+    "由於所有 &6AllTheMods&r 包都受 &eAll Rights Reserved&r 許可，此任務不允許在沒有 &6AllTheMods 團隊&r 明確許可的情況下用於任何公共包。",
+    "",
+    "此任務是故意隱藏的，如果你看到這個，你正在編輯模式。"
+  ],
+  "quest.002D65E4D7E8F62B.title": "2級催化劑",
+  "quest.3B560B2ECE331CAF.quest_desc": [
+    "這是星光充能儀的 3 級柱頂。"
+  ],
+  "quest.7E13007340A818C5.quest_desc": [
+    "這是星光充能儀的 1 級柱頂。"
+  ],
+  "task.76E296A2AD3EFE92.title": "任意 #productivemetalworks:foundry_controllers",
+  "quest.7C3D763CF22D167A.title": "&d星光充能儀",
+  "quest.26F9DB31A835B69C.quest_desc": [
+    "&n熔鑄爐&r: &a檢查&r ",
+    "&n熔鑄爐中的液態金屬&r: &a檢查&r ",
+    "",
+    "現在我們如何將它們取出？",
+    "",
+    "還記得我們之前的朋友嗎？&c&l熔鑄爐&r &b分液池&r？我們需要讓他與我們的新朋友 &c&l熔鑄爐&r &7閥門&r 熟悉。",
+    "",
+    "將 &c&l熔鑄爐&r &7閥門&r 放在 &b分液池&r 上，現在我們可以在其下方放置方塊以將 &7液態金屬&r 排出...",
+    "",
+    "像 &8鑄造箱&r 這樣的方塊，它可以將大約 900mB 的 &7液態金屬&r 轉化為完整的 &7金屬塊&r。",
+    "",
+    "或者 &8鑄造臺&r，這是我們用來製作..."
+  ],
+  "quest.11B0B93D725ABE43.quest_desc": [
+    "寂靜裝備的裝備可以使用 &9修理包&r 進行修理。",
+    "",
+    "要修理一個物品，將修理包放入合成格中，然後將修理工具所需的材料與它一起放入。這將“填充”修理包。",
+    "",
+    "要修理工具，將填充好的修理包與要修理的工具在合成格中組合。"
+  ],
+  "quest.2EB96FF06627FD9A.quest_desc": [
+    "回收器允許你將裝備分解成它們的組成部分。",
+    "",
+    "例如：如果你放入一些鑽石靴子，你會得到 4 個鑽石。"
+  ],
+  "quest.3B560B2ECE331CAF.title": "3級星光充能儀柱頂",
+  "quest.48D358470A019E7A.title": "1級星光充能儀催化劑",
+  "quest.711826BBCA832EE2.quest_desc": [
+    "所有的 &8鑄模&r 都是平等的。從另一個意義上說，它們的製作方式是一樣的。",
+    "",
+    "透過將 &8鋼&r 倒入一個物品中，放在 &8鑄造臺&r 上！",
+    "",
+    "如何製作 &8鋼&r 你問？只需熔化任何 &8鋼&r 物品或錠。或者你可以將 9 份 &7鐵&r 與 10 份 &0煤&r 合金。",
+    "",
+    "合金化將在 &c&l熔鑄爐&r 被 &6加熱&r，並且在其中含有正確數量的不同 &7液態金屬&r 時發生。這兩種 &7液態金屬&r 將合併成一種 &7液態金屬&r！"
+  ],
+  "quest.6A393C7A24899E3E.quest_subtitle": "材料測試器",
+  "quest.0FEAD3CA2CC4A8B1.title": "3級星光充能儀催化劑",
+  "quest.061A51A0EC13CA0F.title": "建造 &c&l熔鑄爐&r",
+  "quest.22A0A9C81A5C85A1.quest_subtitle": "把一切固定在一起",
+  "quest.7C3D763CF22D167A.quest_desc": [
+    "星光充能儀可以 \"附魔\" 材料，新增 \"星光充能\" 附魔。",
+    "",
+    "必須在星光充能儀的結構中，且在夜空中可見。它只在夜晚獲得星光能量。",
+    "",
+    "充能儀必須放置在 7x7 結構的中心，每個角落都需要一個柱子。每個柱子必須有一個 \"星光充能儀柱頂\"。",
+    "",
+    "它還需要每個材料一個充能催化劑。"
+  ],
+  "quest.3722B43822F80470.quest_desc": [
+    "比劍造成更多傷害，但速度更慢。"
+  ],
+  "quest.39B85DB54B1037FE.quest_desc": [
+    "比劍稍快，但傷害較低。"
+  ],
+  "quest.0947B4ED95B0267E.quest_desc": [
+    "為物品和工具提供塗層。",
+    "",
+    "獄髓是很好的塗層材料。"
+  ],
+  "quest.036D5767E07005BC.title": "&c&l熔鑄爐&r &b分液池",
+  "task.51297F6E0D9BB58C.title": "任意 #productivemetalworks:foundry_tanks",
+  "quest.405DCD3E36232EEA.quest_desc": [
+    "比劍造成更少的傷害，但攻擊距離更長。"
+  ],
+  "quest.0D26E5EF6CFCFDBF.quest_subtitle": "刺擊",
+  "quest.6BBC440BD0AD0E93.title": "&9&l寂靜裝備&r 和 &c&lProductive Metalworks",
+  "quest.3930404D5C8B44EB.quest_desc": [
+    "用於建立自定義合金。",
+    "",
+    "這也是獲得提爾鋼的唯一方法！"
+  ],
+  "quest.2156C00E30424844.quest_desc": [
+    "&4儲罐&r 是用來將液體加入我們的 &c&l熔鑄爐&r 的。",
+    "",
+    "主要是燃料。",
+    "",
+    "主要是 &c熔岩&r！",
+    "",
+    "這似乎是唯一一種可以真正為 &c&l熔鑄爐&r 提供燃料的方法。"
+  ],
+  "quest.6B78378BC8036227.title": "1級催化劑",
+  "quest.67216EC5274F08B9.quest_subtitle": "被剪刀使用",
+  "quest.3722B43822F80470.quest_subtitle": "釋放你內心的武士",
+  "quest.45899579D9B92D91.title": "&c&l熔鑄爐&r &a控制器",
+  "task.6D9DBD885FE4C94C.title": "保留所有權利",
+  "quest.158B24939A269D83.quest_desc": [
+    "尖端升級用於提高工具的挖掘等級。",
+    "",
+    "例如：如果你有一個鐵鎬，並且有 1 個鑽石，你可以製作一個鑽石尖端升級，並將其放在你的鎬上。這將允許它挖掘黑曜石，並且還會給它一個屬性提升。"
+  ],
+  "quest.11B0B93D725ABE43.quest_subtitle": "不需要鐵砧",
+  "quest.2EB96FF06627FD9A.quest_subtitle": "分解（一些）物品！",
+  "quest.3AC03D1FA5C341A7.quest_desc": [
+    "再結晶器允許你將不同的晶體組合在一起，以製作新的晶體，用於製作武器、工具和盔甲。"
+  ],
+  "quest.0DF4B01CC5B49E4E.quest_desc": [
+    "使用這個鑄模，你可以製作基礎的劍！可靠的傷害和可靠的速度。"
+  ],
+  "quest.7E13007340A818C5.title": "1級星光充能儀柱頂",
+  "quest.63CAD77A4488F2CE.quest_subtitle": "鎬 + 斧 + 鏟",
+  "quest.061A51A0EC13CA0F.quest_desc": [
+    "現在我們有了 &a控制器&r、&b分液池&r 和 &4儲罐&r，我們還需要幾個方塊。",
+    "",
+    "首先是 &6液態加熱線圈&r。這些將構成 &c&l熔鑄爐&r 的地板，並且是加熱 &c&l熔鑄爐&r 所必需的。",
+    "",
+    "最後是 &c&l熔鑄爐&r 窗戶 或 &c耐火磚&r。這些是我們用來構建其餘結構的材料！可以說是字面意義上的建築材料。",
+    "",
+    "&c&l熔鑄爐&r 不需要構建框架，所以每個角落都可以留空；但它必須有 4 面牆和一個地板才能完成。如果缺少方塊，&a控制器&r 會告訴你。",
+    "",
+    "&c&l熔鑄爐&r 的內部可以小到 1x1，只要它有一個 &a控制器&r、&6液態加熱線圈&r 和其他牆填滿即可！",
+    "",
+    "不過我不建議建造這麼小的熔鑄爐，因為熔鑄爐越大，內部空間就越大！",
+    "",
+    "當你看到 &c&l熔鑄爐&r 建造完成時，&a控制器&r 會像熔爐一樣發光，&6液態加熱線圈&r 會變成 &6橙色&r。"
+  ],
+  "task.511ECEA2E9BD1F71.title": "任意 #productivemetalworks:foundry_drains",
+  "quest.0EF9F10A2178451F.quest_desc": [
+    "&c&l鑄造廠&r的所有部件（澆注口、鑄造台與鑄造盆除外）皆可染成任意&z顏色&r。不同&z顏色&r的部件在&c&l鑄造廠&r中也能互通混搭，如果你喜歡的話，完全可以蓋出一座繽紛多彩的&c&l鑄造廠&r。"
+  ],
+  "quest.657B3116A6419420.quest_subtitle": "你自己的手柄！",
+  "quest.3F39BEB788175CEF.quest_subtitle": "3x3 挖掘！",
+  "quest.083ABBA1C45FF960.quest_subtitle": "只是一個割草機",
+  "quest.462C1F75A2FB9F02.quest_subtitle": "威利在哪？",
+  "quest.3930404D5C8B44EB.quest_subtitle": "組合材料",
+  "quest.7C3D763CF22D167A.quest_subtitle": "\"附魔\" 材料",
+  "task.55E0635973A828B0.title": "保留所有權利",
+  "quest.405DCD3E36232EEA.quest_subtitle": "釋放你內心的斯巴達",
+  "quest.6BBC440BD0AD0E93.quest_desc": [
+    "有些人喜歡 &9&l寂靜裝備&r，而有些人喜歡 &7&l匠魂&r。",
+    "",
+    "我們決定不在這兩者之間做出選擇，而是透過使用 &9&l寂靜裝備&r 和 &c&lProductive Metalworks&r 來結合兩者的優勢！",
+    "",
+    "&c&lProductive Metalworks&r 將改變我們如何獲得 &9&l寂靜裝備&r。我們不再使用 &9藍圖&r，而是現在需要 &8鑄模&r 和一個 &c&l熔鑄爐&r。",
+    "",
+    "要開始製作 &c&l熔鑄爐&r，從 &c耐火黏土&r 開始。"
+  ],
+  "quest.0DF4B01CC5B49E4E.quest_subtitle": "老朋友可靠",
+  "quest.7D690A7D0FF6E328.title": "3級催化劑",
+  "quest.29131C3532610ADF.title": "2級星光充能儀柱頂",
+  "quest.3D2C6FF462B17205.quest_desc": [
+    "傷害較低，攻擊速度非常高。減少目標的無敵時間。"
+  ],
+  "task.2AE89914A34BF3AD.title": "耐火磚或鑄造廠玻璃窗",
+  "quest.2156C00E30424844.title": "&l&c熔鑄爐&r &4儲罐",
+  "quest.29131C3532610ADF.quest_desc": [
+    "這是星光充能儀的 2 級柱頂。"
+  ],
+  "quest.766C80E5D7B7A916.quest_subtitle": "選擇一個！",
+  "quest.427516AA3E8C9442.quest_subtitle": "多功能鋤頭",
+  "quest.0EF9F10A2178451F.title": "&z可染色&c&l鑄造廠&r&z部件",
+  "quest.26F9DB31A835B69C.title": "鑄造物品",
+  "quest.6A393C7A24899E3E.quest_desc": [
+    "將錠放入分級機中，並使用分級催化劑，可以給材料一個等級。",
+    "",
+    "等級越高，材料的屬性就越好。",
+    "",
+    "最好的等級是 \"MAX\"。"
+  ],
+  "quest.047F3F99035CE623.quest_subtitle": "我渴望礦井",
+  "quest.262036FE8E87F50A.quest_subtitle": "3x3 挖掘"
+}

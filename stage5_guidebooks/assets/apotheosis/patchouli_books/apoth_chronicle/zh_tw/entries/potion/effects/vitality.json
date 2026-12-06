@@ -1,0 +1,17 @@
+{
+  "name": "活力迸發",
+  "icon": "apothic_attributes:textures/mob_effect/vitality.png",
+  "category": "apotheosis:potion/effects",
+  "flag": "apotheosis:potion",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)活力迸發$()是一種增益效果。$(p)獲得該效果時，所有受到的治療都會增加。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "每級增加20%治療效果。"
+    }
+  ]
+}

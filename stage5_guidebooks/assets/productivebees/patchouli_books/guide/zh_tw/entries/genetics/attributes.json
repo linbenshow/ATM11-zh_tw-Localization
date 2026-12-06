@@ -1,0 +1,49 @@
+{
+  "name": "蜜蜂屬性",
+  "icon": "productivebees:gene",
+  "category": "productivebees:genetics",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "蜜蜂的屬性可以透過將分離出的基因塗抹在蜂蜜大餐上，再餵給蜜蜂，從一個蜜蜂轉移到另一個蜜蜂身上。$(br)請參閱$(l:genetics/collecting#crystalline)收集基因$(/l)頁面。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "產量",
+      "text": "產量等級更高的蜜蜂每次外出會產出更多蜂巢。$(br2)等級為：$(br)普通$(br)中$(br)高$(br)極高"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "天氣耐受性",
+      "text": "通常情況下，蜜蜂會在下雨和雷暴時躲回蜂巢避難。在惡劣天氣時將蜜蜂拴在室外，可以讓它們逐漸適應惡劣的天氣條件。不過要注意，在適應之前它們有受傷和死亡的風險，所以要留意它們，並準備好蜂蜜大餐。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "等級為：$(br)無 - 只能在晴天工作$(br)雨 - 可以在雨天工作$(br)任意 - 可以在任何天氣下工作"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "蜜蜂資訊顯示 (Beehave)",
+      "text": "大多數蜜蜂只在白天工作，但這可以改變。在夜間將日行蜜蜂拴在某處，它有機會轉變為夜行蜜蜂$(br)在白天將夜行蜜蜂拴在某處，它有機會轉變為全時蜜蜂$(br)不過要小心，當蜜蜂被拴在不熟悉的環境中時可能會受到傷害"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "等級為：$(br)日行 - 僅在白天工作$(br)夜行 - 僅在夜間工作$(br)全時 - 全天候工作"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "耐力",
+      "text": "影響蜜蜂的最大生命值。$(br)耐力高的蜜蜂在攻擊時有機會不失去蜂刺。$(br)等級為：$(br)弱$(br)普通$(br)中$(br)強"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "性情",
+      "text": "蜜蜂有不同的性格，有些會主動攻擊視野內的生物，而另一些則會完全避免有害的互動。餵食大量蜂蜜小食可以改善蜜蜂的性格。$(br)等級分為：$(br)被動$(br)溫和$(br)好鬥$(br)敵對"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "效果",
+      "text": "有些蜜蜂可以對附近的玩家施加效果，包括正面和負面的效果。"
+    }
+  ]
+}

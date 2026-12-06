@@ -1,0 +1,16 @@
+{
+  "name": "生鴕鳥肉",
+  "icon": "livingthings:ostrich",
+  "category": "livingthings:item_category",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(br)$(bold)獲取：$()$(br)可由鴕鳥掉落"
+    },
+    {
+      "type": "spotlight",
+      "item": "livingthings:ostrich",
+      "text": "$(br)$(bold)用法：$()$(li)可以直接食用$(li)可以冶煉成熟鴕鳥肉"
+    }
+  ]
+}

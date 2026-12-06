@@ -1,0 +1,37 @@
+{
+  "name": "網路設定",
+  "icon": "laserio:textures/gui/buttons/settings.png",
+  "sortnum": 1,
+  "category": "laserio:mechanics",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "所有$(l:laserio:laser_node)鐳射節點$(/l)介面均可開啟網路設定介面。此介面可更改網路的顏色。該顏色會影響：$(li)（放置下來的）鐳射節點$(li)（放置下來的）鐳射聯結器$(li)各方塊間鐳射的顏色。"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "多彩節點",
+      "images": [
+        "laserio:textures/book/entries/settings1.png"
+      ],
+      "border": true,
+      "text": "不同顏色的節點"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "節點與箱子、儲罐等儲存空間之間的鐳射不會更改顏色。$(br2)在網路中一個節點上做出的改動會自動傳播至網路中的所有其他節點。如此就可以搭建不同顏色的網路了！$(br2)這一設定僅作裝飾，沒有實際功能。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "向另一網路新增節點或網路時，會參照如下規則操作：$(br2)若節點/網路之一有顏色設定，另一方為預設，則覆蓋預設。$(br2)若不符合，則會複製高亮方塊的設定至新加節點或網路。例如，Shift 點選綠色節點，再點選藍色節點，則藍色節點會變為綠色。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Alpha 值分為兩項設定：Alpha，扳手 Alpha。$(br2)Alpha 只會影響兩個方塊間的鐳射，更改其透明度。若設為 0，則節點/聯結器間的鐳射不可見。$(br2)玩家持有鐳射扳手時，會將扳手 Alpha 與 Alpha $(l)相加$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "例如，Alpha 設為 0，扳手 Alpha 設為 80，則只能在持有扳手時看見鐳射！$(br2)若將 Alpha 設為 80，扳手 Alpha 設為 200，那麼持有扳手時鐳射會更亮。兩數的和超過 255 也沒有關係，實操時會自動限制到 255。"
+    }
+  ]
+}

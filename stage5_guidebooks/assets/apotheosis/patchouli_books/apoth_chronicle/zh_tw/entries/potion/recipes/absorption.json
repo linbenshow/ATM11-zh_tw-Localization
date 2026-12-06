@@ -1,0 +1,19 @@
+{
+  "name": "傷害吸收",
+  "icon": "minecraft:textures/mob_effect/absorption.png",
+  "category": "apotheosis:potion/recipes",
+  "flag": "apotheosis:potion",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)傷害吸收$()是一個有趣的效果。$(p)每級給予2顆額外的臨時心。$(p)然而，這些心在持續期間不會重新整理，所以還是使用$(l:apotheosis:potion/charms/charm)藥水護符$()比較好。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "釀造配方",
+      "item": "minecraft:golden_apple",
+      "text": "這種藥水可以用粗製的藥水和金蘋果釀造。$(p)它可以被延長、加強，或者用通常的材料變成噴濺藥水。"
+    }
+  ]
+}

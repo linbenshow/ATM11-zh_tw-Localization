@@ -1,0 +1,21 @@
+{
+  "name": "流體卡",
+  "sortnum": 2,
+  "category": "laserio:cards",
+  "icon": "laserio:card_fluid",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "流體卡用於在容器之間傳輸流體，比如儲罐。$(br2)超頻後的資料詳見後頁。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "超頻後的傳輸速度：$(br2)$(li)沒有超頻元件：1,000mb/20t$(li)1 個超頻元件：2,000mb/15t$(li)2 個超頻元件：4,000mb/10t$(li)3 個超頻元件：6,000mb/5t$(li)4 個超頻元件：8,000mb/1t"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "流體卡",
+      "recipe": "laserio:card_fluid"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "訊號接收盒",
+  "icon": "railcraft:signal_receiver_box",
+  "category": "railcraft:signal_boxes",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "此盒子可與任意控制器配對。配對後，你可以開啟一個GUI來選擇盒子應發出紅石電流的訊號燈位。如果將其放置在訊號控制盒旁邊，它還會將燈位傳輸給它。"
+    }
+  ]
+}

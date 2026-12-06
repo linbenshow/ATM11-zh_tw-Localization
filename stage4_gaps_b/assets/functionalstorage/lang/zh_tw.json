@@ -1,0 +1,4 @@
+{
+  "tooltip.functional_storage.creative_vending_incompatible_with_item": "創造自動販賣升級與 %s 不相容，因此無法安裝於此抽屜中。",
+  "tooltip.functional_storage.item_incompatible_with_creative_vending": "此物品與創造自動販賣升級不相容，因此無法放入此抽屜中。"
+}

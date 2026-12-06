@@ -1,0 +1,42 @@
+{
+  "name": "收集基因",
+  "icon": "productivebees:gene",
+  "category": "productivebees:genetics",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "裝瓶機配合活塞可以用來裝瓶蜜蜂。將一隻蜜蜂放在中間，然後拉動拉桿。請確保裝瓶機內放有空瓶。將瓶裝蜜蜂扔進離心機，即可把有用的東西從廢料中分離出來。"
+    },
+    {
+      "type": "multiblock",
+      "name": "蜜蜂裝瓶",
+      "multiblock": {
+        "mapping": {
+          "P": "minecraft:piston[facing=down]",
+          "B": "productivebees:bottler[has_bottle=true]"
+        },
+        "pattern": [
+          [
+            "P"
+          ],
+          [
+            " "
+          ],
+          [
+            "B"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "symmetrical": true,
+        "offset": [
+          0,
+          1,
+          0
+        ]
+      },
+      "enable_visualize": false
+    }
+  ]
+}

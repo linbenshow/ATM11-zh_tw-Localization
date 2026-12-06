@@ -1,0 +1,15 @@
+{
+  "name": "鍍鐵",
+  "icon": "railcraft:strap_iron_track",
+  "category": "railcraft:track_type",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "鍍鐵軌道與木製軌道的特點是速度上限極低——僅為鐵製軌道的30%。這類軌道由木製側軌和木質軌座製成。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "與鐵製軌道相比，鍍鐵軌道所需的鐵要少得多，僅需稍微多一點的木頭和雜酚油。總的來說，當你缺鐵時，最好建造這類軌道。其他推薦用途包括觀光遊覽和精確定時應用。"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "穩定立足",
+  "icon": "minecraft:enchanted_book",
+  "category": "apotheosis:enchanting/enchantments",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)穩定立足$()是靴子的魔咒。$(p)它使飛行的破壞速度懲罰被逆轉。$(p)這包括所有不站在地面上的懲罰。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "當與$(9)水下速掘$()結合時，你可以在游泳時擁有和陸地上一樣的破壞速度。"
+    }
+  ]
+}

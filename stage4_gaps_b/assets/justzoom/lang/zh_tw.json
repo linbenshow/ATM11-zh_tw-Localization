@@ -1,0 +1,6 @@
+{
+  "justzoom.options.base_zoom_factor.desc": "設定開始縮放時的初始倍率。\n0% 代表從無縮放開始；100% 代表從最大縮放開始（除非受最大縮放上限限制）。\n移動滑桿即可在世界中即時預覽起始縮放。",
+  "justzoom.options.zoom_step_size.desc": "控制每次放大或縮小輸入的變化幅度。\n100% 為正常步幅。\n50% 為一半幅度；200% 為兩倍幅度。",
+  "justzoom.options.smooth_zoom_scroll_speed.desc": "控制平滑縮放回應滑鼠滾輪調整的速度。\n100% 為正常速度。\n50% 為一半速度；200% 為兩倍速度。",
+  "justzoom.options.maximum_zoom_factor.desc": "限制 Just Zoom 最多可放大的倍率。\n0% 會完全停用縮放；100% 允許完整縮放範圍。\n移動滑桿即可在世界中即時預覽上限。"
+}

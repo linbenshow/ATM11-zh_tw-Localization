@@ -1,0 +1,19 @@
+{
+  "name": "物質接收器",
+  "icon": "rftoolsutility:matter_receiver",
+  "category": "rftoolsbase:category_rftoolsutility_machines",
+  "extra_recipe_mappings": {
+    "rftoolsutility:matter_receiver": 0,
+    "rftoolsutility:matter_booster": 0
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "物質接收器是玩家從$(l:rftoolsbase:machines/matter_transmitter)物質傳輸器$(/l)傳送過來的目的地。使用$(l:rftoolsbase:machines/dialing_device)座標記錄儀$(/l)將某個物質傳輸器連線到此接收器。$(br2)$(5)注魔$()此機器可降低其電力消耗"
+    },
+    {
+      "type": "text",
+      "text": "請注意，物質接收器擁有足夠的能量非常重要。否則玩家在傳送時可能會受到負面效果的影響。"
+    }
+  ]
+}

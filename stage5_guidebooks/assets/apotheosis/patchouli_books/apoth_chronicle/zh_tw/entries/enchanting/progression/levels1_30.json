@@ -1,0 +1,20 @@
+{
+  "name": "1-30級",
+  "icon": "minecraft:bookshelf",
+  "category": "apotheosis:enchanting/progression",
+  "flag": "apotheosis:enchanting",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "title": "達到30級",
+      "recipe": "minecraft:bookshelf",
+      "text": "達到30級是在正常遊玩過程中完成的，需要15個書架。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "其他屬性",
+      "item": "minecraft:skeleton_skull",
+      "text": "在這個階段，有一些基本選項可以提高其他屬性。$(p)你可以使用蠟燭提高$(#A800A8)阿卡那$()，以及頭顱提高$(#FC5454)量子化$()。"
+    }
+  ]
+}

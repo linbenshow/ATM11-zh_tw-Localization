@@ -1,0 +1,32 @@
+{
+  "name": "鴕鳥",
+  "icon": "livingthings:ostrich_spawn_egg",
+  "category": "livingthings:passive_mobs_category",
+  "pages": [
+    {
+      "type": "text",
+      "text": "一種跑得很快的鳥類，無需鞍即可騎乘。$(br2)$(bold)生命值：$()10 顆心$(br2)$(bold)繁殖物品：$()$(li)小麥$(br2)$(bold)繁殖行為：$()$(br)    下一頁..."
+    },
+    {
+      "type": "entity",
+      "entity": "livingthings:ostrich",
+      "rotate": false,
+      "scale": 1.0,
+      "default_rotation": 45,
+      "offset": 0.1,
+      "text": "可以在所有$(bold)熱帶草原$()生態域中找到。"
+    },
+    {
+      "type": "text",
+      "text": "$(bold)繁殖行為：$()$(br2)兩隻鴕鳥相愛後，其中一隻會尋找最近的砂方塊並在其上築巢。$(br)如果附近已有空巢，鴕鳥會選擇在此處產蛋。$(br)蛋需要一段時間才能孵化出小鴕鳥。"
+    },
+    {
+      "type": "image",
+      "images": [
+        "livingthings:textures/other/ostrich_laying_egg.png"
+      ],
+      "border": true,
+      "text": "一隻鴕鳥正在往巢裡下蛋。"
+    }
+  ]
+}

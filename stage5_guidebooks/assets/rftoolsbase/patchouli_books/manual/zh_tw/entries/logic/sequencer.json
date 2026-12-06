@@ -1,0 +1,18 @@
+{
+  "name": "定序觸發器",
+  "icon": "rftoolsutility:sequencer",
+  "category": "rftoolsbase:category_rftoolsutility_logic",
+  "extra_recipe_mappings": {
+    "rftoolsutility:sequencer": 0
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "定序觸發器是一個多功能方塊，可以根據其他紅石輸入生成特定的紅石訊號序列。它的工作原理是選擇 64 個不同的紅石輸出。每當序列執行時，它會按順序將此方塊的紅石輸出設定為該模式$(br2)共有 7 種不同的模式："
+    },
+    {
+      "type": "text",
+      "text": "$(li)$(d)Once1：$()迴圈一次。完成前忽略訊號$(/li)$(li)$(d)Once2：$()迴圈一次。新訊號會重啟迴圈$(/li)$(li)$(d)Loop1：$()連續迴圈。忽略紅石訊號$(/li)$(li)$(d)Loop2：$()連續迴圈。訊號會將迴圈重置到起點$(/li)$(li)$(d)Loop3：$()啟用時連續迴圈。禁用時停留在當前步驟$(/li)$(li)$(d)Loop4：$()啟用時連續迴圈。禁用時重置到起點$(/li)$(li)$(d)Step：$()每收到一個訊號執行一次迴圈步驟$(/li)"
+    }
+  ]
+}

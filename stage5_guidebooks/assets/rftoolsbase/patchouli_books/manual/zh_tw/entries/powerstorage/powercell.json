@@ -1,0 +1,51 @@
+{
+  "name": "能量單元",
+  "icon": "rftoolspower:cell1",
+  "category": "rftoolsbase:category_rftoolspower_powerstorage",
+  "extra_recipe_mappings": {
+    "rftoolspower:cell1": 0,
+    "rftoolspower:cell2": 0,
+    "rftoolspower:cell3": 0,
+    "rftoolspower:power_core1": 0,
+    "rftoolspower:power_core2": 0,
+    "rftoolspower:power_core3": 0
+  },
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)能量單元$()可以儲存大量的能量。它們既可以單獨放置，也可以相鄰放置組成多方塊結構。能量單元會在彼此以及相鄰單元之間自動分配RF，並且無論等級高低都會合併成多方塊結構。"
+    },
+    {
+      "type": "text",
+      "text": "能量單元沒有介面，但可以用處於$(thing)扳手模式$()的$(l:rftoolsbase:tools/smartwrench)智慧扳手$()點選所需的側面，將其配置為輸入、輸出或忽略能量。藍色為輸入，黃色為輸出，空白麵則兩者皆不是。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolspower:power_core1",
+      "recipe2": "rftoolspower:cell1"
+    },
+    {
+      "type": "text",
+      "text": "預設情況下，每個$(item)能量單元（低）$()可儲存500,000RF。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolspower:power_core2",
+      "recipe2": "rftoolspower:cell2"
+    },
+    {
+      "type": "text",
+      "text": "預設情況下，每個$(item)能量單元（中）$()可儲存4,000,000RF。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolspower:power_core3",
+      "recipe2": "rftoolspower:cell3"
+    },
+    {
+      "type": "text",
+      "text": "預設情況下，每個$(item)能量單元（高）$()可儲存20,000,000RF。這可是相當多的RF！"
+    }
+  ]
+}

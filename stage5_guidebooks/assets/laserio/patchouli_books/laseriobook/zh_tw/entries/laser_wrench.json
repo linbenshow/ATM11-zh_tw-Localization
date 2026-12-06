@@ -1,0 +1,26 @@
+{
+  "name": "鐳射扳手",
+  "icon": "laserio:laser_wrench",
+  "sortnum": 1,
+  "category": "laserio:items",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "鐳射扳手主要用於連線多個方塊。透過 Shift 右鍵選擇方塊，再右鍵另一個方塊來形成連線，這樣就能連線$(br2)$(l:laserio:laser_node)節點$(/l)和$(l:laserio:laser_connector)聯結器$(/l)。$(br2)最大連線範圍是 8 個方塊。"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "鐳射扳手",
+      "images": [
+        "laserio:textures/book/entries/laser_wrench.png"
+      ],
+      "border": true,
+      "text": "已選擇的方塊會被綠色標記。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "鐳射扳手",
+      "recipe": "laserio:laser_wrench"
+    }
+  ]
+}

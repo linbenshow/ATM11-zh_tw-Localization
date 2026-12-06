@@ -1,0 +1,6 @@
+{
+  "name": "敵對生物",
+  "description": "小心這些生物，因為它們可能會攻擊你！",
+  "icon": "minecraft:writable_book",
+  "sortnum": 2
+}

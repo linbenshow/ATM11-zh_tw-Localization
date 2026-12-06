@@ -1,0 +1,19 @@
+{
+  "name": "寶石切割",
+  "icon": "apotheosis:gem_cutting_table",
+  "category": "apotheosis:adventure/gems",
+  "flag": "apotheosis:adventure",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apotheosis:gem_cutting_table",
+      "text": "$(9)寶石切割臺$()用於升級$(l:apotheosis:adventure/gems/gems)寶石$()。升級寶石通常需要$(9)寶石粉$()、$(9)珍寶材料$()和第二個相同純度的寶石。"
+    },
+    {
+      "title": "升級花費",
+      "type": "patchouli:text",
+      "text": "升級寶石的花費隨著寶石的純度而增加。$(p)更強的寶石需要更多$(9)寶石粉$()和更高等級的$(9)珍寶材料$()。$(p)寶石升級的具體花費可在JEI中檢視。"
+    }
+  ]
+}

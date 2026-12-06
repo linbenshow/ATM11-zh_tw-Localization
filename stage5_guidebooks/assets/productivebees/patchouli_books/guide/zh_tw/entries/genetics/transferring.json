@@ -1,0 +1,15 @@
+{
+  "name": "基因轉移",
+  "icon": "productivebees:gene",
+  "category": "productivebees:genetics",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "要將基因轉移給蜜蜂，你需要將基因與蜜蜂小食結合。將蜜蜂小食餵給蜜蜂，它會根據基因的純度有一定機率獲得新的屬性。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "基因的純度可以透過融合兩個相同的基因來提升，也可以在蜜蜂小食上新增更多相同的基因來提升。"
+    }
+  ]
+}

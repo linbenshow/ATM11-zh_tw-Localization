@@ -1,0 +1,23 @@
+{
+  "name": "載具卡",
+  "icon": "rftoolsbuilder:vehicle_card",
+  "category": "rftoolsbase:category_rftoolsbuilder_mover",
+  "extra_recipe_mappings": {
+    "rftoolsbuilder:vehicle_card": 1
+  },
+  "sortnum": 40,
+  "pages": [
+    {
+      "type": "text",
+      "text": "載具卡儲存構成載具的方塊。載具建造機從有效的空間方塊中填充這張卡。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsbuilder:vehicle_card"
+    },
+    {
+      "type": "text",
+      "text": "將卡插入傳運器，即可將載具放置在該節點處。然後，傳運器控制器可以在已連線的傳運器之間移動載具。"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "計時器",
+  "icon": "rftoolsutility:timer",
+  "category": "rftoolsbase:category_rftoolsutility_logic",
+  "extra_recipe_mappings": {
+    "rftoolsutility:timer": 0
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "計時器是一個會重複傳送紅石脈衝的簡單柵欄門。你可以輸入任意數值作為延遲，因此它可以用於非常長的超時設定。"
+    },
+    {
+      "type": "text",
+      "text": "這個計時器的特別之處在於，當它的輸入端收到紅石脈衝時，它會重新開始計時。因此，只要及時輸入脈衝訊號，這個方塊就永遠不會自己輸出脈衝。利用這一特性，這個方塊可以用來檢測某項活動是否已經超時。"
+    }
+  ]
+}

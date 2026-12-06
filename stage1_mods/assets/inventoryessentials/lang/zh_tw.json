@@ -1,0 +1,18 @@
+{
+  "key.category.inventoryessentials.default": "Inventory Essentials",
+  "key.inventoryessentials.single_transfer": "轉移單個物品",
+  "key.inventoryessentials.bulk_transfer": "轉移所有同類物品",
+  "key.inventoryessentials.bulk_transfer_all": "轉移所有物品",
+  "key.inventoryessentials.bulk_drop": "批量丟棄",
+  "key.inventoryessentials.screen_bulk_drop": "批量丟棄至畫面外",
+  "key.inventoryessentials.drag_transfer": "懸停轉移（長按）",
+  "inventoryessentials.configuration.title": "Inventory Essentials 物品欄助手",
+  "inventoryessentials.configuration.forceClientImplementation": "強制使用用戶端實作（僅限開發）",
+  "inventoryessentials.configuration.forceClientImplementation.tooltip": "即使在已安裝此模組的伺服器上也使用用戶端實作 - 僅用於開發目的。",
+  "inventoryessentials.configuration.allowBulkTransferAllOnEmptySlot": "允許在空欄位上使用轉移所有物品",
+  "inventoryessentials.configuration.allowBulkTransferAllOnEmptySlot.tooltip": "是否允許在點選空欄位時，使用「轉移所有物品」移動所有物品？",
+  "inventoryessentials.configuration.enableSingleTransfer": "啟用快速移動單個物品",
+  "inventoryessentials.configuration.enableBulkTransfer": "啟用批次快速移動物品",
+  "inventoryessentials.configuration.enableBulkDrop": "啟用批次丟棄",
+  "inventoryessentials.configuration.enableShiftDrag": "啟用Shift拖動滑鼠以移動物品"
+}

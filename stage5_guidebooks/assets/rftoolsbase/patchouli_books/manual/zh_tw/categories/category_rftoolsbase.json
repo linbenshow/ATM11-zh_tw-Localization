@@ -1,0 +1,5 @@
+{
+  "name": "RF工具：基礎",
+  "description": "RFTools Base是RFTools系列所有模組的基礎模組，此外還包括深度共振（Deep Resonance）和XNet。",
+  "icon": "rftoolsbase:machine_base"
+}

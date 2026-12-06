@@ -1,0 +1,20 @@
+{
+  "name": "抽取數量",
+  "sortnum": 7,
+  "category": "laserio:mechanics",
+  "icon": "laserio:textures/gui/buttons/modeextractor.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "抽取數量僅在抽取模式和儲存模式可用。$(br2)這項設定決定一次操作提取的物品（或者流體/能量）的量。$(br2)例如，如果設定為每 20 刻抽取 8 個物品，抽取卡將一次抽取 8 個物品，每 20 刻進行一次操作。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "在抽取模式和儲存模式下，抽取數量預設為 1，最大為 8，除非安裝了$(l:laserio:overclocker_card)卡超頻$(/l)。抽取數量上限隨安裝的超頻元件數量變化：$(br)1. 16$(br)2. 32$(br)3. 48$(br)4. 64$(br2)如果你想一次抽取 64 個物品，你需要 4 個超頻元件。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "左鍵點選使此值加 1，右鍵減 1。按住 Shift 點選將更改量乘 10，按住 Ctrl 將更改量乘 64。$(br2)同時按住 Shift 和 Ctrl 將使更改量乘 640。$(br2)例如， Shift 右鍵將使該值減少 10。"
+    }
+  ]
+}

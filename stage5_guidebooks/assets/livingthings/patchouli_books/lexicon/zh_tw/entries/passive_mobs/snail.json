@@ -1,0 +1,19 @@
+{
+  "name": "蝸牛",
+  "icon": "livingthings:snail_spawn_egg",
+  "category": "livingthings:passive_mobs_category",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(br2)$(bold)生命值：$()2 顆紅心$(br2)$(bold)繁殖食物：$()$(li)胡蘿蔔$(li)蘋果$(br2)可以用任意染料(潛行)右鍵點選蝸牛為其重新染色$(br2)$(bold)掉落物：$()$(li)1-2 個史萊姆球"
+    },
+    {
+      "type": "entity",
+      "entity": "livingthings:snail",
+      "rotate": false,
+      "scale": 1.0,
+      "default_rotation": 45,
+      "text": "幾乎可以在各種生態域中找到，例如$(bold)森林$()、$(bold)沼澤$()或$(bold)平原$()。"
+    }
+  ]
+}

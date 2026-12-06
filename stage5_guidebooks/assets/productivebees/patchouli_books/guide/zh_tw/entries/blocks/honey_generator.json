@@ -1,0 +1,16 @@
+{
+  "name": "蜂蜜發電機",
+  "icon": "productivebees:honey_generator",
+  "category": "productivebees:blocks",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "productivebees:honey_generator",
+      "text": "燃燒蜂蜜來產生能量。蜂蜜可以透過管道輸入，也可以在介面中直接放入蜂蜜瓶、蜂蜜塊和蜜脾桶。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "蜂蜜發電機可以接受兩種升級；$(l:items/upgrades#productivity)產量升級$(/l)可以降低蜂蜜的消耗。$(l:items/upgrades#speed)速度升級$(/l)則會提升……速度。"
+    }
+  ]
+}

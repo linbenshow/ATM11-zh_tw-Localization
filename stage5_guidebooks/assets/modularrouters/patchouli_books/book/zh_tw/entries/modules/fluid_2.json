@@ -1,0 +1,19 @@
+{
+  "name": "流體模組2型",
+  "category": "modularrouters:modules",
+  "icon": "modularrouters:fluid_module_2",
+  "pages": [
+    {
+      "type": "text",
+      "text": "與$(l:modules/fluid_1)流體模組1型/$類似，該模組可以在緩衝區中存有流體物品的情況下，將流體傳入或傳出路由器。不過，該模組還可以指向更遠的位置，最遠可達12格（使用$(l:augments/range_up)範圍升級拓展/$後最遠可達24格）。"
+    },
+    {
+      "type": "text",
+      "text": "$(thing)潛行右鍵點選/$任意方塊即可設定該模組的目標。$(p)注意，目標方塊不一定非要是流體儲罐；如果在設定模組目標後破壞該方塊，模組將能夠把一桶流體傾倒到該位置的世界中。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modularrouters:fluid_module_2"
+    }
+  ]
+}

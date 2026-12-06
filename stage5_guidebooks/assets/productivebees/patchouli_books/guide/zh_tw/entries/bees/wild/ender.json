@@ -1,0 +1,18 @@
+{
+  "name": "終界蜜蜂",
+  "icon": "minecraft:ender_pearl",
+  "read_by_default": true,
+  "category": "productivebees:bees_wild",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "終界蜜蜂",
+      "text": "終界蜜蜂生息在終界島嶼的終界石巢中。它們更喜歡為當地的紫頌植物授粉。",
+      "anchor": "ender"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "productivebees:configurable_bee{type:'productivebees:ender'}"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "螢幕",
+  "icon": "rftoolsutility:screen",
+  "category": "rftoolsbase:category_rftoolsutility_machines",
+  "extra_recipe_mappings": {
+    "rftoolsutility:screen": 0,
+    "rftoolsutility:creative_screen": 0,
+    "rftoolsutility:text_module": 0,
+    "rftoolsutility:energy_module": 0,
+    "rftoolsutility:energyplus_module": 0,
+    "rftoolsutility:inventory_module": 0,
+    "rftoolsutility:inventoryplus_module": 0,
+    "rftoolsutility:clock_module": 0,
+    "rftoolsutility:fluid_module": 0,
+    "rftoolsutility:fluidplus_module": 0,
+    "rftoolsutility:machineinformation_module": 0,
+    "rftoolsutility:computer_module": 0,
+    "rftoolsutility:button_module": 0,
+    "rftoolsutility:redstone_module": 0,
+    "rftoolsutility:counter_module": 0,
+    "rftoolsutility:counterplus_module": 0,
+    "rftoolsutility:tablet_screen": 0
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "螢幕是一種多功能方塊，可以顯示各種資訊。這取決於你安裝的模組。螢幕需要電力，該電力由附近的$(l:rftoolsbase:machines/screen_controller)螢幕控制器$(/l)遠端提供。$(br2)$(5)右鍵點選$()空手即可開啟螢幕使用者介面。"
+    },
+    {
+      "type": "text",
+      "text": "在介面中你可以安裝模組（也可以透過在螢幕上右鍵點選模組來安裝）$(br2)許多模組（例如能量模組）需要一個靶子才能工作。要設定靶子，你必須先$(5)潛行右鍵點選$()想要監控的機器上的模組"
+    },
+    {
+      "type": "text",
+      "text": "當模組安裝在螢幕上後，你還可以透過開啟特定模組的介面（從普通螢幕介面進入）來設定各種顯示選項$(br2)在該介面中，你還可以啟用“全亮”模式，並使用扳手來調整螢幕的大小和透明度"
+    }
+  ]
+}

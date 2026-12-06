@@ -1,0 +1,12 @@
+{
+  "name": "漢堡包",
+  "icon": "croptopia:hamburger",
+  "category": "croptopia:meals",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:hamburger",
+      "text": "漢堡的配方。"
+    }
+  ]
+}

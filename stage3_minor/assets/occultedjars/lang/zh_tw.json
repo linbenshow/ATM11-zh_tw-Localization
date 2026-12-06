@@ -1,0 +1,6 @@
+{
+  "block.occultedjars.spirit_jar": "靈體罐",
+  "config.jade.plugin_occultedjars.spirit": "靈體罐靈體",
+  "tooltip.occultedjars.spirit_jar.empty": "手持裝有靈體的靈魂寶石右鍵點擊以放入",
+  "message.occultedjars.spirit_jar.rejected": "每個靈體罐僅能容納一隻粉碎靈、結晶靈或熔煉靈"
+}

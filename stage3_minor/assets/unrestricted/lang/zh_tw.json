@@ -1,0 +1,21 @@
+{
+  "chat.unrestricted.reportable_server": "此伺服器未安裝 Unrestricted：你在此處的聊天訊息帶有簽章，仍可能被其他玩家檢舉。",
+  "disconnect.unrestricted.banned": "此伺服器不允許遭到線上遊玩停權的帳號連線。",
+  "disconnect.unrestricted.multiplayer_disabled": "此伺服器不允許在 Microsoft 帳號設定中關閉多人遊戲的帳號連線。",
+  "unrestricted.configuration.title": "Unrestricted",
+  "unrestricted.configuration.section.unrestricted.server.toml": "伺服器設定",
+  "unrestricted.configuration.section.unrestricted.server.toml.title": "Unrestricted 伺服器設定",
+  "unrestricted.configuration.section.unrestricted.client.toml": "客戶端設定",
+  "unrestricted.configuration.section.unrestricted.client.toml.title": "Unrestricted 客戶端設定",
+  "unrestricted.configuration.convertToGameMessage": "以系統訊息傳送聊天內容",
+  "unrestricted.configuration.allowBannedAccounts": "允許遭停權帳號",
+  "unrestricted.configuration.allowMultiplayerDisabledAccounts": "允許關閉多人遊戲的帳號",
+  "unrestricted.configuration.allowChatDisabledAccounts": "允許關閉聊天的帳號發言",
+  "unrestricted.configuration.requireUnrestrictedClient": "要求客戶端安裝 Unrestricted",
+  "unrestricted.configuration.requireUnrestrictedClientMessage": "未安裝 Unrestricted 客戶端的提示訊息",
+  "unrestricted.configuration.warnOnReportableServer": "在未安裝 Unrestricted 的伺服器上顯示警告",
+  "unrestricted.configuration.disableTelemetry": "停用遙測資料",
+  "unrestricted.configuration.hideWarningToast": "隱藏「無法驗證」通知",
+  "unrestricted.configuration.hideSystemMessageIndicators": "隱藏系統訊息標記",
+  "unrestricted.configuration.hideInsecureMessageIndicators": "隱藏「不安全」標記"
+}

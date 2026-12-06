@@ -1,0 +1,38 @@
+{
+  "name": "詞綴",
+  "icon": "minecraft:experience_bottle",
+  "category": "apotheosis:adventure/affix_loot",
+  "flag": "apotheosis:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(6)詞綴$()是詞綴物品的驅動力。每個詞綴都與魔咒非常類似，為它所附著的物品提供特定的加成。$(p)本書不會列出所有的詞綴，因為那需要你自行探索，但它會幫助解釋它們。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "詞綴型別",
+      "text": "有幾種不同型別的詞綴，每種型別都有一套特定的功能。$(p)什麼型別的詞綴被應用到一個物品上取決於該物品的$(l:apotheosis:adventure/affix_loot/rarities)稀有度$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "數值詞綴",
+      "text": "最常見的詞綴型別是數值詞綴。這些詞綴為一個特定的屬性提供簡單的加成，並且在所有稀有度中都可以使用。 更高的稀有度會得到額外的數值詞綴。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "效果詞綴",
+      "text": "效果詞綴是最有趣的詞綴型別。它們可以隨機給你的物品新增各種額外的功能，範圍涵蓋簡單的實用加成到強大的戰鬥效果。$(p)這些只能在珍貴（藍色）以上的物品上找到。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "鑲孔",
+      "text": "鑲孔是一種特殊的詞綴，它只是為$(l:apotheosis:adventure/affix_loot/gems)寶石$()提供一個容器。$(p)寶石可以帶來大量的加成，但可能很難找到。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "耐久度詞綴",
+      "text": "耐久度詞綴使物品對損耗有更強的抵抗力，並且存在於所有$(#5555FF)珍貴$()以上的物品上。$(p)它會在計算完其餘損耗抵抗之後生效，與耐久附魔乘算疊加。"
+    }
+  ]
+}

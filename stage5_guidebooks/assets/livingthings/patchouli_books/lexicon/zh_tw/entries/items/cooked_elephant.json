@@ -1,0 +1,16 @@
+{
+  "name": "熟大象肉",
+  "icon": "livingthings:cooked_elephant",
+  "category": "livingthings:item_category",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(br)$(bold)如何獲取：$()$(br)可以透過燒煉生大象肉獲得"
+    },
+    {
+      "type": "spotlight",
+      "item": "livingthings:cooked_elephant",
+      "text": "$(br)$(bold)用法：$()$(li)可食用"
+    }
+  ]
+}

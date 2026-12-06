@@ -1,0 +1,12 @@
+{
+  "name": "墨西哥烤肉捲餅",
+  "icon": "croptopia:fajitas",
+  "category": "croptopia:meals",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:fajitas",
+      "text": "法嘿塔的配方。"
+    }
+  ]
+}

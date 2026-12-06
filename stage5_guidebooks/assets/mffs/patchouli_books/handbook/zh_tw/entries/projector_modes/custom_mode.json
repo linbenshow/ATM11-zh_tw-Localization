@@ -1,0 +1,50 @@
+{
+  "name": "自定義模式",
+  "icon": "mffs:custom_mode",
+  "category": "mffs:projector_modes",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "mffs:custom_mode",
+      "link_recipe": true,
+      "text": "$(2)自定義模式$()是所有模式中最萬能的一種，它允許投影出任意形狀或結構的力場。當使用者定義的方塊圖案被$(2)自定義模式$()物品本身分析並儲存後，投影機就能生成一個與原始圖案$(9)完全一致$()的力場。透過這種方式，力場可以被構建成$(9)任何可以合成的形狀$()——包括橋、房屋，甚至整座堡壘！"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mffs:custom_mode",
+      "text": "合成$(2)自定義模式$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "用法",
+      "text": "手持$(2)自定義模式$()物品，對世界中的兩個方塊使用它。這兩個（第一和第二）方塊將定義一個$(2)自定義模式$()可以分析的3D空間。每點選一個方塊時，它們在世界中的座標將被儲存為“第一位置”和“第二位置”。潛行時使用，可指示$(2)自定義模式$()物品分析並儲存所選兩點之間的所有方塊。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "當投影機檢測到$(2)自定義模式$()物品已插入正確的欄位時，其上方會不斷出現隨機全息圖，表明力場圖案與任何已知模式形狀都不匹配（這是特性，不是缺陷）。如有需要，可透過在標有方向箭頭的物品槽中放入$(l:mffs:projector_modules/translation_module)$(5)移動模組$()來設定力場出現的位置（相對於投影機）。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "力場調節",
+      "text": "與其他投影機模式一樣，$(2)自定義模式$()力場可以分別使用$(l:mffs:projector_modules/rotation_module)$(5)旋轉$()和$(l:mffs:upgrade_modules/scale_module)$(5)尺寸模組$()進行旋轉和縮放。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "mffs:textures/gui/handbook/custom_mode.png"
+      ],
+      "border": true,
+      "title": "對映",
+      "text": "一個投影中的$(2)自定義模式$()力場。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "mffs:textures/gui/handbook/custom_mode_camo.png"
+      ],
+      "border": true,
+      "title": "對映",
+      "text": "一個投影中的$(2)自定義模式$()力場，應用了$(l:mffs:projector_modules/camouflage_module)$(5)偽裝模組$()。"
+    }
+  ]
+}

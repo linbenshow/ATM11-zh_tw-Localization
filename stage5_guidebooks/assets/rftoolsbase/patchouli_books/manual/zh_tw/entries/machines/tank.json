@@ -1,0 +1,29 @@
+{
+  "name": "有無流體槽",
+  "icon": "rftoolsutility:tank",
+  "category": "rftoolsbase:category_rftoolsutility_machines",
+  "extra_recipe_mappings": {
+    "rftoolsutility:tank": 0
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "一種液體容器，（預設）最多可容納 32 桶。可以在過濾槽放入裝有特定液體的桶來限制液體種類"
+    },
+    {
+      "type": "crafting",
+      "heading": "儲罐",
+      "recipe": "rftoolsutility:tank"
+    },
+    {
+      "type": "text",
+      "title": "使用",
+      "text": "右鍵點選即可用桶或其他流體容器來裝填或抽取儲罐中的流體。管道也可以與它的流體功能進行互動。"
+    },
+    {
+      "type": "text",
+      "title": "過濾器",
+      "text": "在過濾欄位中放入一個裝有流體的桶，可以將儲罐鎖定為該流體。移除過濾物品後即可重新允許任意流體。"
+    }
+  ]
+}

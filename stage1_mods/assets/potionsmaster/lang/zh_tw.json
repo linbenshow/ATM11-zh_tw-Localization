@@ -1,0 +1,17 @@
+{
+  "itemGroup.potionsmaster": "魔藥大師",
+  "item.potionsmaster.charcoal_powder": "木炭粉",
+  "item.potionsmaster.pestle": "杵",
+  "item.potionsmaster.bezoar": "牛黃",
+  "item.potionsmaster.red_feather": "紅羽毛",
+  "item.potionsmaster.ender_powder": "終界粉",
+  "item.potionsmaster.activated_charcoal": "活性炭",
+  "item.potionsmaster.gallbladder": "北極熊膽囊",
+  "bezoar.effect": "治癒中毒效果",
+  "bladder.effect": "治癒挖掘疲勞效果",
+  "charcoal.effect": "治癒凋零效果",
+  "quick.snack": "食用速度快！",
+  "block.potionsmaster.tile_mortar": "研缽",
+  "block.potionsmaster.cauldron": " 大釜",
+  "potionsmaster.tile_mortar": "研缽"
+}

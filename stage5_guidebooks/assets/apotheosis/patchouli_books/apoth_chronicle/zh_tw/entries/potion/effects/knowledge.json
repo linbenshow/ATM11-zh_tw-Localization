@@ -1,0 +1,17 @@
+{
+  "name": "古代知識",
+  "icon": "minecraft:experience_bottle",
+  "category": "apotheosis:potion/effects",
+  "flag": "apotheosis:potion",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)古代知識$()是一種增益效果。$(p)獲得該效果時，你殺死的生物產生的任何經驗都會成倍增加。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "在I級，它的經驗會四倍掉落。$(p)而在II級則是八倍。"
+    }
+  ]
+}

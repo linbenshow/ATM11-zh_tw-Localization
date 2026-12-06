@@ -1,0 +1,150 @@
+{
+  "quest.0FD26FD88E801C0E.title": "&2降生祭壇",
+  "quest.1ABEC7DE47BD6286.quest_subtitle": "此處與彼處！",
+  "quest.3F8A5CBEAE024748.quest_desc": [
+    "災厄村民之眼、烈焰之眼和潛影之眼分別用於定位特定結構。"
+  ],
+  "quest.20F9EF925DB1CE05.quest_desc": [
+    "&2自然祭壇&r是一個多方塊結構，由1個&2自然祭壇&r、20個木板、16個石磚、8個&e黃金石磚&r和4個鏨制石磚組成。",
+    "",
+    "自然祭壇將為每份配方消耗靈氣，是本模組進階所必需的。",
+    "",
+    "該任務右側的圖片展示了多方塊結構。"
+  ],
+  "task.0CA0B32D52395A39.title": "木板",
+  "quest.05E668CE6687AC64.title": "&b愉悅印記",
+  "quest.5C990F7E5D345A6F.quest_desc": [
+    "祭祀諸神是一個多方塊結構，由1個祭祀臺和36朵花組成。要進行祭祀，您需要呼喚之魂。",
+    "",
+    "{image:atm:textures/questpics/natures_aura/offering.png width:295 height:150 align:center}"
+  ],
+  "quest.3C2F5AB815A6C949.quest_desc": [
+    "要製作&2灌注鐵錠&r，請將鐵錠放置在&2自然祭壇&r上。",
+    "",
+    "此過程將比使用&6汙染黃金&r更快。"
+  ],
+  "quest.5C990F7E5D345A6F.quest_subtitle": "在花的森林中向眾神獻上鳥浴池",
+  "quest.0EFD0A4AE82153E8.title": "其他印記",
+  "quest.4F03B152479C4AC0.quest_desc": [
+    "&b財富之杖&r使用靈氣高亮64格半徑內所有儲物容器約1分鐘。",
+    "",
+    "如果您正在尋找戰利品箱或在某處礦井中放置了箱子，這將非常有用。"
+  ],
+  "quest.5A0EB2ADEBC7EE2B.quest_desc": [
+    "此任務由&6AllTheMods Staff&r或&2社群貢獻者&r為AllTheMods模組包創作。",
+    "",
+    "由於所有&6AllTheMods&r模組包均根據&e保留所有權利&r許可，未經明確許可，此任務不得用於任何非&6AllTheMods團隊&r釋出的公共模組包。",
+    "",
+    "此任務被有意隱藏，如果您看到此內容，說明您正處於編輯模式。"
+  ],
+  "quest.0B6D35F5B3A11FD2.quest_desc": [
+    "&9靈氣快取&r可用於儲存&a靈氣&r！"
+  ],
+  "quest.497AE687B7E95DE8.quest_desc": [
+    "&a森林儀式&r可透過使用8個木基座、16個&e金粉&r以及根據配方所需的橡樹或叢林樹苗建立多方塊結構來完成。",
+    "",
+    "要開始儀式，請將配方所需的物品放置在木基座上，並在中間種植所需的樹苗。&e金粉&r在配方中會被消耗，因此您需要大量金粉。",
+    "{image:atm:textures/questpics/natures_aura/forest_ritual.png width:295 height:150 align:center}"
+  ],
+  "quest.54F7AD64A403C9BF.quest_desc": [
+    "這些催化器可作為柱頂新增到您的&2自然祭壇&r上。它們允許您將更多物品轉化為其他物品或將其分解。",
+    "",
+    "崩壞催化器允許您將每個黃金葉轉化為4個金粉，而不是2個！"
+  ],
+  "quest.4F9D6109EEA5D26A.quest_desc": [
+    "破壞&e黃金樹葉&r有高几率掉落&e黃金葉&r，這是製作&e金粉&r所必需的。"
+  ],
+  "quest.12D3C7FC4B3DAB23.quest_subtitle": "關注環境之眼",
+  "quest.34ABEF75AE1E5A0F.quest_desc": [
+    "遠古知識之杖使用靈氣高亮附近&5遠古遺骸&r。"
+  ],
+  "quest.4AD4FDF70B9BFCC9.quest_desc": [
+    "在祭祀臺上使用您的印記將升級它們。這些升級後的印記將用於更高階的合成配方。"
+  ],
+  "quest.22ADCF96AE3E609B.title": "遠古樹木",
+  "quest.3EC90ADA4E322B14.title": "&6汙染黃金",
+  "quest.5A011CE8EEA3F9D8.title": "靈氣瓶",
+  "quest.54F7AD64A403C9BF.title": "催化器",
+  "quest.4F9D6109EEA5D26A.quest_subtitle": "帶有螢火蟲的靈氣",
+  "quest.7DAED14CEC4CDA51.quest_desc": [
+    "&a自然靈氣&r是一個關於使用和補充&a靈氣&r的魔法模組。這些任務將僅涵蓋一些基礎知識。",
+    "",
+    "首先，製作一些&e閃耀纖維&r，它由&e金粒&r、&a樹葉&r和&a草&r製成。右鍵點選任何樹葉使用&e閃耀纖維&r會將其轉化為&e黃金樹葉&r。",
+    "",
+    "請務必閱讀&a自然靈氣之書&r，您也可以用它來展示如何在&a自然靈氣&r中製作多方塊結構。"
+  ],
+  "quest.24599D45F5D1606E.quest_desc": [
+    "&b靈氣秘寶&r是&9靈氣快取&r的升級版本。"
+  ],
+  "quest.7DAED14CEC4CDA51.title": "&e歡迎來到&a自然靈氣",
+  "quest.497AE687B7E95DE8.title": "&a森林儀式",
+  "quest.4F9D6109EEA5D26A.title": "&e黃金樹葉",
+  "quest.5A011CE8EEA3F9D8.quest_subtitle": "裝瓶靈氣",
+  "quest.24599D45F5D1606E.title": "&b靈氣秘寶",
+  "quest.22ADCF96AE3E609B.quest_desc": [
+    "&d遠古樹苗&r使用&a森林儀式&r創造。當它們長成樹木時，會試圖維持正常的靈氣水平（不過高或過低）。",
+    "",
+    "如果靈氣下降，樹葉將開始腐爛並逆轉該過程。"
+  ],
+  "quest.2B4D4E741D855B5A.quest_desc": [
+    "在工作臺中組合2個&b蒼穹錠&r、2個&6汙染黃金&r和1個&5獄髓碎片&r將製作出&d深淵錠&r。"
+  ],
+  "quest.20F9EF925DB1CE05.title": "&2自然祭壇",
+  "quest.71B6F013C8A60EB6.quest_subtitle": "更多靈氣！",
+  "quest.0B6D35F5B3A11FD2.quest_subtitle": "快取中！",
+  "quest.4F03B152479C4AC0.title": "&b財富之杖",
+  "quest.24599D45F5D1606E.quest_subtitle": "寶藏庫！",
+  "quest.2B4D4E741D855B5A.title": "&d深淵錠",
+  "quest.34ABEF75AE1E5A0F.quest_subtitle": "獄髓探測器",
+  "quest.5A011CE8EEA3F9D8.quest_desc": [
+    "透過右鍵點選空氣使用帶軟木塞的瓶子可以將靈氣裝瓶。根據收集地點的不同，靈氣會呈現不同形態。",
+    "",
+    "在主世界，它被裝瓶為&a日光&r；在地獄，它是&4鬼魂&r；在終界，它是&0黑暗&r。",
+    "",
+    "如果您使用帶軟木塞的瓶子的區域嚴重缺乏靈氣，您將得到&0瓶裝真空&r。"
+  ],
+  "quest.1ABEC7DE47BD6286.quest_desc": [
+    "&5終界板條箱&r是可用於運輸物品的&5終界箱&r。",
+    "",
+    "&5終界目鏡&r是&5終界板條箱&r的手持版本。"
+  ],
+  "quest.71B6F013C8A60EB6.title": "靈氣創造",
+  "quest.1ABEC7DE47BD6286.title": "&5終界板條箱與終界目鏡",
+  "quest.71B6F013C8A60EB6.quest_desc": [
+    "&2樹冠減光器&r和&2草食性吸收器&r都是產生靈氣的簡單易行的方法。"
+  ],
+  "quest.1D39634260A47C9A.quest_desc": [
+    "如果您在祭祀臺上使用&2灌注鐵錠&r或&6汙染黃金&r，您將獲得&b蒼穹錠&r。"
+  ],
+  "quest.3ACA4955B80C477B.title": "尚未實裝",
+  "quest.4AD4FDF70B9BFCC9.title": "升級印記",
+  "quest.3EC90ADA4E322B14.quest_desc": [
+    "要製作&6汙染黃金&r，請將&e金錠&r放置在&2自然祭壇&r上。",
+    "",
+    "此過程將比使用&2灌注鐵&r耗時更長。"
+  ],
+  "quest.0FD26FD88E801C0E.quest_desc": [
+    "您可以使用&2降生祭壇&r製造大量原版生物。&d降生之魂&r透過在擁有大量靈氣的區域繁殖動物獲得。"
+  ],
+  "quest.22ADCF96AE3E609B.quest_subtitle": "並非那些遠古樹苗",
+  "quest.12D3C7FC4B3DAB23.quest_desc": [
+    "&b環境之眼&r可使用&a森林儀式&r製作，並可在飾品格中佩戴，以便在螢幕左上角監測靈氣水平。"
+  ],
+  "task.4C6370D2B7EF8685.title": "保留所有權利",
+  "quest.0FD26FD88E801C0E.quest_subtitle": "用魔法制造寶寶",
+  "task.15698B55CCAD2433.title": "保留所有權利",
+  "task.2E97226C40818239.title": "花",
+  "quest.1D39634260A47C9A.title": "&b蒼穹錠",
+  "quest.3F8A5CBEAE024748.title": "結構探測器",
+  "task.52874F5B79ECAE65.title": "石磚",
+  "quest.0B6D35F5B3A11FD2.title": "&9靈氣快取",
+  "task.55628B1EECBB5E94.title": "儀式樹苗",
+  "quest.05E668CE6687AC64.quest_desc": [
+    "&b愉悅印記&r是您應制作的第一個印記，印記是&a自然靈氣&r中物品的重要合成材料。"
+  ],
+  "quest.3EC90ADA4E322B14.quest_subtitle": "汙染那黃金！",
+  "quest.0EFD0A4AE82153E8.quest_desc": [
+    "您也需要製作這些印記來合成其他物品。"
+  ],
+  "quest.3F8A5CBEAE024748.quest_subtitle": "我盯上你了"
+}

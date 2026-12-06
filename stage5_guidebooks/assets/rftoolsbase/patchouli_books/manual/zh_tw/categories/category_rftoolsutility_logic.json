@@ -1,0 +1,7 @@
+{
+  "name": "邏輯方塊",
+  "description": "邏輯方塊主要用於產生紅石訊號並對紅石訊號作出反應。",
+  "parent": "rftoolsbase:category_rftoolsutility",
+  "icon": "rftoolsutility:sequencer",
+  "sortnum": 30
+}

@@ -1,0 +1,28 @@
+{
+  "name": "神化入侵者",
+  "icon": "minecraft:beacon",
+  "category": "apotheosis:adventure/mobs",
+  "flag": "apotheosis:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "奇怪的聲音、奇特的資訊和從天而降的巨大光束……$(p)所有跡象都表明，神化入侵者正在入侵！"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "生成機制",
+      "text": "神化入侵者可能會罕見地出現在普通怪物能夠生成的地表。$(p)它們在到達時會發出巨響、狀態資訊和烽火臺光束。$(p)根據世界層級和維度的不同，入侵者可能會變得更多或更少。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "入侵者稀有度",
+      "text": "每個入侵者都有一個稀有度，這可以透過它們的名稱和輪廓顏色來表示。$(p)稀有度越高的入侵者實力越強，掉落的戰利品也越好。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "戰利品",
+      "text": "入侵者必定會掉落一件$(l:apotheosis:adventure/mobs/invader_items)特殊詞綴物品$()，且相比普通怪物可能擁有額外的戰利品表。$(p)它們也更有可能掉落寶石。"
+    }
+  ]
+}

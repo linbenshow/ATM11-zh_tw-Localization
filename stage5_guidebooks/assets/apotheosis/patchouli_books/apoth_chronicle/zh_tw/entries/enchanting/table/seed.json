@@ -1,0 +1,16 @@
+{
+  "name": "附魔種子",
+  "icon": "minecraft:wheat_seeds",
+  "category": "apotheosis:enchanting/table",
+  "flag": "apotheosis:enchanting",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "附魔中的一切（以及其他一些機制）都是基於你的$(9)附魔種子$().$(p)每當你在附魔臺給一個物品附魔時，種子就會改變。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "除非你的種子改變了，否則所有基於當前附魔種子產生隨機附魔都會保持不變。$(p)例如，為一個特定的附魔臺欄位選擇什麼魔咒就是基於種子隨機產生的結果。"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "鏈鋸",
+  "icon": "minecraft:enchanted_book",
+  "category": "apotheosis:enchanting/enchantments",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(2)鏈鋸$()是一個可以應用於斧的極品魔咒。$(p)砍樹時，整棵樹將被砍伐。$(p)這將消耗斧的耐久度。"
+    }
+  ]
+}

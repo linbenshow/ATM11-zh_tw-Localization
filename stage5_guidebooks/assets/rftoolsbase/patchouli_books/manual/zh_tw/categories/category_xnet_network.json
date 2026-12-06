@@ -1,0 +1,7 @@
+{
+  "name": "多個網路",
+  "description": "使用路由器連線多個網路",
+  "parent": "rftoolsbase:category_xnet",
+  "icon": "xnet:router",
+  "sortnum": 20
+}

@@ -1,0 +1,16 @@
+{
+  "name": "粉碎機",
+  "icon": "railcraft:crusher",
+  "category": "railcraft:multiblock",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "碎石機是一個用於加工各種材料的3x2x2多方塊結構。碎石機由12個特殊方塊構成，這些方塊由鋼塊、活塞和鑽石製成。若將其拆解，建造一臺碎石機需要3個鋼塊、12個活塞和12個鑽石。碎石機不能相鄰建造——兩臺碎石機之間必須至少隔著一個方塊的距離。"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "name": "粉碎機",
+      "multiblock_id": "railcraft:crusher"
+    }
+  ]
+}

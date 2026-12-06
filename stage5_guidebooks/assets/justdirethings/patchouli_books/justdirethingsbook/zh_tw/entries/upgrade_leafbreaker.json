@@ -1,0 +1,17 @@
+{
+  "name": "除葉",
+  "sortnum": 1,
+  "category": "justdirethings:upgrades",
+  "icon": "justdirethings:upgrade_leafbreaker",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "除葉升級需啟用使用。右鍵點選樹葉即可啟用，所有鄰接的樹葉也會被破壞。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "除葉升級的配方",
+      "recipe": "justdirethings:upgrade_leafbreaker"
+    }
+  ]
+}

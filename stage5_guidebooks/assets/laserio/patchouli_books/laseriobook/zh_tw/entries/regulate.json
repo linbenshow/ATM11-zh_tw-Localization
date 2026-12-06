@@ -1,0 +1,16 @@
+{
+  "name": "固定數量",
+  "sortnum": 9,
+  "category": "laserio:mechanics",
+  "icon": "laserio:textures/gui/buttons/regulatetrue.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "固定數量只在儲存模式可用。$(br2)固定數量將保證計數過濾器保持容器中的資源數量，不多不少。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "固定數量禁用後，超出的物品不會被移除。如果一個帶有計數過濾器的儲存模式卡請求了 32 個鵝卵石，而玩家或另一個卡往容器中加入更多鵝卵石，超出的鵝卵石不會被移除。$(br2)啟用後，如果有輸入卡能夠接受，超出的鵝卵石會被移除。"
+    }
+  ]
+}

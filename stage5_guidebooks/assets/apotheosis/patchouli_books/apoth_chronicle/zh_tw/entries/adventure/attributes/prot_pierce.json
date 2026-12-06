@@ -1,0 +1,13 @@
+{
+  "name": "保護穿透",
+  "icon": "apothic_attributes:textures/mob_effect/sundering.png",
+  "category": "apotheosis:adventure/attributes",
+  "flag": "apotheosis:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)保護穿透$()允許你在攻擊時無視目標一定數量的保護點數。$(p)額外保護穿透不會導致目標的保護變為負值。"
+    }
+  ]
+}

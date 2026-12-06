@@ -1,0 +1,16 @@
+{
+  "name": "智慧扳手",
+  "icon": "rftoolsbase:smartwrench",
+  "category": "rftoolsbase:category_tools",
+  "pages": [
+    {
+      "type": "text",
+      "text": "智慧扳手可用於輕鬆拆除科技方塊，還能選擇方塊以啟用特殊功能。$(br2)作為普通扳手使用：$(5)潛行右鍵點選$()可拾取方塊，$(5)右鍵點選$()可旋轉方塊。$(br2)$(5)在空中右鍵點選$()可更改模式"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsbase:smartwrench",
+      "text": "當扳手處於$(thing)選擇模式$()時，它可以對（例如）護盾投射儀之類的方塊執行特殊操作。"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "螢幕控制器",
+  "icon": "rftoolsutility:screen_controller",
+  "category": "rftoolsbase:category_rftoolsutility_machines",
+  "extra_recipe_mappings": {
+    "rftoolsutility:screen_controller": 0
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "使用螢幕控制器，你可以為附近的 $(l:rftoolsbase:machines/screen) 螢幕 $(/l) 供能。使用 GUI 中的“掃描”按鈕，你可以連線到 32x32x32 範圍內的所有螢幕。$(br2)$(5) 注魔 $() 這臺機器將會增加這個範圍"
+    },
+    {
+      "type": "crafting",
+      "heading": "螢幕控制器",
+      "recipe": "rftoolsutility:screen_controller"
+    },
+    {
+      "type": "text",
+      "title": "掃描",
+      "text": "將控制器放置在範圍內，供給FE能量，然後按下掃描。在新增、移除或移動螢幕後需要重新掃描。"
+    },
+    {
+      "type": "text",
+      "title": "範圍",
+      "text": "預設掃描區域為控制器周圍 32x32x32 的範圍。對控制器進行$(5)注魔$()可以擴大此範圍。"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "蝕空燃液",
+  "sortnum": 29,
+  "category": "justdirethings:resources",
+  "icon": "justdirethings:refined_t4_fluid_bucket",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "蝕空燃液的原料是未精煉的蝕空燃液。第一步需向$(l:justdirethings:res_refined_fuel_t3)虛炎燃液$(/l)中投入$(l:justdirethings:res_coal_t4)蝕空燼質$(/l)。再在暗影脈凝膠旁邊倒出所得流體即可。這種燃液的品質最高，每刻產能速度和總產能也最高，是高階機器與設施的理想能源物質。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "蝕空燃液是一種高效的燃料，可在$(l:justdirethings:mach_generatorfluidt1)燃液發電器$(/l)中用於產生能量。"
+    }
+  ]
+}

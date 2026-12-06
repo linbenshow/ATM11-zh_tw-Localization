@@ -1,0 +1,10 @@
+{
+  "_comment": "# 要素",
+  "config.jade.plugin_integrateddynamicscompat.squeezer": "壓榨機",
+  "config.jade.plugin_integrateddynamicscompat.drying_basin": "烘乾盆",
+  "config.jade.plugin_integrateddynamicscompat.mechanical_squeezer": "機械壓榨機",
+  "config.jade.plugin_integrateddynamicscompat.mechanical_drying_basin": "機械烘乾盆",
+  "config.jade.plugin_integrateddynamicscompat.proxy": "代理器",
+  "config.jade.plugin_integrateddynamicscompat.part": "部件",
+  "gui.integrateddynamics.jei.category.time.seconds": "%s 秒"
+}

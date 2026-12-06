@@ -1,0 +1,8 @@
+{
+  "block.charginggadgets.charging_station": "充能站",
+  "item.charginggadgets.charging_station": "充能站",
+  "itemGroup.charginggadgets": "充能裝置",
+  "screen.charginggadgets.burn_time": "剩餘燃燒時間：%s秒",
+  "screen.charginggadgets.energy": "能量：%s/%s FE",
+  "screen.charginggadgets.no_fuel": "未提供燃料"
+}

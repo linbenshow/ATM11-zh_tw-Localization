@@ -1,0 +1,18 @@
+{
+  "name": "尺寸模組",
+  "icon": "mffs:scale_module",
+  "category": "mffs:upgrade_modules",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "mffs:scale_module",
+      "link_recipe": true,
+      "text": "$(5)尺寸模組$()可裝入各種MFFS機器的升級欄位，以提升其距離能力。其效果因機器而異，但最常見的效果包括：$(li)增大力場尺寸$(li)、$(li)增大阻擾範圍$(l:mffs:machines/coercion_deriver)，以及在$()能源轉換器中提升燃料加速。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mffs:scale_module",
+      "text": "合成 $(5)尺寸模組$()。"
+    }
+  ]
+}

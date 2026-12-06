@@ -1,0 +1,29 @@
+{
+  "name": "簡介",
+  "icon": "minecraft:lectern",
+  "category": "mffs:getting_started",
+  "sortnum": 0,
+  "priority": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)模組化力場系統$()（簡稱 MFFS）是一個為 Minecraft 新增$(3)力場$()、$(5)高科技機械$()和$(6)防禦措施$()的模組。是否厭倦了核爆炸炸燬你的房子，或者想把外人擋在你的秘密基地之外？別再猶豫了，$(l)我們幫你搞定！$()"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "mffs:textures/gui/handbook/overview.png"
+      ],
+      "border": true,
+      "text": "模組化力場系統（MFFS）力場技術概覽"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "力場可以用於多種用途，包括：$(li)阻止入侵者進入你的房子$(li)建造結構$(li)建造水下基地或氣閘$(li)消滅靠近的生物$(li)用陷阱捕獲敵人$(li)防禦彈道導彈$(li)沒收玩家的物品$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "MFFS 還提供了配置選項，可以$(3)移除它對電能的依賴$()，使其可以在原版 Minecraft 中使用，或與其他模組搭配使用。MFFS 最常用於$(2)多人$()世界，但當然也能為$(2)單人$()遊戲帶來許多好處。"
+    }
+  ]
+}

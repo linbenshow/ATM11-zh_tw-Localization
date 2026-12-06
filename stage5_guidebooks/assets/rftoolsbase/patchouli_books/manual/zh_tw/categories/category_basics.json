@@ -1,0 +1,7 @@
+{
+  "name": "基礎",
+  "description": "RF工具箱的基礎資訊，包括世界生成的詳細內容。",
+  "parent": "rftoolsbase:category_rftoolsbase",
+  "icon": "rftoolsbase:dimensionalshard_overworld",
+  "sortnum": 10
+}

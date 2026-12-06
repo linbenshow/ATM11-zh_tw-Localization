@@ -1,0 +1,26 @@
+{
+  "name": "鐳射聯結器",
+  "icon": "laserio:laser_connector",
+  "sortnum": 1,
+  "category": "laserio:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "多個$(l:laserio:laser_node)鐳射節點$(/l)可以直接用$(l:laserio:laser_wrench)鐳射扳手$(/l)互相連線，但是最大範圍只有 8 個方塊。$(br2)鐳射聯結器可作為節點之間的廉價中繼，允許你構建一個容器網路。"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Laser Node",
+      "images": [
+        "laserio:textures/book/entries/laser_connector1.png"
+      ],
+      "border": true,
+      "text": "兩個節點之間的聯結器"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "鐳射聯結器",
+      "recipe": "laserio:laser_connector"
+    }
+  ]
+}

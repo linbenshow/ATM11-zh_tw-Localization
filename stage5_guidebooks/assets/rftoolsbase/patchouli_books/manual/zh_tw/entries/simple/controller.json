@@ -1,0 +1,23 @@
+{
+  "name": "控制器",
+  "icon": "xnet:controller",
+  "category": "rftoolsbase:category_xnet_simple",
+  "extra_recipe_mappings": {
+    "xnet:controller": 0
+  },
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "text",
+      "text": "控制器是XNet網路的核心。它可以編輯頻道，並決定物品、流體、能量或紅石如何在已連線的方塊中傳輸。"
+    },
+    {
+      "type": "text",
+      "text": "新增一個頻道，選擇其型別，然後為該頻道新增聯結器。每個聯結器都可以擁有自己的側面、優先順序、過濾名單和傳輸設定。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "xnet:controller"
+    }
+  ]
+}

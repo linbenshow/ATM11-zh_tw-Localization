@@ -1,0 +1,13 @@
+{
+  "name": "大地恩惠",
+  "icon": "minecraft:enchanted_book",
+  "category": "apotheosis:enchanting/enchantments",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(2)大地恩惠$()是鎬的極品魔咒。$(p)挖掘簡單的石頭時，有機會掉落一個礦石方塊。"
+    }
+  ]
+}

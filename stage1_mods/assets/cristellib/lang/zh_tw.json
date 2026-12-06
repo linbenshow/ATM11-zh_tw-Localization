@@ -1,0 +1,6 @@
+{
+  "cristellib.nameAndSource": "%s（由 §d§nCristel Lib§r 提供）",
+  "cristellib.autoCategoryInfo": "此介面由%s自動生成。你可以在設定檔中禁用此自動介面。\n模組開發者可以點選此處檢視維基。",
+  "cristellib.placementCategoryTitle": "結構放置",
+  "cristellib.toggleCategoryTitle": "開關結構"
+}

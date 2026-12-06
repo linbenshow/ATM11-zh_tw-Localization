@@ -1,0 +1,13 @@
+{
+  "name": "火焰傷害",
+  "icon": "minecraft:blaze_powder",
+  "category": "apotheosis:adventure/attributes",
+  "flag": "apotheosis:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)火焰傷害$()是應用於近戰攻擊的額外魔法傷害。它也會讓目標在短時間內著火。更高的傷害會延長著火時間。$(p)發現於近戰武器。"
+    }
+  ]
+}

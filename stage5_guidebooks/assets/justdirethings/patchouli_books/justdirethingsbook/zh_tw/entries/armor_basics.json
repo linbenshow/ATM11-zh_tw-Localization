@@ -1,0 +1,24 @@
+{
+  "name": "盔甲基礎概念",
+  "sortnum": 0,
+  "category": "justdirethings:armor",
+  "icon": "justdirethings:ferricore_chestplate",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "各品質的材料均可用於製造同種盔甲。這些盔甲均有一系列的適配$(l:justdirethings:upgrades)升級$(/l)。$(br2)可在按住 Shift 時在其提示文字中找到可用升級的列表。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "合成對應升級物品，再在鍛造臺中放入盔甲和升級，即可加裝升級。$(br2)可用升級鍛造模板提升盔甲的品質，如此會保留先前的升級。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "手持工具時 Shift 點選開啟介面，再點選盔甲即可開啟它們的設定。點選介面中對應升級的圖示可以啟用或禁用它們。$(br2)右鍵點選各能力可以修改能力的設定（若有）和按鍵。被動能力的按鍵會切換能力啟用與否，觸發能力的按鍵會啟用該能力。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "“生物掃描”等觸發能力可設定為右鍵點選、左鍵點選或按鍵啟用。此係統的詳細資訊參見$(l:justdirethings:upgrade_basics)升級基礎概念$(/l)。$(br2)盔甲可在鍛造臺中升級，配方參見 JEI；如此操作會保留其上升級。"
+    }
+  ]
+}

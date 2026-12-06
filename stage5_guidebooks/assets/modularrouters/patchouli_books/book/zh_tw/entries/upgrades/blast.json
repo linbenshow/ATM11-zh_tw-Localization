@@ -1,0 +1,15 @@
+{
+  "name": "爆炸升級",
+  "category": "modularrouters:upgrades",
+  "icon": "modularrouters:blast_upgrade",
+  "pages": [
+    {
+      "type": "text",
+      "text": "該升級使路由器完全免疫爆炸傷害，同時也不會被Boss生物破壞。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modularrouters:blast_upgrade"
+    }
+  ]
+}

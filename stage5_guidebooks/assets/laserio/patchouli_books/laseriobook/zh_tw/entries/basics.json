@@ -1,0 +1,47 @@
+{
+  "name": "基礎",
+  "sortnum": 0,
+  "category": "laserio:mechanics",
+  "icon": "laserio:logic_chip",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "右鍵你手中的卡開啟它的介面。你也可以在$(l:laserio:laser_node)節點$(/l)的介面中右鍵卡來開啟。$(br2)輸入模式：$(br)1. $(l:laserio:modes)模式$(/l)$(br)2. $(l:laserio:sneaky)潛行$(/l)$(br)3. 過濾器$(br)4. $(l:laserio:overclocker_card)卡超頻元件$(/l)$(br)5. $(l:laserio:priority)優先順序$(/l)$(br)6. $(l:laserio:channel)頻道$(/l)$(br)7. $(l:laserio:redstonemode)紅石模式$(/l)$(br)8. $(l:laserio:redstonechannel)紅石頻道$(/l)"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "輸入模式介面",
+      "images": [
+        "laserio:textures/book/entries/basics1.png"
+      ],
+      "border": true,
+      "text": "一個設定為輸入模式的物品卡。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "抽取模式：$(br2)1. $(l:laserio:modes)模式$(/l)$(br)2. $(l:laserio:sneaky)潛行$(/l)$(br)3. $(l:laserio:roundrobin)輪詢排程$(/l)$(br)4. $(l:laserio:exact)精確$(/l)$(br)5. 過濾器$(br)6. $(l:laserio:overclocker_card)卡超頻元件$(/l)$(br)7. $(l:laserio:extractamount)抽取數量$(/l)$(br)8. $(l:laserio:tickspeed)傳輸速度$(/l)$(br)9. $(l:laserio:channel)頻道$(/l)"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "抽取模式介面",
+      "images": [
+        "laserio:textures/book/entries/basics-extract.png"
+      ],
+      "border": true,
+      "text": "一個設定為抽取模式的物品卡。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "儲存模式：$(br2)1. $(l:laserio:modes)模式$(/l)$(br)2. $(l:laserio:sneaky)潛行$(/l)$(br)3. $(l:laserio:regulate)固定數量$(/l)$(br)4. $(l:laserio:exact)精確$(/l)$(br)5. 過濾器$(br)6. $(l:laserio:overclocker_card)卡超頻元件$(/l)$(br)7. $(l:laserio:extractamount)抽取數量$(/l)$(br)8. $(l:laserio:tickspeed)傳輸速度$(/l)$(br)9. $(l:laserio:channel)頻道$(/l)"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "儲存模式介面",
+      "images": [
+        "laserio:textures/book/entries/basics-stock.png"
+      ],
+      "border": true,
+      "text": "一個設定為儲存模式的物品卡。"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "墨西哥乳酪薄餅",
+  "icon": "croptopia:quesadilla",
+  "category": "croptopia:meals",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:quesadilla",
+      "text": "合成表指南。"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "生長血清",
+  "icon": "minecraft:enchanted_book",
+  "category": "apotheosis:enchanting/enchantments",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(2)生長血清$()是一個用於剪刀的極品魔咒。$(p)它使綿羊有50%的機會立即重新長出它們的羊毛。"
+    }
+  ]
+}

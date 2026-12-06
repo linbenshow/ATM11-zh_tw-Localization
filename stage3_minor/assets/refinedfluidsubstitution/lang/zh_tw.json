@@ -1,0 +1,5 @@
+{
+  "mod.refinedfluidsubstitution": "Refined Fluid Substitution",
+  "item.refinedfluidsubstitution.fluid_substitution_pattern": "流體替換樣板",
+  "item.refinedfluidsubstitution.fluid_substitution_pattern.help": "允許自動合成直接使用儲存中的流體取代裝滿流體的桶。"
+}

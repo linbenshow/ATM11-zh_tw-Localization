@@ -1,0 +1,20 @@
+{
+  "name": "灌注附魔",
+  "icon": "apothic_enchanting:infused_hellshelf",
+  "category": "apotheosis:enchanting/table",
+  "flag": "apotheosis:enchanting",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)灌注附魔$()是一種透過附魔臺進行合成的新方法。$(p)每個灌注配方都有一個物品輸入和三個屬性要求。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "每個屬性通常至少需要達到一定數值，並擁有一個可用但沒必要達到的最大值。$(p)灌注附魔只使用第三個選項，並會讓你過量花費經驗。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "要進行灌注附魔，只需將物品放在格子中。$(p)如果你有正確無誤的屬性，第三個選項會點亮，點選它就可以進行灌注。"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "快速拾取拓展",
+  "category": "modularrouters:augments",
+  "icon": "modularrouters:fast_pickup_augment",
+  "pages": [
+    {
+      "type": "text",
+      "text": "此拓展只能新增到$(l:modules/vacuum)虛空模組/$。它使虛空模組能夠忽略掉落物的正常拾取延遲——玩家扔出的物品為40 ticks，其他方式掉落的物品（例如剪羊毛）為10 ticks——並在看到物品時立即拾取。$(p)最多隻能新增一個快速拾取拓展。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modularrouters:fast_pickup_augment"
+    }
+  ]
+}

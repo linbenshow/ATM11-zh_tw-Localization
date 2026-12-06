@@ -1,0 +1,27 @@
+{
+  "name": "魔咒過濾",
+  "icon": "apothic_enchanting:filtering_shelf",
+  "category": "apotheosis:enchanting/utility",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "有時，我們希望在附魔過程中完全避免某些魔咒。$(p)$(9)水之過濾海洋書架$()能讓你做到這一點。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apothic_enchanting:filtering_shelf",
+      "title": "水之過濾海洋書架",
+      "text": "書架上最多可放置6本單一魔咒的附魔書，防止這些魔咒出現。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "要使用它，只需放入一本你希望將某個魔咒列入黑名單的單一魔咒的附魔書即可。$(p)該魔咒將不再出現在附魔臺中。$(p)該書架還將根據放入附魔書的數量獲得$(#3DB53D)位階$()和$(#A800A8)阿卡那$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "注意：放入附魔書的方式與使用雕紋書架的方式相同，書架必須位於有效的書架欄位中才能操作。$(p)被列入黑名單的魔咒將在$(l:apotheosis:enchanting/table/info)附魔資訊介面$()顯示。"
+    }
+  ]
+}

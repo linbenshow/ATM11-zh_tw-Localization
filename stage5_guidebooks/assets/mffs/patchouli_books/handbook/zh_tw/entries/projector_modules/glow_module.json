@@ -1,0 +1,27 @@
+{
+  "name": "發光模組",
+  "icon": "mffs:glow_module",
+  "category": "mffs:projector_modules",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "mffs:glow_module",
+      "link_recipe": true,
+      "text": "$(5)發光模組$()可用於$(l:mffs:machines/projector)力場投射器$()中，照亮力場周圍的區域。將$(5)發光模組$()安裝到投射器中，力場就會發出光亮。隨著加入更多$(5)發光模組$()（最多64個），力場的亮度會逐漸提升——直到與螢光石相同。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mffs:glow_module",
+      "text": "合成$(5)發光模組$()。"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "mffs:textures/gui/handbook/glow_module.png"
+      ],
+      "border": true,
+      "title": "對映",
+      "text": "一個安裝了$(5)發光模組$()的力場投射器正在投射力場。"
+    }
+  ]
+}

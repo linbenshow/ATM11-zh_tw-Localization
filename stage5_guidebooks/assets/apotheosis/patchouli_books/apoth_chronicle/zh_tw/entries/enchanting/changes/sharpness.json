@@ -1,0 +1,13 @@
+{
+  "name": "鋒利",
+  "icon": "minecraft:netherite_sword",
+  "category": "apotheosis:enchanting/changes",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)鋒利$()不再與其他傷害魔咒互斥。$(p)這意味著你現在可以擁有$(9)鋒利$()和另一個通常是互斥的傷害魔咒。"
+    }
+  ]
+}

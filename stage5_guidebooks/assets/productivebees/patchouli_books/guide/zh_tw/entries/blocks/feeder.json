@@ -1,0 +1,20 @@
+{
+  "name": "飼養板",
+  "icon": "productivebees:feeder",
+  "category": "productivebees:blocks",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "productivebees:feeder",
+      "text": "可作為投餵蜜蜂的收集點使用。它可容納3個物品方塊。當木場蜜蜂或採石場蜜蜂從中進食時，會從投餵器中的隨機物品產生產物。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "飼養板可以進行塗蜜處理，為蜜蜂提供一個絕佳的場所，讓它們在辛勤勞作一整天后可以浸沾恢復，也就是說，它能賦予它們再生效果。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "由於$(l:items/upgrades#simulator)模擬蜂箱$(/l)只有1個花方塊位置，飼養板與它們搭配使用效果極佳，最多可讓3種不同的蜜蜂在蜂箱中工作。"
+    }
+  ]
+}

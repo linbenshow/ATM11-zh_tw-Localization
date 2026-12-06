@@ -1,0 +1,7 @@
+{
+  "name": "工具",
+  "description": "各種工具可以讓您更輕鬆地操作和配置各類科技機器。",
+  "parent": "rftoolsbase:category_rftoolsbase",
+  "icon": "rftoolsbase:smartwrench",
+  "sortnum": 20
+}

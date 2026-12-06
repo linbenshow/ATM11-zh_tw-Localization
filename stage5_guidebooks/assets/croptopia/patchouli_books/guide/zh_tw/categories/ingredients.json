@@ -1,0 +1,5 @@
+{
+  "name": "配料",
+  "description": "這些材料先合成在一起，然後再用於其他配方。",
+  "icon": "croptopia:flour"
+}

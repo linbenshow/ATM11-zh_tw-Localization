@@ -1,0 +1,28 @@
+{
+  "name": "魔咒型別",
+  "icon": "minecraft:emerald",
+  "category": "apotheosis:enchanting/enchantments",
+  "flag": "apotheosis:enchanting",
+  "sortnum": -1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "你可能會注意到，有些魔咒有不同顏色的名稱。$(p)這是因為神化引入了三個新的魔咒類別。$(p)每個子類別都有一些強加於它們的規則。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "極品",
+      "text": "$(2)極品$()魔咒代表最強和最稀有的魔咒。$(p)它們總是需要至少55點$(#CC00CC)最終威力$()來接受。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "扭曲",
+      "text": "$(5)扭曲$()魔咒總是有一個好的和一個壞的效果。$(p)它們總是需要至少45點$(#CC00CC)最終威力$()來接受。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "腐化",
+      "text": "$(4)腐化$()魔咒有一個與它們的效果相關的生命代價。$(p)它們總是需要至少65點$(#CC00CC)最終威力$()來接受。$(p)它們被認為是$(c)詛咒$()。"
+    }
+  ]
+}

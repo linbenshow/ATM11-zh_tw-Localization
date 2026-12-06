@@ -1,0 +1,15 @@
+{
+  "name": "模組",
+  "icon": "rftoolsbase:filter_module",
+  "category": "rftoolsbase:category_basics",
+  "extra_recipe_mappings": {
+    "rftoolsbase:filter_module": 0,
+    "rftoolsbase:crafting_card": 0
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "RF工具箱科技模組中的各種機器支援模組。這些是可以放入機器中以修改或提供功能的物品。在大多數情況下（當機器支援模組時），你只需對著機器手持模組右鍵點選即可將其放入。"
+    }
+  ]
+}

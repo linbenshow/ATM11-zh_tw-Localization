@@ -1,0 +1,27 @@
+{
+  "name": "結界矩陣",
+  "icon": "mffs:interdiction_matrix",
+  "category": "mffs:machines",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "mffs:interdiction_matrix",
+      "link_recipe": true,
+      "text": "$(9)結界矩陣$()是模組化力場系統（MFFS）機器家族的一員。它會對出現在其周圍空間中的玩家或實體施加限制。例如，可以將它配置為自動擊殺進入其作用範圍的生物或玩家，或者防止未經授權的玩家篡改其他機器。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mffs:interdiction_matrix",
+      "text": "合成$(9)結界矩陣$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "操作",
+      "text": "$(9)結界矩陣$()周圍的空間被劃分為兩個邏輯區域：$(bold)執行動作$()區域和$(bold)警告$()區域。動作區域以矩陣為中心向外輻射，其半徑等於已安裝的$(l:mffs:upgrade_modules/scale_module)$(5)尺寸模組$()數量。預設情況下，警告區域從動作區域邊緣開始（呈同心球形）向外延伸3格。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "當玩家進入$(l:mffs:machines/interdiction_matrix)結界矩陣$()的警告區域時，它會傳送一條警報訊息，提示該玩家剛剛進入了其掃描範圍。如果玩家不想親身體驗矩陣安裝了哪些模組，就不應繼續靠近。在沒有安裝任何模組的情況下，$(l:mffs:machines/interdiction_matrix)結界矩陣$()並不會起什麼作用。而安裝了$(l:mffs:interdiction_modules)$(5)模組$()後，它就能成為一個強大的防禦系統。"
+    }
+  ]
+}

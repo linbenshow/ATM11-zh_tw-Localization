@@ -1,0 +1,23 @@
+{
+  "name": "垂直牆面",
+  "sortnum": 1,
+  "category": "buildinggadgets2:modes",
+  "icon": "buildinggadgets2:textures/book/mode/vertical_wall.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "        垂直牆面模式將從指向的方塊處建造一堵牆。當指向方塊的頂面或底面時，工具會向上或向下建造；當指向方塊的側面時，工具會圍繞方塊建造，但範圍都會縮短一半。"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "垂直牆面模式",
+      "images": [
+        "buildinggadgets2:textures/book/images/vertwall2.png",
+        "buildinggadgets2:textures/book/images/vertwall4.png",
+        "buildinggadgets2:textures/book/images/vertwall3.png"
+      ],
+      "border": true,
+      "text": "點選圖片右下角的箭頭來切換不同的圖片。"
+    }
+  ]
+}

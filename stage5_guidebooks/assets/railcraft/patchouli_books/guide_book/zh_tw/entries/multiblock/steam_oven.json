@@ -1,0 +1,16 @@
+{
+  "name": "蒸汽爐",
+  "icon": "railcraft:steam_oven",
+  "category": "railcraft:multiblock",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "蒸汽爐是一個2x2x2多方塊結構，通入蒸汽後即可為你烹飪物品。它一次最多可同時烹飪9個物品，僅需256ticks（即12.8秒）！"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "name": "蒸汽爐",
+      "multiblock_id": "railcraft:steam_oven"
+    }
+  ]
+}

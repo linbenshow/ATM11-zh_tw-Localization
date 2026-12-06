@@ -1,0 +1,6 @@
+{
+  "name": "被動型生物",
+  "description": "這些生物絕不會傷害任何人！",
+  "icon": "minecraft:writable_book",
+  "sortnum": 0
+}

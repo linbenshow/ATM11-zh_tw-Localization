@@ -1,0 +1,7 @@
+{
+  "config.moreoverlays.lightoverlay.spawn_numbers": "使用數字覆蓋層",
+  "config.moreoverlays.lightoverlay.update_interval_frames": "更新間隔（影格）",
+  "config.moreoverlays.rendersettings.chunk_line_thick": "區塊：粗線條",
+  "config.moreoverlays.rendersettings.spawn_number_scale": "生怪：數字大小",
+  "config.moreoverlays.rendersettings.spawn_safe_color": "生怪：安全顏色"
+}

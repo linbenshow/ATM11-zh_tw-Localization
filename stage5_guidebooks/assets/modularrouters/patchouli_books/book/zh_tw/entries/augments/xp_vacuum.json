@@ -1,0 +1,19 @@
+{
+  "name": "經驗吸收拓展",
+  "category": "modularrouters:augments",
+  "icon": "modularrouters:xp_vacuum_augment",
+  "pages": [
+    {
+      "type": "text",
+      "text": "該升級只能新增到$(l:modules/vacuum)虛空模組/$中。$(p)新增該升級後，虛空模組將吸收經驗球而不是物品。經驗球會被轉換為$(item)附魔之瓶/$，轉換率為每瓶7點經驗（即打碎一瓶附魔之瓶平均可獲得的經驗值）。"
+    },
+    {
+      "type": "text",
+      "text": "根據安裝的其他模組，也可能可以將經驗球轉換為經驗流體。這需要路由器的緩衝區中裝有流體儲罐，或在路由器相鄰位置放置流體儲罐。在後一種情況下，請確保在虛空模組的GUI中啟用了$(bold)彈出/$按鈕。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modularrouters:xp_vacuum_augment"
+    }
+  ]
+}

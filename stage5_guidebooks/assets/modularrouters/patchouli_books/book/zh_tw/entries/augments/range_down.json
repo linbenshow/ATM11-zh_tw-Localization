@@ -1,0 +1,16 @@
+{
+  "name": "範圍降級拓展",
+  "category": "modularrouters:augments",
+  "icon": "modularrouters:range_down_augment",
+  "pages": [
+    {
+      "type": "text",
+      "text": "此增強件可新增到任何具有距離引數的模組上（寄件人 $(l:modules/sender_1)Mk1/$ / $(l:modules/sender_2)Mk2/$、抽取 $(l:modules/puller_1)Mk1/$ / $(l:modules/puller_2)Mk2/$、擠壓機 $(l:modules/extruder_1)Mk1/$ / $(l:modules/extruder_2)Mk2/$、$(l:modules/fluid_2)流體 Mk2/$、$(l:modules/vacuum)虛空模組/$）。$(p)該增強件可堆疊；每個增強件都會將模組的距離減少一個方塊。$(p)這可能與$(l:modules/vacuum)虛空模組/$配合使用才有用，可用於控制其掃描物品的範圍。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modularrouters:range_down_augment",
+      "recipe2": "modularrouters:range_down_from_up"
+    }
+  ]
+}

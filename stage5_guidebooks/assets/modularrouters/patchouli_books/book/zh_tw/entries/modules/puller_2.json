@@ -1,0 +1,20 @@
+{
+  "name": "抽取模組 Mk2",
+  "category": "modularrouters:modules",
+  "icon": "modularrouters:puller_module_2",
+  "pages": [
+    {
+      "type": "text",
+      "text": "它的功能類似於$(l:modules/puller_1)抽取模組 Mk1/$，但可以從不相鄰的容器中抽取物品。$(p)目標容器最遠可在 12 格以外（使用$(l:augments/range_up)範圍擴充升級/$後最遠可達 24 格）；無需$(italic)保持/$視線通暢。"
+    },
+    {
+      "type": "text",
+      "text": "$(li)要選擇目標容器，請手持抽取模組 Mk2 對該方塊$(thing)潛行右鍵點選/$。你會收到一條確認訊息。$(li)手持已設定目標的抽取模組 Mk2 時，目標方塊會被高亮顯示。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modularrouters:puller_module_2",
+      "recipe2": "modularrouters:puller_module_2_x4"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "初級替換器",
+  "sortnum": 13,
+  "category": "justdirethings:machines",
+  "icon": "justdirethings:blockswappert1",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "初級替換器專為替換世界中的方塊和實體而設計，實際體現為一對替換器間相互交換。$(br2)將替換器放置下來後，使用核源鐵扳手右鍵點選第一個替換器，再右鍵點選第二個。繫結成功後會有訊息提示。$(br2)介面中此時會有一個綠色按鈕顯示所繫結的位置。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)方塊$()按鈕用於切換是否交換方塊。啟用時，配對的替換器會交換其前方的方塊；禁用時則會忽略方塊。$(br2)$(l)實體$()按鈕的功能與$(l:justdirethings:mach_clickert1)初級點選器$(/l)的類似。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "交換方塊時，箱子等方塊實體也會被交換。$(br2)可以藉此替換不同的箱子和機器，也可以交換世界上任意兩種方塊。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "交換實體時，可以把它看作兩位置間簡單的傳送手段（以玩家為目標時），也可以把捕獲的生物和實體送到其他位置。$(br2)例如，在其前方放出一個幼年生物，再設定為“選定成年生物”。幼年生物長大之後就會立刻被傳送走！"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "初級替換器",
+      "recipe": "justdirethings:blockswappert1"
+    }
+  ]
+}

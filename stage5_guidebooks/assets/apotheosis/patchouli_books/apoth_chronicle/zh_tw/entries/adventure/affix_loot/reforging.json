@@ -1,0 +1,49 @@
+{
+  "name": "重鑄",
+  "icon": "apotheosis:reforging_table",
+  "category": "apotheosis:adventure/affix_loot",
+  "flag": "apotheosis:adventure",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "透過$(9)珍寶材料$()的原始潛力和$(9)寶石粉$()的多功能性，現在可以用全新的詞綴重鑄一件物品。$(p)重鑄不限於已經有詞綴的物品，可以用任何有效的物品進行。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apotheosis:simple_reforging_table",
+      "text": "要開始重鑄，合成一個$(#5555FF)簡易重鑄臺$()，它允許你重鑄稀有度高達$(#5555FF)珍貴$()的物品。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "輸入格",
+      "text": "重鑄臺有三個輸入格。$(p)中間的格子放置你想重鑄的物品。$(p)左上角的格子放置你想重鑄為相應稀有度的$(9)珍寶材料$()。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apotheosis:sigil_of_rebirth",
+      "title": "輸入格",
+      "text": "右下角的格子放置$(9)新生符石$()，這是唯一一種在重鑄過程中使用的燃料物品。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "重鑄",
+      "text": "與附魔臺類似，重鑄時提供三項選擇。$(p)每項選擇都代表了被重鑄物品的一種潛在的新形式。$(p)不存在某個選項在本質上比其餘的強。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "重鑄",
+      "text": "每種稀有度都有經驗、符石和材料的基礎花費。額外的選擇格子會收取雙倍或三倍基礎花費。$(p)要重鑄你的物品，點選你想要的選項即可。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apotheosis:reforging_table",
+      "text": "要重鑄$(#BB00BB)史詩$()或更高稀有度的物品，你需要將你的$(#5555FF)簡易重鑄臺$()升級為$(#BB00BB)重鑄臺$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "注意",
+      "text": "尚未附加詞綴的物品可以被重鑄。$(p)物品可以被多次重鑄。$(p)模組包可以改變花費或阻止某些稀有度的重鑄。"
+    }
+  ]
+}

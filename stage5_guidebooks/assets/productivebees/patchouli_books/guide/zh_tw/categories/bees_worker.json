@@ -1,0 +1,6 @@
+{
+  "name": "專業蜜蜂",
+  "description": "除了產出資源的蜜蜂之外，還有一些擁有特殊任務的蜜蜂。",
+  "icon": "minecraft:wooden_hoe",
+  "parent": "productivebees:bees"
+}

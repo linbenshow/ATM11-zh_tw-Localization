@@ -1,0 +1,12 @@
+{
+  "item.twilightforest.moon_dial.dimension": "%2$s 的月亮正處於%1$s階段",
+  "item.twilightforest.moon_dial.dimension_error": "%1$s 位於 %2$s",
+  "tag.item.c.storage_blocks.slime.maze": "迷宮史萊姆儲存方塊",
+  "tag.item.twilightforest.dark_logs": "黑木原木",
+  "tag.item.twilightforest.sorting_logs": "分類樹原木",
+  "tag.item.twilightforest.time_logs": "時間樹原木",
+  "tag.item.twilightforest.transformation_logs": "轉化樹原木",
+  "travellers_gear.modifier.twilightforest.aquatic_agility.description": "賦予水中呼吸與親水性效果",
+  "travellers_gear.modifier.twilightforest.perfect_dodge.description": "30% 機率閃避投射物",
+  "travellers_gear.modifier.twilightforest.water_walk.description": "允許在水面上行走"
+}

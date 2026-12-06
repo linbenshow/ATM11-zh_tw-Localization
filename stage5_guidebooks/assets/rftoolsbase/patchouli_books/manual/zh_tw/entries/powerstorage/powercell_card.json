@@ -1,0 +1,23 @@
+{
+  "name": "能量單元卡",
+  "icon": "rftoolspower:powercell_card",
+  "category": "rftoolsbase:category_rftoolspower_powerstorage",
+  "extra_recipe_mappings": {
+    "rftoolspower:powercell_card": 0
+  },
+  "sortnum": 30,
+  "pages": [
+    {
+      "type": "text",
+      "text": "此卡可將$(l:rftoolsbase:powerstorage/dimensionalcell)維度能量單元$(/l)相互連線。新的直連卡初始處於未連線狀態。將其插入一個維度能量單元即可建立或複製連結。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolspower:powercell_card"
+    },
+    {
+      "type": "text",
+      "text": "對其他維度能量單元使用直連卡，即可將它們加入同一個遠端儲存網路。"
+    }
+  ]
+}

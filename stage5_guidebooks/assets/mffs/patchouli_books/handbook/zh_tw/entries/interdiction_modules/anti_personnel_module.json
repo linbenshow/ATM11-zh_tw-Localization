@@ -1,0 +1,18 @@
+{
+  "name": "反玩家模組",
+  "icon": "mffs:anti_personnel_module",
+  "category": "mffs:interdiction_modules",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "mffs:anti_personnel_module",
+      "link_recipe": true,
+      "text": "$(5)反玩家模組$()是$(l:mffs:machines/interdiction_matrix)結界矩陣$()的可選模組。安裝該模組後，結界矩陣會自動檢測進入其作用範圍的未授權玩家並擊殺他們——幾乎是瞬間完成。友方生物和敵對生物不會受到傷害。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mffs:anti_personnel_module",
+      "text": "合成 $(5)反玩家模組$()。"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "移動者",
+  "icon": "rftoolsbuilder:mover",
+  "category": "rftoolsbase:category_rftoolsbuilder_mover",
+  "extra_recipe_mappings": {
+    "rftoolsbuilder:mover": 0
+  },
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "text",
+      "text": "傳運器標記了一個載具可以移動到的位置。$(br2)使用$(l:rftoolsbase:mover/mover_controller)傳運器控制器$(/l)來發現並將傳運器連線成一個行動網路。"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "name": "30-60級",
+  "icon": "apothic_enchanting:hellshelf",
+  "category": "apotheosis:enchanting/progression",
+  "flag": "apotheosis:enchanting",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "title": "達到45級",
+      "recipe": "apothic_enchanting:hellshelf",
+      "text": "要達到45級，你需要製作一些$(9)地獄書架$()，並將它們新增到現有的書架中。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "達到45級",
+      "recipe": "apothic_enchanting:seashelf",
+      "text": "如果你不喜歡地獄，你也可以冒險前往海洋，並製作$(9)海洋書架$()。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "達到60級",
+      "item": "apothic_enchanting:infused_hellshelf",
+      "text": "一旦達到45級，你就需要探索$(l:apotheosis:enchanting/table/infusion)灌注附魔$()來升級你的書架。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "達到60級",
+      "item": "apothic_enchanting:infused_seashelf",
+      "text": "製作更多你正在使用的書架種類，灌注並升級它們。$(p)這些新的書架，在舊書架的基礎上，將使你達到60級。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "附魔線索",
+      "item": "apothic_enchanting:sightshelf",
+      "text": "你現在可以使用更好的選項來增加其他屬性。$(p)除了來自地獄書架和海洋書架的加成之外，你現在還可以製作$(9)視界書架$()來增加你的$(#00AAAA)魔咒線索$()。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "量子穩定",
+      "recipe": "apothic_enchanting:geode_shelf",
+      "text": "透過進行灌注製作紫水晶母巖，你可以合成$(9)穩定書架$()。$(p)這將防止你被負面的量子化隨機影響。"
+    }
+  ]
+}

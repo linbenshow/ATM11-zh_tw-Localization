@@ -1,0 +1,13 @@
+{
+  "name": "盾擊",
+  "icon": "minecraft:enchanted_book",
+  "category": "apotheosis:enchanting/enchantments",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)盾擊$()是一個盾牌魔咒。$(p)它讓使用該盾牌的近戰攻擊造成額外的傷害。$(p)然而，用$(9)盾擊$()進行攻擊會帶來額外的耐久損耗。"
+    }
+  ]
+}

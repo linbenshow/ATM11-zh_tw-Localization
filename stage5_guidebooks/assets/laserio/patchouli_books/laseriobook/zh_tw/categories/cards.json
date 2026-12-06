@@ -1,0 +1,6 @@
+{
+  "name": "卡",
+  "description": "節點依靠這些卡與附近的方塊互動，沒有它們的話節點就沒有作用！",
+  "sortnum": 1,
+  "icon": "laserio:card_item"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "熟鴕鳥肉",
+  "icon": "livingthings:cooked_ostrich",
+  "category": "livingthings:item_category",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(br)$(bold)獲取：$()$(br)可透過燒煉生鴕鳥肉獲得"
+    },
+    {
+      "type": "spotlight",
+      "item": "livingthings:cooked_ostrich",
+      "text": "$(br)$(bold)用法：$()$(li)可食用"
+    }
+  ]
+}

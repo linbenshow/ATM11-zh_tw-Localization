@@ -1,0 +1,13 @@
+{
+  "name": "當前生命值傷害",
+  "icon": "minecraft:dragon_head",
+  "category": "apotheosis:adventure/attributes",
+  "flag": "apotheosis:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)當前生命值傷害$()是一種攻擊特效傷害。每一次命中，你都會造成百分比於目標當前生命值的額外物理傷害。$(p)這個屬性只存在於重型武器上。"
+    }
+  ]
+}

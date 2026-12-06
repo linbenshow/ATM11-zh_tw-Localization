@@ -1,0 +1,11 @@
+{
+  "name": "樹木",
+  "icon": "croptopia:apple_sapling",
+  "category": "croptopia:crops",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "在這個世界中，你可以發現長有各種自定義作物的樹木。當它們完全長熟時，你可以透過右鍵點選來收穫它們。"
+    }
+  ]
+}

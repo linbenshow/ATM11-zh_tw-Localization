@@ -1,0 +1,18 @@
+{
+  "name": "收集模組",
+  "icon": "mffs:collection_module",
+  "category": "mffs:projector_modules",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "mffs:collection_module",
+      "link_recipe": true,
+      "text": "將其放入 $(l:mffs:machines/projector)力場投射器$() 的矩陣欄位中，並與 $(l:mffs:projector_modules/disintegration_module)$(5)分解模組$() 組合使用時，$(5)收集模組$() 會將方塊被破壞後掉落的物品收集到投射器周圍的容器中。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mffs:collection_module",
+      "text": "合成 $(5)收集模組$()。"
+    }
+  ]
+}

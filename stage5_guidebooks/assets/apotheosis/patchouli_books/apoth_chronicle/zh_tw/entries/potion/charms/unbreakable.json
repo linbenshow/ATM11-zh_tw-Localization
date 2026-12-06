@@ -1,0 +1,17 @@
+{
+  "name": "不毀護符",
+  "icon": "minecraft:enchanting_table",
+  "category": "apotheosis:potion/charms",
+  "flag": "&apotheosis:potion,apotheosis:enchanting",
+  "sortnum": -1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "透過$(l:apotheosis:enchanting/table/infusion)灌注附魔$()，可以使護符變得無法破壞。$(p)透過這個，你可以擁有無限時長的任何藥水效果。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "不毀護符的灌注配方相當困難。$(p)你需要充分理解$(l:apotheosis:enchanting/table/stats)附魔狀態$()才能完成它。"
+    }
+  ]
+}

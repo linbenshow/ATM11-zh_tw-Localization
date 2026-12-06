@@ -1,0 +1,12 @@
+{
+  "name": "BLT三明治",
+  "icon": "croptopia:blt",
+  "category": "croptopia:meals",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:blt",
+      "text": "英式傳統三明治的配方。"
+    }
+  ]
+}

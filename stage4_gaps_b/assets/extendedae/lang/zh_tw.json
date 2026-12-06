@@ -1,0 +1,17 @@
+{
+  "block.extendedae.vacuum_interface": "ME 真空介面",
+  "block.extendedae.pulverizer": "ME 粉碎機",
+  "gui.extendedae.vacuum_interface": "ME 真空介面",
+  "gui.extendedae.vacuum_interface.render_enable": "顯示作用範圍",
+  "gui.extendedae.vacuum_interface.render_disable": "隱藏作用範圍",
+  "gui.extendedae.vacuum_interface.urgent": "高速模式",
+  "gui.extendedae.vacuum_interface.normal": "一般速度",
+  "gui.extendedae.vacuum_interface.set_work_area": "範圍設定",
+  "gui.extendedae.vacuum_interface.size_config": "作用範圍（X Y Z）",
+  "gui.extendedae.vacuum_interface.offset_config": "偏移（X Y Z）",
+  "gui.extendedae.network_status.highlight_hint": "Shift + 點擊以高亮顯示",
+  "gui.extendedae.pulverizer": "ME 粉碎機",
+  "chat.network_status.highlight": "已在世界中標示 %s 個 %s",
+  "emi.extendedae.text.energy": "%s AE",
+  "emi.extendedae.text.output_chance": "產出機率：%s"
+}

@@ -1,0 +1,10 @@
+{
+  "subtitles.playershells.flamethrower": "軀殼鍛爐轟鳴",
+  "subtitles.playershells.mask_release": "呼吸面罩洩氣",
+  "gui.playershells.shell_forge.shell_name": "軀殼名稱",
+  "gui.playershells.shell_forge.save_name": "儲存",
+  "gui.playershells.shell_forge.confirm_exterminate": "確認",
+  "gui.playershells.shell_forge.exterminate_warning": "銷毀後無法復原",
+  "gui.playershells.shell_forge.recovering": "修復中",
+  "gui.playershells.shell_forge.status.recovering": "電力已恢復，正在修復軀殼。"
+}

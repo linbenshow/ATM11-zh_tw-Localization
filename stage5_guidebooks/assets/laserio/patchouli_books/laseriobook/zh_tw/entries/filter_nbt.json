@@ -1,0 +1,29 @@
+{
+  "name": "NBT 過濾器",
+  "sortnum": 3,
+  "category": "laserio:filters",
+  "icon": "laserio:filter_nbt",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "NBT 過濾器的介面和功能均與$(l:laserio:filter_tag)標籤過濾器$(/l)類似。$(br2)在右上角欄位中放置物品，可顯示該物品的所有 NBT 標籤。新增（操作與標籤過濾器一致）至列表後，擁有這些標籤的物品均會納入過濾範圍，不論標籤的具體值是什麼。"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "NBT 過濾器介面",
+      "images": [
+        "laserio:textures/book/entries/nbt_filter.png"
+      ],
+      "border": true,
+      "text": "NBT 過濾器介面"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "例如，所有附魔物品均帶有“魔咒”標籤，對應搶奪、鋒利等魔咒。將“魔咒”標籤加入列表後，過濾器會濾出所有附魔物品。$(br2)附魔劍和未附魔的劍會進入不同的儲存空間，不論其上具體帶有什麼魔咒。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "所有其他功能均與$(l:laserio:filter_tag)標籤過濾器$(/l)一致，更多資訊課參見該條目。"
+    }
+  ]
+}

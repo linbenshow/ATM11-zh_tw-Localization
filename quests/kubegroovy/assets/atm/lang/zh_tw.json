@@ -1,0 +1,10 @@
+{
+  "packmenu.atm.discord": "Discord",
+  "packmenu.atm.akliz": "建立伺服器",
+  "packmenu.atm.reddit": "Reddit",
+  "packmenu.atm.github": "GitHub",
+  "packmenu.atm.patreon": "贊助支持",
+  "kubegroovy.atm.click_here": "點擊此處關閉",
+  "announcements.atm.dismiss_up_to_version": "[忽略至版本 %s 為止的所有公告]",
+  "announcements.atm.dismissed_up_to_version": "已忽略至版本 %s 為止的所有公告！"
+}

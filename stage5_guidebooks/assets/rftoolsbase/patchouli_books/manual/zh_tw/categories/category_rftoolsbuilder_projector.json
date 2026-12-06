@@ -1,0 +1,7 @@
+{
+  "name": "掃描器與投影儀",
+  "description": "用於掃描、合成和延展形狀的方塊",
+  "parent": "rftoolsbase:category_rftoolsbuilder",
+  "icon": "rftoolsbuilder:scanner",
+  "sortnum": 40
+}

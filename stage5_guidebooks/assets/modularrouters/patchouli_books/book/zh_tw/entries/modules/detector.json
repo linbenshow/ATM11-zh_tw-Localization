@@ -1,0 +1,15 @@
+{
+  "name": "檢測模組",
+  "category": "modularrouters:modules",
+  "icon": "modularrouters:detector_module",
+  "pages": [
+    {
+      "type": "text",
+      "text": "這個模組實際上並不操作物品，而是檢測路由器快取器中的特定物品。如果快取器內容與模組的過濾器匹配，路由器就會向$(l:intro/modules#direction)所配置的方向/$發出紅石訊號。$(p)訊號強度（預設：15）和訊號型別（預設：弱充能）可以透過模組介面進行調整。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modularrouters:detector_module"
+    }
+  ]
+}

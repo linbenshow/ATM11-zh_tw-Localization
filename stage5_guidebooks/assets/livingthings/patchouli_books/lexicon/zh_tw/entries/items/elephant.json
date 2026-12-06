@@ -1,0 +1,16 @@
+{
+  "name": "生大象肉",
+  "icon": "livingthings:elephant",
+  "category": "livingthings:item_category",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(br)$(bold)獲取：$()$(br)可由大象掉落"
+    },
+    {
+      "type": "spotlight",
+      "item": "livingthings:elephant",
+      "text": "$(br)$(bold)用法：$()$(li)可以食用$(li)可冶煉為熟大象肉"
+    }
+  ]
+}

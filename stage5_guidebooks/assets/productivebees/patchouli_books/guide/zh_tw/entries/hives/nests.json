@@ -1,0 +1,16 @@
+{
+  "name": "蜂巢",
+  "icon": "productivebees:oak_wood_nest",
+  "category": "productivebees:hives",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "蜂巢散佈在世界各處，每個蜂巢都是1只獨居蜜蜂的家。挖掘蜂巢即可連同裡面的蜜蜂一起拾取，無需絲綢之觸。要清空蜂巢中的蜜蜂和所有蛋，只需將它與自己一起合成即可。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "如果你在空蜂巢中放入一個或多個蜜蜂小食，空蜂巢可以吸引新的蜜蜂。手持蜜蜂小食右鍵點選即可開始重新繁衍的冷卻。"
+    }
+  ]
+}

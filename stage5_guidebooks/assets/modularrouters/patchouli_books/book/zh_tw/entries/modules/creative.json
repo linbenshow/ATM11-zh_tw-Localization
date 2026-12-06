@@ -1,0 +1,11 @@
+{
+  "name": "創造模組",
+  "category": "modularrouters:modules",
+  "icon": "modularrouters:creative_module",
+  "pages": [
+    {
+      "type": "text",
+      "text": "創造模組是一種特殊的不可合成模組，它可以直接憑空將物品插入路由器的快取器。$(p)它將模組的過濾器用作物品列表，並在每個tick以輪詢排程的方式移動到過濾器中的下一個物品。它不會在意其他任何過濾器設定（白名單/黑名單、匹配NBT……）。"
+    }
+  ]
+}

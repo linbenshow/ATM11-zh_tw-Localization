@@ -1,0 +1,29 @@
+{
+  "name": "螢幕連結",
+  "icon": "rftoolsutility:screen_link",
+  "category": "rftoolsbase:category_rftoolsutility_machines",
+  "extra_recipe_mappings": {
+    "rftoolsutility:screen_link": 0
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "螢幕連結可儲存$(l:rftoolsbase:machines/screen)螢幕$(/l)的位置，這樣$(l:rftoolsbase:tools/tablet)石板$(/l)就能遠端開啟該螢幕。"
+    },
+    {
+      "type": "crafting",
+      "heading": "螢幕連結",
+      "recipe": "rftoolsutility:screen_link"
+    },
+    {
+      "type": "text",
+      "title": "連線",
+      "text": "手持螢幕連結右鍵點選螢幕即可將其儲存。右鍵點選非螢幕方塊則會清除已儲存的目標。"
+    },
+    {
+      "type": "text",
+      "title": "石板",
+      "text": "將連結放入石板中。只要螢幕所在區塊已載入，使用石板即可開啟遠端螢幕。潛行使用則開啟石板介面。"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+{
+  "message.xnet.routing_cable.tooltip": "透過路由連接器連結路由器與無線路由器。",
+  "message.xnet.routing_connector.tooltip": "放置於路由器或無線路由器旁，並以路由網路線纜連接。"
+}

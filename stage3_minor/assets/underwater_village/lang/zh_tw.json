@@ -1,0 +1,12 @@
+{
+  "itemGroup.underwater_village": "範例模組分頁",
+  "block.underwater_village.example_block": "範例方塊",
+  "item.underwater_village.example_item": "範例物品",
+  "underwater_village.configuration.title": "水下村莊設定",
+  "underwater_village.configuration.section.underwater_village.common.toml": "水下村莊設定",
+  "underwater_village.configuration.section.underwater_village.common.toml.title": "水下村莊設定",
+  "underwater_village.configuration.items": "物品清單",
+  "underwater_village.configuration.logDirtBlock": "記錄泥土方塊",
+  "underwater_village.configuration.magicNumberIntroduction": "魔術數字文字",
+  "underwater_village.configuration.magicNumber": "魔術數字"
+}

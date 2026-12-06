@@ -1,0 +1,55 @@
+{
+  "category": "arsmagicalegacy:blocks",
+  "icon": "arsmagicalegacy:aum",
+  "name": "item.arsmagicalegacy.arcane_compendium.blocks.flowers.name",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "item.arsmagicalegacy.arcane_compendium.blocks.flowers.page0.text"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "aum",
+      "item": "arsmagicalegacy:aum",
+      "text": "全知草是一種具有治癒特性的花朵，是許多法術的成分。它可以在森林中找到。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "cerublossom",
+      "item": "arsmagicalegacy:cerublossom",
+      "text": "萬代蘭在鬱鬱蔥蔥的綠色環境中茁壯成長。它是最早被發現的魔法植物之一，用於藥水和以光為主的法術。在發現它之後不久，人們還注意到萬代蘭可以作為$(l:items/purified_vinteum_dust)溫特姆粉末的淨化過程$()的一部分。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "desert_nova",
+      "item": "arsmagicalegacy:desert_nova",
+      "text": "沙漠新星生長在乾燥的環境中。作為一種沙漠植物，沙漠新星擁有非同尋常的魔法特性，因此備受追捧。它是用於$(l:items/purified_vinteum_dust)溫特姆粉末淨化過程$()的兩種植物之一。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "tarma_root",
+      "item": "arsmagicalegacy:tarma_root",
+      "text": "塔爾瑪根比看起來要輕盈，生長在高山生態域中。它是法術和風之源質的原料。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "wakebloom",
+      "item": "arsmagicalegacy:wakebloom",
+      "text": "覺蘇草生長在溫暖氣候的水面上，經常用於水系法術，同時也是水之親和源質的成分之一。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "arsmagicalegacy:pink_dye_from_aum",
+      "recipe2": "arsmagicalegacy:blue_dye_from_cerublossom"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "arsmagicalegacy:red_dye_from_desert_nova",
+      "recipe2": "arsmagicalegacy:brown_dye_from_tarma_root"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "arsmagicalegacy:magenta_dye_from_wakebloom"
+    }
+  ]
+}

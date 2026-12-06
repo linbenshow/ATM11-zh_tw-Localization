@@ -1,0 +1,19 @@
+{
+  "name": "放置模組",
+  "category": "modularrouters:modules",
+  "icon": "modularrouters:placer_module",
+  "pages": [
+    {
+      "type": "text",
+      "text": "該模組會嘗試將路由器快取器中的物品作為方塊放置在模組$(l:intro/modules#direction)配置方向/$上與路由器相鄰的位置。$(li)如果該物品不是方塊，或目標方塊空間被阻擋，則不會進行任何操作。$(li)放置遵循 Minecraft 的常規放置規則；例如，甘蔗只能放置在水旁邊且底部為沙子或泥土的地方。"
+    },
+    {
+      "type": "text",
+      "text": "$(li)流體方塊會被替換，高草叢等可替換方塊也會被替換。$(li)放置模組可以在耕地上播種，也可以在相鄰的叢林木上種植可可豆。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modularrouters:placer_module"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "能源轉換器",
+  "icon": "mffs:coercion_deriver",
+  "category": "mffs:machines",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "mffs:coercion_deriver",
+      "link_recipe": true,
+      "text": "$(9)能源轉換器$()是MFFS（模組化力場系統）機器家族的一員。它主要用於將FE能量轉化為$(l:mffs:getting_started/fortron)力場子$()，而其他MFFS機器需要力場子才能執行。$(9)能源轉換器$()設計為與$(l:mffs:machines/fortron_capacitor)Fortron電容器$()配合工作，為其充入$(l:mffs:getting_started/fortron)力場子$()。隨後由電容器將$(l:mffs:getting_started/fortron)力場子$()分配給其他機器。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mffs:coercion_deriver",
+      "text": "合成$(9)能源轉換器$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "用法",
+      "text": "要生成$(l:mffs:getting_started/fortron)力場子$()，請將$(9)能源轉換器$()連線到FE能源，並使用紅石訊號啟用它。通電並啟用後，$(9)能源轉換器$()會由紅色變為藍色，並開始生成$(l:mffs:getting_started/fortron)力場子$()。你可以透過將頻率編號設定為與其他機器一致，把$(9)能源轉換器$()與其他MFFS機器（例如$(l:mffs:machines/fortron_capacitor)Fortron電容器$()）連結起來。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "這可以透過以下方式實現：$(li)右鍵點選能源轉換器，在其GUI介面中輸入所需的頻率編號$(li)手持頻率卡對能源轉換器進行Shift+右鍵點選$(p)$(9)能源轉換器$()生成$(l:mffs:getting_started/fortron)力場子$()的能力可以透過$(2)青金石$()或$(2)地獄石英$()來增強。為此，將其中任意一種放入箭頭旁邊的欄位中。這應該能使$(l:mffs:getting_started/fortron)力場子$()的輸出提高約20倍。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "執行模式",
+      "text": "$(9)能源轉換器$()有兩種執行模式：輸入和輸出。預設情況下，它被設定為輸入模式——即持續將供給的FE轉化為$(l:mffs:getting_started/fortron)力場子$()。點選GUI介面中間的$(2)輸入$()切換按鈕，即可將其執行模式切換為$(2)輸出$()，反之亦然。在輸出模式下，能源轉換器會反向執行，將可用的$(l:mffs:getting_started/fortron)力場子$()轉化回FE。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "可升級性",
+      "text": "你可以為能源轉換器安裝各種模組來提升其效能。$(li)$(l:mffs:upgrade_modules/speed_module)$(5)速度模組$()：增強向能源轉換器中插入$(2)青金石$()或$(2)地獄石英$()時獲得的增益效果。$(li)$(l:mffs:upgrade_modules/capacity_module)$(5)電容模組$()：增加能源轉換器能夠儲存的$(l:mffs:getting_started/fortron)力場子$()數量。$()"
+    }
+  ]
+}

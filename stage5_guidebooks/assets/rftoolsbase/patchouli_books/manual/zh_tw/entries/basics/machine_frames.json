@@ -1,0 +1,15 @@
+{
+  "name": "機械框架",
+  "icon": "rftoolsbase:machine_frame",
+  "category": "rftoolsbase:category_basics",
+  "pages": [
+    {
+      "type": "text",
+      "text": "每臺機器或裝置都需要某種外殼，也就是所謂的$(thing)框架$()。它們本身沒有任何功能，卻是一種無處不在的合成材料。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsbase:machine_frame"
+    }
+  ]
+}

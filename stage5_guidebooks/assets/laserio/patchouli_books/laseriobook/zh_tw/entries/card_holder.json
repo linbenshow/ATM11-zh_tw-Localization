@@ -1,0 +1,25 @@
+{
+  "name": "卡儲存器",
+  "icon": "laserio:card_holder",
+  "sortnum": 2,
+  "category": "laserio:items",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "解決你的物品欄空間不足問題！至少能解決這個模組產生的...只需製作一個卡儲存器，右鍵開啟它的介面。卡儲存器的一個格子可以存放 64 張卡，只要它們的 NBT 相同。（提示：將卡放進合成欄裡面可以清除 NBT。）"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "卡可以在儲存器中編輯——只需右鍵它們（就像在鐳射節點中一樣）。$(br2)注意：如果這個格子中卡的數量大於1，將禁用過濾器和超頻來防止刷物品。#BlameSoaryn"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Shift 右鍵卡儲存器，它會將你物品欄中的卡自動存進它裡面！你可以看出這個功能是否啟用，因為這時它會像附魔物品那樣發光。Shift 右鍵關閉此功能。如果你的物品欄中有卡儲存器，開啟節點後會顯示它儲存的卡。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "卡儲存器",
+      "recipe": "laserio:card_holder"
+    }
+  ]
+}

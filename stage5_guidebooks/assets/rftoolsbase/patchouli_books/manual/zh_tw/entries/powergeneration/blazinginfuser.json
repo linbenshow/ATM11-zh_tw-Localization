@@ -1,0 +1,27 @@
+{
+  "name": "烈焰注能器",
+  "icon": "rftoolspower:blazing_infuser",
+  "category": "rftoolsbase:category_rftoolspower_powergeneration",
+  "extra_recipe_mappings": {
+    "rftoolspower:blazing_infuser": 0
+  },
+  "sortnum": 26,
+  "pages": [
+    {
+      "type": "text",
+      "text": "烈焰注能器可以改善由$(l:rftoolsbase:powergeneration/blazingagitator)烈焰啟用器$(/l)製作的充能烈焰桿。它會消耗催化劑物品來提升杆的電力、持續時間，或兩者兼得。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolspower:blazing_infuser"
+    },
+    {
+      "type": "text",
+      "text": "注魔後，杆將無法再在啟用器中幫助改善其他杆。先製作好一套加速杆，然後再注魔用作燃料的杆。"
+    },
+    {
+      "type": "text",
+      "text": "整組催化劑的效果：紅石提升電力，石英提升持續時間，螢光石偏向持續時間，次元裂片兩者皆提升，幽靈之淚或地獄之星則帶來大幅提升。"
+    }
+  ]
+}

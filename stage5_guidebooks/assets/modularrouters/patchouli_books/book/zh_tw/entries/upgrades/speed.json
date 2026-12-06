@@ -1,0 +1,19 @@
+{
+  "name": "速度升級",
+  "category": "modularrouters:upgrades",
+  "icon": "modularrouters:speed_upgrade",
+  "pages": [
+    {
+      "type": "text",
+      "text": "預設情況下，$(l:router/modular_router)路由器/$每 20 個伺服器刻（即每秒一次）運作一次。每次運作時，所有已安裝的模組都會按從左到右的順序依次執行。$(p)如果你需要路由器執行得更快，可以新增$(thing)速度升級/$；每個速度升級會將刻間隔縮短 2 個伺服器刻，最低可縮短至每 2 個伺服器刻運作一次（即每秒 10 次）。"
+    },
+    {
+      "type": "text",
+      "text": "基礎遊戲刻速率、每個升級增加的刻數以及最小刻速率均可在模組配置檔案（config/modularrouters-common.toml）中進行設定。$(p)出於效能考慮，應儘可能優先使用$(l:upgrades/stack)堆疊升級/$；請謹慎使用速度升級，僅在確實需要達到最大物品傳輸速率時才使用。$(p)請善待你的伺服器 (tm)。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modularrouters:speed_upgrade"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "getittogetherdrops.configuration.checkY": "檢查 Y 軸",
+  "getittogetherdrops.configuration.checkY.tooltip": "設為 true 時掉落物也會檢查上方與下方，設為 false 則否（\"false\" 為原版行為）。",
+  "getittogetherdrops.configuration.radius": "合併半徑",
+  "getittogetherdrops.configuration.radius.tooltip": "掉落物檢查周圍其他掉落物並合併的半徑（方塊）（\"0.5\" 為原版行為）。",
+  "tag.item.getittogetherdrops.do_not_combine": "掉落物不合併",
+  "tag.item.getittogetherdrops.ignore": "掉落物正常合併"
+}

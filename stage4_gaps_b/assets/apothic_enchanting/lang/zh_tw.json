@@ -1,0 +1,12 @@
+{
+  "gui.apothic_enchanting.enchant.eterna.limited": "受你的最大永恆（Eterna）屬性限制為 %s",
+  "gui.apothic_enchanting.enchant.eterna.limited.world_tier": "受你的世界階級（CTRL+T）限制為 %s",
+  "enchantment.apothic_enchanting.growth_serum.desc": "綿羊有 50% 機率立即重新長出羊毛。",
+  "advancements.apothic_enchanting.quanta0.desc": "在 0% 量子（Quanta）下附魔一件物品。",
+  "advancements.apothic_enchanting.quanta50.desc": "在 50% 量子（Quanta）下附魔一件物品。",
+  "advancements.apothic_enchanting.quanta100.desc": "在 100% 量子（Quanta）下附魔一件物品。",
+  "advancements.apothic_enchanting.arcana50.desc": "在 50% 阿卡納（Arcana）下附魔一件物品。",
+  "advancements.apothic_enchanting.arcana100.desc": "在 100% 阿卡納（Arcana）下附魔一件物品。",
+  "advancements.apothic_enchanting.max_stable.desc": "在滿永恆與滿阿卡納、且 0% 量子的狀態下附魔一件物品。",
+  "text.apothic_enchanting.star_prefix": "🌟 "
+}

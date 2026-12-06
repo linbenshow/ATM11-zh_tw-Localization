@@ -1,0 +1,21 @@
+{
+  "name": "化學品卡",
+  "sortnum": 5,
+  "category": "laserio:cards",
+  "icon": "laserio:card_chemical",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "化學品卡用於在通用機械（Mekanism）的儲罐等儲存空間之間傳輸化學品。這些卡只在安裝有通用機械的情況下可用。$(br2)超頻器相關數值詳見下頁。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "mB/tick 數值（最大值）與超頻器數量關係：$(br2)$(li)0 超頻器：15,000mB/20t$(li)1 超頻器：60,000mB/15t$(li)2 超頻器：120,000mB/10t$(li)3 超頻器：180,000mB/5t$(li)4 超頻器：240,000mB/1t"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "化學品卡",
+      "recipe": "laserio:card_chemical"
+    }
+  ]
+}

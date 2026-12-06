@@ -1,0 +1,20 @@
+{
+  "name": "合成卡片",
+  "icon": "rftoolsbase:crafting_card",
+  "category": "rftoolsbase:category_tools",
+  "extra_recipe_mappings": {
+    "rftoolsbase:crafting_card": 0
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "合成卡片是一種可以儲存配方的物品。它既可用於常規的3x3合成表，也可用於更復雜的形狀。多種機器都能使用這張卡片。$(br2)請注意，儲存的配方並不一定必須是有效的。這張卡片也可以作為一種通用的方式來表示“輸入”和“輸出”。"
+    },
+    {
+      "type": "image",
+      "images": [
+        "rftoolsbase:textures/manual/image_craftingcard.png"
+      ]
+    }
+  ]
+}

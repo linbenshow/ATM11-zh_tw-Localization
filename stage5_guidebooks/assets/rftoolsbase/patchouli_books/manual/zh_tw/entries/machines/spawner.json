@@ -1,0 +1,36 @@
+{
+  "name": "生物生成器",
+  "icon": "rftoolsutility:spawner",
+  "category": "rftoolsbase:category_rftoolsutility_machines",
+  "extra_recipe_mappings": {
+    "rftoolsutility:spawner": 0,
+    "rftoolsutility:syringe": 0
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "生怪磚利用裝滿的注射器、FE 以及由關聯的 $(l:rftoolsbase:machines/matter_beamer)物質投影儀$(/l) 提供的材料來生成怪物。所選怪物決定了可接受哪些材料。"
+    },
+    {
+      "type": "crafting",
+      "heading": "生物生成器",
+      "recipe": "rftoolsutility:spawner",
+      "recipe2": "rftoolsutility:syringe"
+    },
+    {
+      "type": "text",
+      "title": "注射器",
+      "text": "對同一種怪物反覆使用注射器，直至完全注入，然後將其放入生怪磚。提示框會顯示已儲存的怪物及其注入等級。"
+    },
+    {
+      "type": "text",
+      "title": "材料",
+      "text": "GUI 顯示三個物質緩衝區。物質投影儀必須向注射器中的怪物傳送所需材料；無關材料將被忽略。"
+    },
+    {
+      "type": "text",
+      "title": "效率",
+      "text": "確保提供充足的 FE 並保持投影儀物資充足。對生怪磚進行$(5)注魔$()可提升效率，而對投影儀注魔則能加快其物品投送速度並降低消耗。"
+    }
+  ]
+}

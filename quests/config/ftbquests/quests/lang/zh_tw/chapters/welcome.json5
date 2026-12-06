@@ -1,0 +1,51 @@
+{
+  "quest.0C93D7A607AB8B83.quest_desc": [
+    "要宣告區塊，請使用&6M&r鍵開啟地圖，然後點選左上角的&a已宣告區塊&r圖示。",
+    "",
+    "要宣告區塊，請左鍵點選並拖動進行宣告。",
+    "",
+    "要強制載入區塊，請按住Shift並左鍵點選區塊。如果操作正確，你將看到區塊上出現交叉線。"
+  ],
+  "quest.3BC0A50886A3222B.title": "&d歡迎來到All The Mods 11！",
+  "task.201F519941A2C7F4.title": "保留所有權利",
+  "task.52BB142F044075B4.title": "任務",
+  "quest.7658C1C663394E85.quest_desc": [
+    "ATM中有許多有用的命令。以下是其中幾個：",
+    "",
+    "&e/sethome&r (家名稱) | 讓你設定一個家，之後可以使用/home (名稱)傳送回來。例如：/sethome farm - 然後使用/home farm傳送。",
+    "",
+    "&e/spawn&r | 將你傳送至主世界的出生點。",
+    "",
+    "&e/rtp&r | '隨機傳送'會將你傳送至世界中的隨機位置。",
+    "",
+    "注意：這些命令有冷卻時間和限制。如果你想更改它們，可以編輯配置檔案，位置如下：",
+    "",
+    " - 單人遊戲 | &osaves/(存檔名稱)/serverconfig/ftbessentials.snbt&r",
+    "",
+    " - 伺服器 | &oworld/serverconfig/ftbessentials.snbt&r"
+  ],
+  "quest.5AC1BE754210429E.quest_desc": [
+    "如果你想為自己和好友建立團隊，請使用命令&a/ftbteams party create (團隊名稱)&r來建立團隊！"
+  ],
+  "task.2C816285392535F0.title": "保留所有權利",
+  "quest.3708A4780ACEB34E.quest_desc": [
+    "在這個模組包中，任務是可選的。模組內容不會因未完成任務而受限！",
+    "",
+    "主線任務線之外的許多獨立任務線旨在作為模組指南。如果你想遵循進度路線，請務必檢視主線任務線！"
+  ],
+  "task.103C42C743E2A2DB.title": "宣告區塊",
+  "quest.49EDAA2F57D3BF1D.quest_desc": [
+    "此任務由&6AllTheMods團隊&r或&2社群貢獻者&r創作，用於AllTheMods模組包。",
+    "",
+    "由於所有&6AllTheMods&r模組包均採用&e保留所有權利&r許可，未經明確許可，此任務不得用於任何非&6AllTheMods團隊&r釋出的公開模組包。",
+    "",
+    "此任務被有意隱藏，如果你能看到此資訊，說明你正處於編輯模式。"
+  ],
+  "task.4F13A02FB0055A62.title": "建立團隊",
+  "quest.3BC0A50886A3222B.quest_desc": [
+    "ATM10是一個自由探索模組包，允許你以自己的方式探索模組化的Minecraft世界！",
+    "",
+    "如有任何問題或疑問，歡迎加入ATM的Discord！"
+  ],
+  "task.10A16F89D4AD238D.title": "實用命令"
+}

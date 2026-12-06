@@ -1,0 +1,12 @@
+{
+  "name": "玉子燒壽司",
+  "icon": "croptopia:egg_roll",
+  "category": "croptopia:meals",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:egg_roll",
+      "text": "蛋卷的配方。"
+    }
+  ]
+}

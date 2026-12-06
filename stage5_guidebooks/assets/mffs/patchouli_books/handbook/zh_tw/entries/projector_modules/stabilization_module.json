@@ -1,0 +1,49 @@
+{
+  "name": "固化模組",
+  "icon": "mffs:stabilization_module",
+  "category": "mffs:projector_modules",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "mffs:stabilization_module",
+      "link_recipe": true,
+      "text": "$(5)固化模組$() 可用於 $(l:mffs:machines/projector)力場投射器$()，將力場結晶為實體形態。投射器不再生成關閉後即消失的能量力場屏障，而是用玩家提供的真實方塊來替換力場。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "透過這種方式，$(5)固化模組$() 使得生成力場形狀的精確物理複製品成為可能，即使投射器停用後它依然存在。由於力場是由真實方塊構建的，其耐久度取決於所使用的方塊。不過，只要投射器有足夠的能量供應和替換方塊，即使力場結構被破壞，它也會持續再生。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "固化（換位）過程需要消耗更多 $(l:mffs:getting_started/fortron)力場子$()，且比普通力場投射更慢；但若與投射器的 $(l:mffs:projector_modes/custom_mode)$(2)自定義模式$() 功能結合使用，其潛在用途幾乎是無限的。例如，玩家可以建立一個結構，每當 $(2)苦力怕$() 試圖炸燬它時就自動修復。向投射器中新增多個 $(l:mffs:upgrade_modules/speed_module)$(5)速度模組$() 可以同時固化多個方塊。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mffs:stabilization_module",
+      "text": "合成 $(5)固化模組$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "用法",
+      "text": "$(li)在 $(l:mffs:machines/projector)力場投射器$() 旁邊（任意一面）放置一個箱子，並確保其中含有構建力場所需的方塊。$(li)將固化模組插入投射器的矩陣槽中。按你的意願設定力場，然後啟用投射器。$(li)投射器會按方塊出現的順序從相鄰的箱子中消耗方塊。如果箱子中混有不同的方塊，目標結構也會由混合的方塊構成。$()"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "mffs:textures/gui/handbook/stabilization_module.png"
+      ],
+      "border": true,
+      "title": "對映",
+      "text": "力場投射器使用 $(5)固化模組$() 固化一面牆。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "自定義模式用法",
+      "text": "與 $(l:mffs:machines/projector)力場投射器$() 的其他模式不同，$(l:mffs:projector_modes/custom_mode)$(2)自定義模式$() 物品會儲存它分析的每個方塊的精確位置和型別。因此，$(l:mffs:projector_modes/custom_mode)$(2)自定義模式$() 的固化過程運作方式有所不同。投射器不再按出現順序消耗方塊並將其換位到任意位置，而是隻獲取與原始圖案匹配的方塊型別。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "每個方塊都會嚴格按照其型別和位置精確放置。如果投射器耗盡了複製圖案所需的匹配方塊型別，它會暫停執行，直到獲得這些方塊。"
+    }
+  ]
+}

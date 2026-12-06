@@ -1,0 +1,19 @@
+{
+  "name": "堆疊拓展",
+  "category": "modularrouters:augments",
+  "icon": "modularrouters:stack_augment",
+  "pages": [
+    {
+      "type": "text",
+      "text": "此模組可新增到任何處理$(italic)物品/$的模組中（相對於$(italic)方塊/$、$(italic)流體/$或$(italic)能量/$）。$(p)為模組新增堆疊拓展可以增加其每刻可處理的物品數量；每個堆疊拓展會使物品數量翻倍，上限為物品的自然堆疊上限（大多數物品為64）。"
+    },
+    {
+      "type": "text",
+      "text": "如果$(l:router/modular_router)路由器/$還安裝了$(l:upgrades/stack)堆疊升級/$，則模組的堆疊拓展將覆蓋該效果；例如，若路由器有6個堆疊升級，而模組有2個堆疊拓展，則該模組每刻將處理4個物品，而不是64個。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modularrouters:stack_augment"
+    }
+  ]
+}

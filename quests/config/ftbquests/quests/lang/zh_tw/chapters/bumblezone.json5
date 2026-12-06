@@ -1,0 +1,443 @@
+{
+  "quest.79FF12D7A4C8E821.title": "&b海盜船",
+  "quest.6434796EAAF2A4EC.quest_desc": [
+    "完成所有這些任務後，可以右鍵點選&5女王&r獲取蜜蜂精華。\\\\n\\\\n&l吃掉它！&r\\\\n\\\\n現在你基本上可以在這裡為所欲為了。你可以安全地從所有&e蜂巢&r、&6蜜脾&r和&6蜂蜜史萊姆&r中取出&6蜂蜜&r。你可以安全穿過巢室迷宮而不會招致蜂群之怒，你可以進入&5王座柱&r而不會獲得挖掘疲勞，你可以走過古蠟而不會受到可怕的效果影響。當你進入&6流體蜂蜜&r或蜂王漿時，你會獲得強大的效果。\\\\n\\\\n最棒的是，即使死亡後效果也會保留！現在你可以進入終局了！"
+  ],
+  "quest.341DF467E3936E78.quest_desc": [
+    "穿著全套&8蜜&6蜂&r護甲時擊殺&d終界龍&r！\\\\n\\\\n你的名字將被銘記數百年！"
+  ],
+  "quest.3C413D4A210A3BDE.title": "蜜蜂",
+  "quest.270498437D938DD4.quest_desc": [
+    "透過用蜂王漿和一瓶藥水製作一個大蜡燭，你將得到一個藥水蠟燭！\\\\n\\\\n當蠟燭點燃時，它會將藥水效果賦予附近的所有實體。"
+  ],
+  "quest.61500C8F68509E5D.title": "根蟲",
+  "quest.041D16DA96BC4253.quest_desc": [
+    "&e&l花粉柱&r將&e&l花粉田&r與&6&l蜂巢牆&r連線起來。\\\\n\\\\n它們是兩者的完美融合！高聳陡峭的&6蜂蜜&r牆壁，層層覆蓋著&e花粉&r！\\\\n",
+    "{image:atm:textures/questpics/bumblezone/bumble_pollenpillar.png width:200 height:100 align:center}"
+  ],
+  "quest.513060836057E5B7.quest_desc": [
+    "&e&l花粉田野&r是……阿嚏……類似平原生態域，但充滿了&e花粉&r！阿嚏……&e花粉&r像分層雪一樣，阿嚏……可以堆疊在其他&e花粉&r上，並且受重力影響……阿嚏。走過時會減速，類似於……阿嚏……細雪。\\\\n",
+    "{image:atm:textures/questpics/bumblezone/bumble_pollenfields.png width:200 height:100 align:center}"
+  ],
+  "quest.13E3DE157B89E847.title": "寒冰巨石柱",
+  "quest.571CC5558B87377D.title": "炮彈靶場",
+  "quest.72489FB9D9A5A24B.quest_desc": [
+    "可以在&l&6蜜蜂領域&r的結構中找到，或與&5蜂王&r交易獲得！\\\\n\\\\n這些木匠蜂靴子確實令人難以置信，你可以在木板、樹葉和&6蜂蜜塊&r上蹬牆跑或跳得更遠。\\\\n\\\\n此外，按住Shift時靴子會挖掘你腳下的方塊。"
+  ],
+  "task.1256A95F7D5C782F.title": "高效蜜蜂蜜脾塊",
+  "quest.3365017C9B24C0A9.quest_desc": [
+    "使用弓或弩發射32根螫針。\\\\n\\\\n是的，你可以這麼做！"
+  ],
+  "quest.4F144E5F70932C7D.quest_desc": [
+    "又一個漂浮結構！（我好像發現規律了）。\\\\n\\\\n在這裡，你可以在蜂蜜繭和閃耀蜂蜜結晶下找到大量戰利品。\\\\n\\\\n你還會在這裡找到大量夜魅，因此得名！最好準備一些防摔落傷害的東西……",
+    "{image:atm:textures/questpics/bumblezone/bumble_phantasm.png width:200 height:100 align:center}"
+  ],
+  "quest.14F6ED7F0C1DC503.quest_desc": [
+    "喝8瓶&6蜂蜜瓶&r。\\\\n\\\\n這一條對我來說是最難的，我受不了喝&6蜂蜜瓶&r的聲音。"
+  ],
+  "quest.4A5F84912C755688.quest_desc": [
+    "“復仇巴士來了\\\\n所有人都在跳躍\\\\n從紐約到舊金山\\\\n一場城際迪斯科\\\\n鋼鐵車輪在轉動\\\\n交通訊號燈在燃燒\\\\n所以如果你喜歡派對\\\\n快上車搖擺身軀”。\\\\n",
+    "{image:atm:textures/questpics/bumblezone/bumble_dance.png width:200 height:100 align:center}"
+  ],
+  "quest.7C7C0D3D7FCB0297.quest_desc": [
+    "可以在&6&l蜜蜂領域&r的結構中找到，或與&5蜂王&r交易獲得！\\\\n\\\\n&6蜜&8蜂&6&r有一種非常有趣的相互尋找和交流的方式。我不知道它們是怎麼做到的，所以我猜它們的觸角可以傳送和接收無線電訊號。\\\\n\\\\n穿戴無刺蜜蜂頭盔時，可以按住Shift高亮顯示你周圍的所有&6蜜&8蜂&6&r。\\\\n\\\\n此外，穿戴時，中毒和噁心效果會更快消失。"
+  ],
+  "quest.2149833F65D523E5.quest_desc": [
+    "與&6蜜&8蜂&r炮類似，水晶炮可以：製作、在結構中找到或與&5蜂王&r交易獲得。\\\\n\\\\n這個像弩一樣使用，如果你的物品欄中有&5蜂蜜結晶碎片&r，按住右鍵來裝填一顆&5水晶&r，然後鬆開發射它！",
+    "{image:atm:textures/questpics/bumblezone/bumble_cannon1.png width:75 height:150 align:center}"
+  ],
+  "quest.6C5D61A704DC125A.quest_desc": [
+    "這個很有趣；你可以找到它、製作它，或者交易獲得它。\\\\n\\\\n然後你可以把它染成任何你想要的顏色，當然還可以戴在頭上！\\\\n\\\\n&6蜜&8蜂&6&r會認為你是一朵花，並跟隨你。\\\\n\\\\n它也會讓你看起來像《樂一通》裡的達菲鴨。",
+    "{image:atm:textures/questpics/bumblezone/bumble_duckamuck.png width:100 height:100 align:center}"
+  ],
+  "task.030FFC7C0532E7B2.title": "殺死3只蜂蜜史萊姆",
+  "quest.05A4496705B6C6AF.title": "巨蜂",
+  "quest.396CEB9D05700927.quest_desc": [
+    "要進入&l&6蜜蜂領域&r，你首先需要一個&e蜂巢&r。普通的&e蜂巢&r和&e高階蜂巢&r它都不挑！\\\\n\\\\n然後你需要向它扔一個終界珍珠，或者讓活塞把你推進去！\\\\n\\\\n然後你就會進入&e蜂巢&r，來到&l&6蜜蜂領域&r！"
+  ],
+  "quest.4F144E5F70932C7D.title": "幻夢翼舍",
+  "quest.29DF2E7D0402284F.title": "光輝",
+  "quest.52C7FAA044E07628.title": "&f連續精華",
+  "quest.29E2033EA65E706E.quest_desc": [
+    "在這裡你可以找到一個史萊姆牧場主的家，他只是為了謀生……等等，什麼？村民是怎麼到這裡的？\\\\n",
+    "{image:atm:textures/questpics/bumblezone/bumble_ranch.png width:200 height:100 align:center}"
+  ],
+  "quest.3ADC0CBB059FF927.quest_desc": [
+    "使用方法：1. 放在副手 2. 必須是白天 3. 暴露在天空下。\\\\n\\\\n然後你將獲得生命恢復、飽和、速度、急迫和抗性效果。它還會修復你的護甲耐久度。\\\\n\\\\n用盡後會有10分鐘的冷卻時間。"
+  ],
+  "quest.3B7BB08D6AA2E7FE.quest_desc": [
+    "現在&c紅色大蜡燭&r終於看起來合適了！我們從&c紅色花朵&r和&c紅色發光古蠟&r知道這是&c紅色結構&r。\\\\n\\\\n冒險穿過&c火紅的房間&r到達&c紅色精華&r。\\\\n\\\\n數十種不同的憤怒生物會生成：狼、北極熊和豬布獸。殺死它們全部以獲勝！",
+    "{image:atm:textures/questpics/bumblezone/bumble_red1.png width:200 height:100 align:center}",
+    "{image:atm:textures/questpics/bumblezone/bumble_red2.png width:200 height:100 align:center}"
+  ],
+  "quest.2AD13B965611DC86.quest_desc": [
+    "無疑是&l&6蜜蜂領域&r中最迷人的生態域，&7&l呼嘯之地&r。\\\\n\\\\n地面上有注入糖石、&e可雕刻蠟&r和&6蜂蜜&r的尖刺。\\\\n\\\\n有趣的是不在地面上的部分。&l&7呼嘯之地&r到處都是&7漂浮結構&r。\\\\n\\\\n它們由古蠟製成，你最終會瞭解到更多關於它的資訊。",
+    "{image:atm:textures/questpics/bumblezone/bumble_constructs.png width:200 height:100 align:center}"
+  ],
+  "quest.4040BFCD4BE56621.quest_desc": [
+    "&6蜂蜜&r旅館（Honitel）是一個大且相對安全的結構，除了摔落傷害。\\\\n\\\\n它有數十個房間供&6蜜&8蜂&6居住。房間內還有大量戰利品供你拿取。\\\\n\\\\n我只希望你對從這些無辜的&6蜜&8蜂&6那裡偷東西感到愧疚。\\\\n",
+    "{image:atm:textures/questpics/bumblezone/bumble_honitel.png width:200 height:100 align:center}"
+  ],
+  "quest.78E40BDB0E54B638.quest_desc": [
+    "可以在&6&l蜜蜂領域&r的結構中找到，或與&5蜂王&r交易獲得！\\\\n\\\\n是否討厭被&6蜂蜜塊&r卡住？或者被&e花粉&r減速？不用擔心，蜜蜂護腿來了！它們會幫助你在這些方塊中更好地移動。穿戴的蜜蜂盔甲越多，移動就越輕鬆！\\\\n\\\\n此外，你可以按住Shift穿過&e花粉&r來收集它！"
+  ],
+  "quest.5728D87E3240AF0D.title": "&e花粉溪流",
+  "quest.02F4C3BEBD8427AD.quest_desc": [
+    "相信我，你看到它時就會認出來。\\\\n\\\\n數十座花園從蜂巢頂部垂掛而下，容納了數百種不同的花卉與樹木，甚至還有一些來自其他模組如&d永恆星光&r或&d未探索地域&r的品種！\\\\n",
+    "{image:atm:textures/questpics/bumblezone/bumble_garden.png width:200 height:100 align:center}"
+  ],
+  "quest.65D993EB95726067.title": "當心神廟",
+  "quest.5443AA65C0D0C599.quest_desc": [
+    "你可以從&5蜂王&r那裡偷取，或者透過幫助她來換取。不過我建議對&5女王&r保持尊重，她可是皇室成員！\\\\n\\\\n飲用後會獲得許多強大的效果，並移除一些負面效果。\\\\n\\\\n它也可以用於&6蜜&8蜂&6&r和巨蜂，給它們賦予效果！"
+  ],
+  "quest.358D4F507521075F.title": "&e蜂巢&r神廟",
+  "quest.719D5CEB4217B734.quest_desc": [
+    "這是一個形狀像&8蜜&6蜂&8&r的房子！\\\\n\\\\n一個&8蜜&6蜂&8&r房子！\\\\n\\\\n它有一些非常簡單的戰利品、&6蜂蜜&r，有時還有一個&8蜜&6蜂&8&r居民！\\\\n",
+    "{image:atm:textures/questpics/bumblezone/bumble_house.png width:200 height:100 align:center}"
+  ],
+  "quest.0BE2E7C9454058C3.title": "&d櫻桃古樹",
+  "quest.04665EFC3A37250E.quest_desc": [
+    "擊殺8只&7蠹魚&r。"
+  ],
+  "quest.1207E5C3E7BD0584.title": "蜜蜂旗幟圖案",
+  "quest.29E2033EA65E706E.quest_subtitle": "一位“史萊姆牧場主”",
+  "quest.351769579833FA9E.title": "與蜜友們一起蜂 Relaxing",
+  "quest.613AC4DF39E5621D.title": "隱秘涼亭叢集",
+  "quest.0980661B2F7FBC10.title": "蠟燭跑酷",
+  "quest.7208CB011F6E2ACF.quest_desc": [
+    "可以在&l&6蜜蜂領域&r的結構中找到，或與&5蜂王&r交易獲得！\\\\n\\\\n這些木匠蜂靴子確實令人難以置信，你可以在木板、樹葉和&6蜂蜜塊&r上蹬牆跑或跳得更遠。\\\\n\\\\n此外，按住Shift時靴子會挖掘你腳下的方塊。"
+  ],
+  "quest.0B0BDC37185AF9EC.quest_desc": [
+    "遠古跳環是由古蠟構成的高塔。\\\\n\\\\n頂部可能有環，風力空氣從中流過。\\\\n\\\\n那也是你能找到繭的地方！\\\\n\\\\n看起來是使用鞘翅的好地方！\\\\n",
+    "{image:atm:textures/questpics/bumblezone/bumble_hoops.png width:200 height:100 align:center}"
+  ],
+  "quest.72917C96C322A922.title": "瘋狂蜜蜂",
+  "quest.6013C6B2E0B81D73.quest_desc": [
+    "在&6&l蜂巢牆&r和&6&l蜂巢柱&r的外面，你會發現我稱之為&6蜜蜂託兒所&r的地方。\\\\n\\\\n這裡會有&6蜂蜜塊&r和蜂巢幼蟲塊！這些會生成處於某些階段的幼年&6蜜&8蜂&6&r。\\\\n\\\\n你可以餵食：&b糖水&r瓶、&6蜂蜜瓶&r或蜜蜂麵包。它有4個階段，第4階段餵食後會生成一隻幼年&6蜜&8蜂&6&r。有時也會生成&6蜂蜜史萊姆&r！\\\\n\\\\n你可以將空的幼蟲塊帶給&5蜂王&r補充！\\\\n\\\\n餵食足夠多次後，你會獲得蜂巢庇護。如果取出它們，則會招致蜂群之怒。\\\\n",
+    "{image:atm:textures/questpics/bumblezone/bumble_daycare.png width:200 height:100 align:center}"
+  ],
+  "quest.13681866CE6A831C.title": "劍旗幟圖案",
+  "quest.0B0BDC37185AF9EC.title": "遠古跳環",
+  "quest.7231F6177EEF5BF0.quest_desc": [
+    "一堆五顏六色的管道，非常適合運送&6蜜&8蜂&6&r或你自己！\\\\n\\\\n旋風氣流會帶你到地下鐵的任何地方，甚至是裝滿戰利品的房間！",
+    "{image:atm:textures/questpics/bumblezone/bumble_subway.png width:200 height:100 align:center}"
+  ],
+  "quest.613AC4DF39E5621D.quest_desc": [
+    "隱秘涼亭叢集是由數十個懸掛的、不相連的房間組成的叢集。\\\\n\\\\n我無法列出房間中的所有東西，否則要打一整天字！但我可以總結：有含&6蜂蜜&r的房間、樹葉、戰利品，甚至有趣的陷阱！\\\\n\\\\n你可能應該小心那些陷阱，尤其是&6蜂蜜&r和畫……",
+    "{image:atm:textures/questpics/bumblezone/bumble_cluster.png width:200 height:100 align:center}"
+  ],
+  "quest.571CC5558B87377D.quest_desc": [
+    "結晶炮是&6&l蜜蜂領域&r新增的一種非常有趣且危險的武器！\\\\n\\\\n但像所有大炮一樣，最好先練習。炮彈靶場就是為此而設！\\\\n\\\\n在那裡你會找到許多大炮、&5結晶&r和要擊中的目標！擊中目標方塊後即可領取獎勵。",
+    "{image:atm:textures/questpics/bumblezone/bumble_range.png width:200 height:100 align:center}"
+  ],
+  "quest.74D4E51A6381DB24.title": "眼睛旗幟圖案",
+  "quest.0980661B2F7FBC10.quest_desc": [
+    "在蠟燭上跳躍以到達頂端！\\\\n\\\\n到達後，你可以找到一些蜂蜜繭。\\\\n\\\\n別燙到腳。\\\\n",
+    "{image:atm:textures/questpics/bumblezone/bumble_candle.png width:200 height:100 align:center}"
+  ],
+  "quest.42CB494F72FA1FD1.quest_desc": [
+    "合成6個&e蜂巢&r或&e蜂房&r。這也包括&l&6高效蜜蜂&r的&e蜂巢&r！"
+  ],
+  "quest.61768CFEDA041E4D.quest_desc": [
+    "一旦進入&6&l蜜蜂領域&r，你可能需要返回&2主世界&r。比如萬一你的爐子還開著！\\\\n\\\\n要離開&6&l蜜蜂領域&r，你可以向下或向上挖掘穿過&e蜂巢蜂蠟&r進入虛空。\\\\n\\\\n這個虛空不會殺死你，而是會將你傳送回&2主世界&r中你原來所在的位置！"
+  ],
+  "quest.396CEB9D05700927.title": "進入&e蜂巢",
+  "quest.22BB55249EF2E819.quest_desc": [
+    "&l&6蜜蜂領域&r是一個探索模組，在我們的&e蜂巢&r內部新增了一個全新的維度。\\\\n\\\\n想知道&6蜜&8蜂&6在它們的&e蜂巢&r裡做什麼嗎？你可以透過冒險進入其中來發現！"
+  ],
+  "quest.21BFDE6AD1C0F62A.title": "&8蜜&6蜂&r變種",
+  "quest.2B857941D7BBA0B8.quest_desc": [
+    "可以在&6&l蜜蜂領域&r的結構中找到或與&5蜂王&r交易獲得！\\\\n\\\\n曾經討厭被&6蜂蜜塊&r粘住嗎？或者當&e花粉&r讓你減速時？現在無需害怕，因為蜂蜜蜂護腿來了！它們會幫助你在那些方塊中更好地移動。你穿戴的蜜蜂護甲越多，旅行就越容易！\\\\n\\\\n此外，你可以Shift穿過&e花粉&r來收集它！"
+  ],
+  "quest.288A4A32CDBB14D5.title": "遠古神龕",
+  "quest.26988330D3E5BF95.title": "箭旗幟圖案",
+  "quest.29E2033EA65E706E.title": "&6蜂蜜史萊姆&r牧場",
+  "quest.262B307753106817.title": "絕望沉溺",
+  "quest.5B4397D4EC23E702.quest_desc": [
+    "所有&6蜜&8蜂&6&r戰士的完美場所！\\\\n\\\\n在這裡你可以獲取螫針矛及其附魔！",
+    "{image:atm:textures/questpics/bumblezone/bumble_stingy.png width:200 height:100 align:center}"
+  ],
+  "quest.22BB55249EF2E819.title": "&l&6蜜蜂領域！",
+  "quest.396CEB9D05700927.quest_subtitle": "蜂狂",
+  "quest.00764A738DA6451C.quest_desc": [
+    "擊殺4只&d終界蟎&r。\\\\n\\\\n我們現在是不是在殺光一切？"
+  ],
+  "quest.3B7BB08D6AA2E7FE.title": "&c紅色永恆聖所&r",
+  "quest.454AC491FDFC3FDB.quest_desc": [
+    "與大多數立方體生物不同，&6蜂蜜史萊姆&r是友好的！\\\\n\\\\n它們可以用糖繁殖，並且可以……擠奶？用瓶子獲得&6蜂蜜瓶&r。不過如果你擠它們奶，它們會變得敵對，除非你有蜜蜂精華效果。\\\\n\\\\n死亡時會掉落糖。\\\\n\\\\n你可以在一些結構、&b糖水湖&r中找到它們，或者有時從幼蟲塊中培育&6蜜&8蜂&6得到。",
+    "{image:atm:textures/questpics/bumblezone/bumble_slime.png width:100 height:100 align:center}"
+  ],
+  "quest.0584073A7383E0EA.quest_desc": [
+    "有些&5蜂王&r的任務可能很煩人，因為能刷&d終界蟎&r和&7蠹魚&r的地方不多。\\\\n\\\\n不過在最近的更新中有了！歡迎來到蟲蟎要塞！\\\\n\\\\n在這些巨大的尖刺狀&7石頭&r結構中，你會發現大量的&7蠹魚&r（還有戰利品，尤其是在&5黑曜石&r內部）。\\\\n\\\\n在結構的中心，所有東西都是&5紫色&r的，那裡會有&d終界蟎&r。\\\\n\\\\n順便說一句，你知道&8蜜&6蜂&8會&6攻擊&d終界蟎&r和&7蠹魚&r嗎！與它們並肩作戰，贏得&5蜂王&r的芳心吧！",
+    "{image:atm:textures/questpics/bumblezone/bumble_mite.png width:200 height:100 align:center}"
+  ],
+  "quest.75ACC8CF5873F92D.title": "&f白色永恆聖所&r",
+  "quest.27FEF80A08AF43C2.title": "&e黃色永恆聖所&r",
+  "quest.4040BFCD4BE56621.quest_subtitle": "客滿",
+  "quest.565EBD340595EAC4.quest_desc": [
+    "此任務由&6AllTheMods Staff&r或&2社群貢獻者&r創作，用於AllTheMods模組包。\\\\n\\\\n由於所有&6AllTheMods&r模組包均採用&e保留所有權利&r許可，未經明確許可，此任務不允許在任何非&6AllTheMods Team&r釋出的公開模組包中使用。\\\\n\\\\n此任務預設隱藏，如果你能看到，說明你正處於編輯模式。"
+  ],
+  "quest.46FEF3DB6A5B52A0.title": "戰鬥方塊",
+  "quest.5F834F8C607A8B77.quest_desc": [
+    "你必須要麼在&6&l蜜蜂領域&r的結構中找到這些，要麼與&5蜂王&r交易獲取！\\\\n\\\\n穿戴時，可以按住空格鍵短暫飛行。\\\\n\\\\n但像&6蜜&8蜂&6&r一樣，翅膀太小，無法讓你肥胖的小身軀離開地面。"
+  ],
+  "quest.5C040191740A53C8.title": "&5陛下",
+  "quest.053483E3349B2F8A.quest_desc": [
+    "這座結構看起來類似懸空花園，但只有一個花園且規模巨大。&b發光古蠟&r中的&b藍色&r會告訴你這是&b藍色永恆聖所&r。\\\\n\\\\n進入結構並一路到達底部的房間（小心哨兵守衛），在那裡你會發現&b藍色精華&r。\\\\n\\\\n走進去，準備好屏住呼吸。你需要在水下擊敗成群的沉屍、深海守衛和遠古深海守衛。全部消滅後你將獲得……",
+    "{image:atm:textures/questpics/bumblezone/bumble_blue1.png width:200 height:100 align:center}",
+    "{image:atm:textures/questpics/bumblezone/bumble_blue2.png width:200 height:100 align:center}"
+  ],
+  "quest.2AD13B965611DC86.title": "&7&l呼嘯之地",
+  "quest.29E9E361DDC8041B.title": "太陽旗幟圖案",
+  "quest.6BC0904E03683190.quest_desc": [
+    "繁殖&8蜜&6蜂&8&r以得到8只新的&8蜜&6蜂&8&r。"
+  ],
+  "quest.4718C2728C0CA40F.quest_desc": [
+    "放在副手時，你將學到大量知識！\\\\n\\\\n左下角會顯示你所在的結構（如果你在結構中）。\\\\n\\\\n使用時，所有實體也會被高亮顯示，包括箱子或盔甲架之類的方塊實體。\\\\n\\\\n使用所有次數後會有15分鐘的冷卻時間。不過它有很多用途，所以不用擔心！"
+  ],
+  "quest.1C6B815C0F43312D.quest_desc": [
+    "&6&l蜜蜂領域&r中一處不同的風景。\\\\n\\\\n&d&l繁花草甸&r有草、櫻桃樹和超乎想象的&d花卉&r。（這提醒了我，你應該在Twitch上關注Minty Meadow）。\\\\n\\\\n等等，如果&6蜜&8蜂&6的&e蜂巢&r裡就有&d花&r，為什麼我們還需要在外面放&d花&r？！？！？！？！",
+    "{image:atm:textures/questpics/bumblezone/bumble_meadow.png width:200 height:100 align:center}"
+  ],
+  "quest.67A0F6661D658A52.quest_desc": [
+    "這可以在前3個任務中的任何一箇中找到，但總是在巢室迷宮中生成。\\\\n\\\\n它會指向最近的&5王座柱&r。跟著那個&5指南針&r！"
+  ],
+  "task.5F9F725E2AD5FD3C.title": "保留所有權利",
+  "quest.540895E6C9E724AD.quest_desc": [
+    "&6&l蜂巢柱&r類似於&6&l蜂巢牆&r，只是更小。就這麼簡單。",
+    "{image:atm:textures/questpics/bumblezone/bumble_hivepillar.png width:200 height:100 align:center}"
+  ],
+  "quest.3B9E6FBEDABA4F7E.quest_desc": [
+    "在&6&l蜂巢牆&r深處，你可能會找到一個&6蜂蜜&r洞穴！\\\\n\\\\n在這裡你可以找到&6蜂蜜流體&r、&5蜂蜜水晶&r、幼蟲塊，甚至巨蜂！\\\\n\\\\n一切與&6蜂蜜&r相關的東西。",
+    "{image:atm:textures/questpics/bumblezone/bumble_cave.png width:200 height:100 align:center}"
+  ],
+  "quest.6474FE12450A4A7D.quest_desc": [
+    "&5王座柱&r看起來類似於&6&l蜂巢柱&r，但這個裝飾華麗，有&5結晶&r、蜘蛛網和&6蜜脾&r，設計精美。\\\\n\\\\n&5王座柱&r的中央是王座室，你將在那裡遇見……",
+    "{image:atm:textures/questpics/bumblezone/bumble_throne.png width:200 height:100 align:center}"
+  ],
+  "quest.513060836057E5B7.title": "&e&l花粉田野",
+  "quest.72569275EDE9FA23.quest_desc": [
+    "用糖繁殖6只&6蜂蜜史萊姆&r。"
+  ],
+  "quest.270498437D938DD4.title": "藥水蠟燭",
+  "quest.7834734E79E41A3A.quest_subtitle": "小心蜜蜂！",
+  "quest.680E960554CEE76B.quest_desc": [
+    "這些美麗的&5&l峽谷&r被&6&l蜂巢牆&r環繞，充滿……你猜對了！&5結晶&r！\\\\n\\\\n地面由&e可雕刻蠟&r製成，其餘部分則充滿了小型&5蜂蜜結晶&r和巨大的&5閃耀蜂蜜結晶&r。",
+    "{image:atm:textures/questpics/bumblezone/bumble_canyon.png width:200 height:100 align:center}"
+  ],
+  "task.1884D3DA3CCC1439.title": "保留所有權利",
+  "quest.2A6FC21142E75DD5.title": "糖水之湖！(&b水域&r)",
+  "quest.1D4973B187284CBB.title": "&a生命精華",
+  "quest.30C12E249F7E2D52.title": "巢室迷宮",
+  "quest.680E960554CEE76B.title": "&5&l結晶峽谷",
+  "quest.78B7FC6A868F5C4D.quest_desc": [
+    "你必須要麼在&6&l蜜蜂領域&r的結構中找到這些，要麼與&5蜂王&r交易獲取！\\\\n\\\\n穿戴時，可以按住空格鍵短暫飛行。\\\\n\\\\n但像&6蜜&8蜂&6&r一樣，翅膀太小，無法讓你肥胖的小身軀離開地面。"
+  ],
+  "quest.58CC2E563F92B4C5.title": "&c暴怒精華",
+  "quest.5E180764FBEE666B.quest_desc": [
+    "&6&l蜜蜂領域&r新增的一種非常獨特且有用的方塊，很少在某些結構中找到，最容易出現在&5繁茂花朵&r中！\\\\n\\\\n這是一個複雜的方塊，請仔細聽。&5晶化花&r用於附魔書，它有等級，需要提升等級來解鎖和使用附魔。\\\\n\\\\n要獲得更高等級，需要給&5晶化花&r餵食物品或經驗。然後可以放入書或附魔書，並選擇要附魔的魔咒。",
+    "{image:atm:textures/questpics/bumblezone/bumble_flower.png width:175 height:200 align:center}"
+  ],
+  "quest.288A4A32CDBB14D5.quest_desc": [
+    "另一個主要由古蠟構成的結構。\\\\n\\\\n這個看起來幾乎像一個衛星天線！充滿了&e花粉&r，所以過敏者要小心。\\\\n\\\\n在中間，你可以找到一塊綠寶石和大量的紫水晶。",
+    "{image:atm:textures/questpics/bumblezone/bumble_dish.png width:200 height:100 align:center}"
+  ],
+  "quest.612157986673F815.quest_desc": [
+    "餵食&8蜜&6蜂&8&r或&8蜜&6蜂&8&r除了&d花&r以外的任何東西48次！"
+  ],
+  "task.4E6F5A4B1FE8CB23.title": "殺死5只根蟲",
+  "quest.454AC491FDFC3FDB.quest_subtitle": "沒有蜂王漿史萊姆？",
+  "quest.2A50A687C40DB864.title": "&6&l蜂巢牆",
+  "quest.454AC491FDFC3FDB.title": "&6蜂蜜史萊姆",
+  "quest.4A5F84912C755688.title": "舞池",
+  "quest.253957D992A88C88.quest_desc": [
+    "這個盾牌，就像這裡的大多數物品一樣，可以：在結構中找到、製作或與&5蜂王&r交易。\\\\n\\\\n它工作起來像&2原版&r盾牌，持於副手並格擋攻擊。\\\\n\\\\n它的不同（和更好）之處在於，當你用&5蜂蜜水晶&r修復它後，它會變得更強。",
+    "{image:atm:textures/questpics/bumblezone/bumble_shield.png width:100 height:150 align:center}"
+  ],
+  "quest.206918773B0BD7A0.title": "最後的初次最後",
+  "quest.21BFDE6AD1C0F62A.quest_desc": [
+    "顯然在現實世界中，不止有&6蜜蜂&r或&6熊蜂&r，所以&6&l蜜蜂領域&r新增了更多&8蜜&6蜂&8和獨特的&8蜜&6蜂&8！\\\\n\\\\n從&4&l紅尾&r&8蜜&6蜂&8，到&9藍色&r&8蜜&6蜂&8，再到三色&8蜜&6蜂&8！"
+  ],
+  "quest.358D4F507521075F.quest_desc": [
+    "&e蜂巢&r中的&e蜂巢&r，&e蜂巢&r套娃。\\\\n",
+    "{image:atm:textures/questpics/bumblezone/bumble_shrine.png width:200 height:100 align:center}"
+  ],
+  "quest.73C7F57B90731010.quest_desc": [
+    "一個設計精美的噴泉結構，流淌著&6蜂蜜&r和&b糖水&r。",
+    "{image:atm:textures/questpics/bumblezone/bumble_fountain.png width:200 height:100 align:center}"
+  ],
+  "quest.13E3DE157B89E847.quest_desc": [
+    "一個非常簡單的結構，一些&6蜜&8蜂&6和其他東西被凍成了冰棒。",
+    "{image:atm:textures/questpics/bumblezone/bumble_ice.png width:200 height:100 align:center}"
+  ],
+  "quest.2A6FC21142E75DD5.quest_desc": [
+    "&l&6蜜蜂領域&r的湖泊、海洋、池塘和河流。\\\\n\\\\n它最初可能只是&b水&r，但在&e蜂巢&r內待了這麼久，它已經變成了&b糖水&r。\\\\n\\\\n這些對於離開&l&6蜜蜂領域&r非常有幫助，因為這個生態域的方塊少得多。\\\\n\\\\n另外&6蜂蜜史萊姆&r有時會在這裡生成。",
+    "{image:atm:textures/questpics/bumblezone/bumble_sugar.png width:200 height:100 align:center}"
+  ],
+  "task.37C196344D9FD2C3.title": "殺死1只巨蜂",
+  "quest.54D80939887B3F7D.quest_desc": [
+    "與&5蜂王&r交易128次！\\\\n\\\\n祝你好運！"
+  ],
+  "quest.20E5C888891FBCFE.title": "&b平靜精華",
+  "quest.027EF5C8A74B1596.quest_desc": [
+    "&6蜜&8蜂&r的主要武器是它們的&6螫針&r。\\\\n\\\\n所以何不將其為我們所用！你可以製作、找到或交易獲得&6螫針矛&r，它的用法類似三叉戟。\\\\n\\\\n只是威力弱得多，並且能給生物附加中毒效果！",
+    "{image:atm:textures/questpics/bumblezone/bumble_spear.png width:100 height:150 align:center}"
+  ],
+  "quest.61768CFEDA041E4D.quest_subtitle": "放我出去！",
+  "quest.02F4C3BEBD8427AD.title": "懸空花園",
+  "quest.3B9E6FBEDABA4F7E.title": "&6蜂蜜&r洞穴屋",
+  "quest.79FF12D7A4C8E821.quest_desc": [
+    "航行在7片&b&l糖海&r上的是危險的&b海盜船&r，由可怕的海盜船長領導。\\\\n下層甲板上有導航員。\\\\n貨艙武器附近有舵手。\\\\n\\\\n在整個&b船&r上，你可以找到海盜們多次冒險的戰利品！",
+    "{image:atm:textures/questpics/bumblezone/bumble_pirates.png width:200 height:100 align:center}"
+  ],
+  "quest.75ACC8CF5873F92D.quest_desc": [
+    "白色發光古蠟、白色和'&7淺灰色&r'花朵告訴我們這是白色永恆聖所。\\\\n\\\\n整個地方看起來是原版風格和&6蜂蜜&r口味，讓我感到飢餓。\\\\n\\\\n穿過房間找到白色精華。\\\\n\\\\n你將不得不擊敗6個宇宙水晶實體。它們都有60點生命值，並且任何武器的單次攻擊只造成1點傷害。",
+    "{image:atm:textures/questpics/bumblezone/bumble_white1.png width:200 height:100 align:center}",
+    "{image:atm:textures/questpics/bumblezone/bumble_white2.png width:200 height:100 align:center}"
+  ],
+  "quest.6474FE12450A4A7D.title": "王座柱",
+  "quest.516ECA0396621C32.title": "&a綠色永恆聖所",
+  "task.386645685E595D4D.title": "恐懼症警告",
+  "quest.4646DCF463FD913F.quest_desc": [
+    "用螫針矛殺死凋零。\\\\n\\\\n可以嘗試使用終界出口傳送門來輕鬆完成。"
+  ],
+  "quest.0910C28A609ECBC1.title": "&6蜂蜜指南針",
+  "quest.497FA7CA04117995.title": "生命",
+  "quest.1D4973B187284CBB.quest_desc": [
+    "一件非常平和且有用的物品，放在副手即可使用。放在副手時，它會給作物和樹苗施肥。\\\\n\\\\n它還會治療附近的馴服生物和玩家。\\\\n\\\\n並且會移除玩家和馴服生物身上的中毒和凋零效果。我不知道你的生物是怎麼凋零的，但現在我們可以修復它了！\\\\n\\\\n在足夠的治療或施肥後，它會有10分鐘的冷卻時間。"
+  ],
+  "quest.22BB55249EF2E819.quest_subtitle": "歡迎來到蜂巢！",
+  "quest.41D539DA3B3EC287.title": "歌利亞&6蜂蜜&r噴泉",
+  "quest.7834734E79E41A3A.quest_desc": [
+    "如果你患有以下任何恐懼症，請重新考慮遊玩&l&6蜜蜂領域&r模組：\\\\n\\\\n蜂類恐懼症、蜜蜂恐懼症、昆蟲恐懼症、蜘蛛恐懼症、密集恐懼症、恐高症、幽閉恐懼症和晶體恐懼症。\\\\n\\\\n如果你患有密集恐懼症，可以使用&l&6蜜蜂領域&r新增的資源包來幫助！如果是其他恐懼症，那你就倒黴了。"
+  ],
+  "quest.7231F6177EEF5BF0.title": "地下鐵",
+  "quest.053483E3349B2F8A.title": "&b藍色永恆聖所",
+  "quest.786073B57C901DB7.title": "加號旗幟圖案",
+  "quest.516ECA0396621C32.quest_desc": [
+    "我們怎麼知道這是&a綠色&r？草是&a綠色&r的，但其他聖所也有。&a杜鵑花叢&r和&a綠色發光古蠟&r表明這是&a綠色聖所&r。\\\\n\\\\n順著旋風氣流和潮溼的下水道進入主房間，找到&a綠色精華&r。\\\\n\\\\n進入後，將與一個根蟲開始首領戰。跳到另一個平臺上，將泥球打回給它，以削減頂部的首領生命條。",
+    "{image:atm:textures/questpics/bumblezone/bumble_green1.png width:200 height:100 align:center}",
+    "{image:atm:textures/questpics/bumblezone/bumble_green2.png width:200 height:100 align:center}"
+  ],
+  "quest.0C8180524757B238.title": "&7漂浮物",
+  "quest.1C6B815C0F43312D.title": "&d&l繁花草甸",
+  "quest.52C7FAA044E07628.quest_desc": [
+    "想象一下不死圖騰，再想象它如何能變得超級強。那就是&f連續精華&r。\\\\n\\\\n當你即將受到致命傷害時，會被傳送到重生點，生命值和飢餓值回滿，並移除負面效果。顯然能救你一命。\\\\n\\\\n它還會給你一本日誌，描述你本應如何及何處死亡。\\\\n\\\\n救你一命後，它會進入40分鐘的冷卻，並且你擁有的所有其他精華也會進入冷卻。"
+  ],
+  "quest.29C78845B488EDF8.quest_desc": [
+    "眾多的&5紫色花朵&r和&5紫色發光古蠟&r告訴我們這是&5紫色結構&r。\\\\n\\\\n穿過&5紫色風道&r，下沉穿過&5紫色水道&r，走過滿是&5紫色花朵&r、紫水晶和繩簾的&5紫色房間&r，到達&5紫色精華&r。\\\\n一旦進入，你必須在時間限制記憶體活下來才能獲勝。紫色尖刺會從地面冒出殺死你，避開它們！|",
+    "{image:atm:textures/questpics/bumblezone/bumble_purple1.png width:200 height:100 align:center}",
+    "{image:atm:textures/questpics/bumblezone/bumble_purple2.png width:200 height:100 align:center}"
+  ],
+  "quest.0584073A7383E0EA.title": "蟲蟎要塞",
+  "quest.73C7F57B90731010.title": "&6蜂蜜&r噴泉",
+  "quest.6013C6B2E0B81D73.title": "&6託兒所",
+  "quest.5C040191740A53C8.quest_desc": [
+    "您的&5陛下&r，&5蜂王&r。\\\\n\\\\n一個巨大的蜜蜂單位，大到無法自己移動。\\\\n\\\\n見到她後，她會要求您為她獲取特定物品。如果您做到了，將獲得特殊獎勵。\\\\n\\\\n此外，既然您已見到她，就可以與她交易（檢視JEI瞭解所有交易），並完成她的願望任務。\\\\n\\\\n為了在蜜蜂領域取得進展，您需要蜜蜂精華，這需要透過完成她的全部16個任務獲得。\\\\n",
+    "{image:atm:textures/questpics/bumblezone/bumble_queen.png width:200 height:100 align:center}"
+  ],
+  "quest.041D16DA96BC4253.title": "&e&l花粉柱",
+  "quest.55B9B9C3AA01D323.quest_desc": [
+    "在&5&l結晶峽谷&r的巨大&5閃耀結晶&r中，有一塊&d花朵&r形狀的&5結晶&r。\\\\n\\\\n它華麗奪目，幾乎令人著迷。它讓我想種植一個美麗的&d花&r園，但我知道沒有一朵&d花&r能比得上這&5結晶&r&d花&r的驚豔……\\\\n\\\\n不管怎樣，你會找到很多&5蜂蜜結晶&r、&6蜂蜜&r，最重要的是&5晶化花&r！",
+    "{image:atm:textures/questpics/bumblezone/bumble_overgrown.png width:200 height:100 align:center}"
+  ],
+  "quest.61500C8F68509E5D.quest_desc": [
+    "第一次訪問&d&l繁花草甸&r時，你可能甚至不會注意到這些藏在草裡的小傢伙。\\\\n\\\\n根蟲偽裝成帶有&d花&r的草地。\\\\n\\\\n如果你沒有穿戴蜜蜂盔甲，當你經過時它們可能會向你射擊泥球。\\\\n\\\\n你可以透過用不同的&d花&r右鍵點選它們來改變它們頭上的&d花&r！",
+    "{image:atm:textures/questpics/bumblezone/bumble_rootmin2.png width:100 height:150 align:center}",
+    "{image:atm:textures/questpics/bumblezone/bumble_rootmin1.png width:100 height:100 align:center}"
+  ],
+  "quest.0E32DB6B8E023764.title": "模組聯動？",
+  "quest.2DE2E5A1275E4B20.quest_desc": [
+    "可以在&6&l蜜蜂領域&r的結構中找到或與&5蜂王&r交易獲得！\\\\n\\\\n&6蜜&8蜂&6有一種非常有趣的相互尋找和交流的方式。我不知道它們是怎麼做到的，所以我猜它們的天線傳送和接收無線電訊號。\\\\n\\\\n戴上無刺蜂頭盔時，你可以Shift來高亮顯示你周圍的所有&6蜜&8蜂&6。\\\\n\\\\n另外，佩戴時，中毒和反胃效果會更快消失。"
+  ],
+  "quest.5E180764FBEE666B.title": "&5晶化花",
+  "quest.0BE2E7C9454058C3.quest_desc": [
+    "美麗的&d&l繁花草甸&r的一部分是一棵比其他更古老、更巨大的&d櫻桃樹&r。\\\\n\\\\n&6蜜&8蜂&6似乎很喜歡這些&d樹&r，並在旁邊建立了裝滿它們幼崽的小型&e蜂巢&r！",
+    "{image:atm:textures/questpics/bumblezone/bumble_cherry.png width:200 height:100 align:center}"
+  ],
+  "quest.0C9C5639D76FDF65.quest_desc": [
+    "透過重新安裝螫針來拯救12只&6蜜&8蜂&6。\\\\n\\\\n當&6蜜&8蜂&6攻擊生物或甚至你時，它們會失去螫針，這會給予它們致命的中毒效果。\\\\n\\\\n如果你用螫針右鍵點選它們，可以重新安裝並拯救它們！"
+  ],
+  "quest.5728D87E3240AF0D.quest_desc": [
+    "非常簡單的結構，&e花粉溪流&r。它們是&b糖水&r水道！\\\\n",
+    "{image:atm:textures/questpics/bumblezone/bumble_streams.png width:200 height:100 align:center}"
+  ],
+  "quest.0C8180524757B238.quest_desc": [
+    "&7漂浮物&r在Minecraft檔案層面不算結構，但從通俗意義上講仍然是。\\\\n\\\\n它們可以出現在任何生態域，但在&7&l呼嘯之地&r中總是大量出現！\\\\n\\\\n它們是漂浮的圓盤狀結構，由古蠟製成。如果你還沒有使用過蜜蜂精華，接觸古蠟會獲得虛弱、緩慢和挖掘疲勞效果。上面還有&6蜂蜜繭&r或&5水晶&r！",
+    "{image:atm:textures/questpics/bumblezone/bumble_floaters.png width:200 height:100 align:center}"
+  ],
+  "quest.50150380043F97F9.title": "野蜂飛舞",
+  "quest.29C78845B488EDF8.title": "&5紫色永恆聖所",
+  "quest.2A50A687C40DB864.quest_desc": [
+    "&6&l蜂巢牆&r是&l&6蜜蜂領域&r的基礎。\\\\n\\\\n它們是從地面延伸到天花板的巨大&6蜂巢&r和&e蜂蠟&r牆壁。\\\\n\\\\n它們也含有&l高效蜜蜂&r的蜂巢，並且&6&l牆壁&r上的孔洞會生成幼蟲塊。",
+    "{image:atm:textures/questpics/bumblezone/bumble_hivewall.png width:200 height:100 align:center}"
+  ],
+  "quest.4040BFCD4BE56621.title": "蜂蜜旅店",
+  "quest.05A4496705B6C6AF.quest_desc": [
+    "巨蜂是獨特的&6蜜&8蜂&6，它們更像一種野生的飛馬。\\\\n\\\\n可以透過用瓶裝或桶裝的液態&6蜂蜜&r餵食來馴服它們。\\\\n\\\\n它們有一個友好度等級，決定了是否被你馴服、速度多快以及生命值多少！餵食會提高等級，而受到傷害則會降低等級。\\\\n\\\\n一旦友好度達到最大，它們就會變成&5巨蜂女王&r！\\\\n\\\\n它們會像牛追隨小麥一樣追隨&6蜂蜜桶&r（也可以試試對它們使用蜂王漿）。",
+    "{image:atm:textures/questpics/bumblezone/bumble_beehemoth.png width:100 height:100 align:center}"
+  ],
+  "quest.0910C28A609ECBC1.quest_desc": [
+    "&6蜂蜜指南針&r是&6&l蜜蜂領域&r新增的非常有用的工具。\\\\n\\\\n你可以製作一個或透過交易獲得。\\\\n\\\\n你可以Shift+右鍵點選一個&e蜂巢&r來追蹤那個&e蜂巢&r（包括&l高效蜂巢&r），或者右鍵點選空氣來定位一個巢室迷宮。"
+  ],
+  "quest.20E5C888891FBCFE.quest_desc": [
+    "當持於副手時，附近的所有生物將停止對你產生敵意。\\\\n\\\\n無論是你惹怒了它們，還是它們天生憤怒，它們都不會再敵對了。\\\\n\\\\n它每次有600次使用次數，用盡或被中斷後，需要在你的物品欄中等待10分鐘來充能。\\\\n\\\\n如果你在它啟用時受到傷害或攻擊生物，它會被中斷。"
+  ],
+  "quest.2ABAE97E992BB800.title": "蜂巢旗幟圖案",
+  "quest.772C65FC32AECD6B.title": "和平旗幟圖案",
+  "quest.61768CFEDA041E4D.title": "逃離",
+  "quest.719D5CEB4217B734.title": "&8蜜&6蜂&8&r房子",
+  "quest.27B5D0329DD92126.quest_desc": [
+    "湯……用蜜蜂做的？似乎有點不人道……\\\\n\\\\n食用/飲用這會給予你一段時間的蜂能效果，並有機率獲得幸運！\\\\n\\\\n也有機率獲得飄浮、緩降、中毒和麻痺。\\\\n\\\\n另外說到麻痺，你可以用這湯製作麻痺藥水。"
+  ],
+  "quest.55B9B9C3AA01D323.title": "&5繁茂花朵",
+  "quest.12EF38830108D02B.quest_desc": [
+    "擊殺32只普通蜘蛛。"
+  ],
+  "quest.3ADC0CBB059FF927.title": "&e光輝精華",
+  "quest.5B4397D4EC23E702.title": "螫針矛神殿",
+  "quest.339384ADC9CDB944.title": "全知",
+  "quest.0E32DB6B8E023764.quest_desc": [
+    "&6&l高效蜜蜂&r？你們在這裡做什麼？\\\\n\\\\n有時沿著&6&l蜂巢牆&r或&6&l柱子&r，你可能會發現來自&l&6高效蜜蜂&r的蜂巢沉積物！\\\\n\\\\n有點像在&2主世界&r挖礦。"
+  ],
+  "quest.58CC2E563F92B4C5.quest_desc": [
+    "&c暴怒精華&r在副手時，會像一個懸賞系統。\\\\n\\\\n它會高亮顯示4個生物，擊殺它們後會獲得力量效果，擊殺越多效果越強！\\\\n\\\\n最高可達16級。\\\\n\\\\n使用後會進入30分鐘的冷卻。"
+  ],
+  "quest.0F5549B02D1B383B.quest_desc": [
+    "擊殺16只洞穴蜘蛛。\\\\n\\\\n別擔心，&6&l蜜蜂領域&r有很多東西可以幫助應對中毒。"
+  ],
+  "quest.46FEF3DB6A5B52A0.quest_desc": [
+    "戰鬥方塊是&6&l蜜蜂領域&r中的一個地牢！\\\\n\\\\n類似於試煉密室，這裡有多間帶生怪磚的房間，顯然還有戰利品！\\\\n\\\\n房間內有蜘蛛網和羊毛代表蜘蛛卵，其中藏有蜘蛛或洞穴蜘蛛生怪磚，有時還有鑽石塊或綠寶石塊之類的貴重戰利品！\\\\n\\\\n最後一個房間還有一些蜂蜜繭，可能裝有貴重戰利品，比如&5王座柱指南針&r！\\\\n",
+    "{image:atm:textures/questpics/bumblezone/bumble_cube.png width:200 height:100 align:center}"
+  ],
+  "quest.30C12E249F7E2D52.quest_desc": [
+    "&6&l蜜蜂領域&r中最大的結構之一，當然意味著最多的戰利品！\\\\n\\\\n有大量不同房間以某種謎題設計連線在一起。\\\\n\\\\n如果你還沒有使用過蜜蜂精華或者沒有蜂巢護佑效果，在巢室迷宮中你會獲得蜂群之怒效果。所以喂一些蜜蜂吧！\\\\n\\\\n另外&5王座柱指南針&r總是生成在這個結構中。\\\\n",
+    "{image:atm:textures/questpics/bumblezone/bumble_cell.png width:200 height:100 align:center}"
+  ],
+  "quest.27FEF80A08AF43C2.quest_desc": [
+    "&6蜜&8蜂&r色的聖所！\\\\n\\\\n穿過這個結構，我建議不要碰任何槓桿、按鈕、絆線或壓力板，否則可能致命！\\\\n\\\\n一旦你到達&e黃色精華&r，準備好狂奔吧！\\\\n\\\\n你需要奔跑並跳躍穿過&e電環&r。一旦完成，會生成更多！持續很長一段時間，希望有一天你能完成它。",
+    "{image:atm:textures/questpics/bumblezone/bumble_yellow1.png width:200 height:100 align:center}",
+    "{image:atm:textures/questpics/bumblezone/bumble_yellow2.png width:200 height:100 align:center}"
+  ],
+  "quest.5219D2F2B13F57F3.quest_desc": [
+    "這是&6&l蜜蜂領域&r中最重要的物品之一！嗡嗡公文包是&6蜜&8蜂&6&r照料的完美物品。\\\\n\\\\n你可以用公文包右鍵點選一隻&6蜜&8蜂&6&r將其捕獲。然後，可以按住Shift右鍵點選公文包檢視其中的&6蜜&8蜂&6&r。\\\\n\\\\n它可以容納14只&6蜜&8蜂&6&r，包括&l高效蜜蜂&r。\\\\n\\\\n在這裡你可以檢視它們的生命值、名稱、&6蜜&8蜂&6&r型別、是否有刺、是否有&e花粉&r等等！\\\\n\\\\n你也可以用它釋放其中的&6蜜&8蜂&6&r。",
+    "{image:atm:textures/questpics/bumblezone/bumble_briefcase.png width:200 height:150 align:center}"
+  ],
+  "quest.41D539DA3B3EC287.quest_desc": [
+    "歌利亞低估了這個&6蜂蜜&r噴泉。想想更巨大或更龐大！\\\\n\\\\n歌利亞&6蜂蜜&r噴泉是一個巨大的結構，裡面有一個海洋那麼多的&6液態蜂蜜&r。\\\\n\\\\n你甚至可以在裡面漫步，找到大量的&6蜂蜜水晶&r和&5紫水晶&r。",
+    "{image:atm:textures/questpics/bumblezone/bumble_goliath.png width:200 height:100 align:center}"
+  ],
+  "task.646B54EB48AFB6A4.title": "殺死10種蜜蜂變種",
+  "quest.64FEF31955CB158D.quest_desc": [
+    "用&e花粉球&r擊中&d花&r以生成另外8朵&d花&r。"
+  ],
+  "quest.4718C2728C0CA40F.title": "&5全知精華",
+  "quest.037E0DAA5ECC5AB8.quest_desc": [
+    "用&e花粉球&r擊中24種不同的生物。\\\\n&6蜜&8蜂&r是最好玩的目標！"
+  ],
+  "quest.1A67F4F87B3D456C.quest_desc": [
+    "&6蜜&8蜂&r炮可以透過製作、在結構中找到或與&5蜂王&r交易獲得。\\\\n\\\\n用法很簡單：右鍵點選一隻&6蜜&8蜂&r裝填，然後按住右鍵再鬆開以發射&6蜜&8蜂&r！\\\\n\\\\n它們被髮射出去後不會變得敵對，別擔心，事實上我覺得它們很享受。",
+    "{image:atm:textures/questpics/bumblezone/bumble_cannon2.png width:75 height:150 align:center}"
+  ],
+  "quest.540895E6C9E724AD.title": "&6&l蜂巢柱"
+}

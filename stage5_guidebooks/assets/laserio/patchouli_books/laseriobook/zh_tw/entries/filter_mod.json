@@ -1,0 +1,12 @@
+{
+  "name": "模組過濾器",
+  "sortnum": 3,
+  "category": "laserio:filters",
+  "icon": "laserio:filter_mod",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "模組過濾器根據物品/方塊的來源進行過濾。例如，如果你放進一個鐳射扳手，所有 LaserIO 的物品和方塊都會被匹配到。"
+    }
+  ]
+}

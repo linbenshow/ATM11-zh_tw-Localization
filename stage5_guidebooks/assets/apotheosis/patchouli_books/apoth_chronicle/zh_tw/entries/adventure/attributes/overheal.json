@@ -1,0 +1,13 @@
+{
+  "name": "過量治療",
+  "icon": "minecraft:experience_bottle",
+  "category": "apotheosis:adventure/attributes",
+  "flag": "apotheosis:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "擁有$(9)過量治療$()意味著你造成的部分物理傷害將作為傷害吸收的護盾。與生命值不同的是，過量治療是在你的生命值為滿的情況下發揮作用。$(p)這個屬性只發現於重型武器。"
+    }
+  ]
+}

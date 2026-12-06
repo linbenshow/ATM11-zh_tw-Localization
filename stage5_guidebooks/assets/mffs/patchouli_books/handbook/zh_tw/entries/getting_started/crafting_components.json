@@ -1,0 +1,19 @@
+{
+  "name": "合成材料",
+  "icon": "mffs:focus_matrix",
+  "category": "mffs:getting_started",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "mffs:focus_matrix",
+      "link_recipe": true,
+      "text": "一種堅固的鋼板，用於合成$(l:mffs:projector_modes)投影模式$()、$(l:mffs:projector_modules)投影儀模組$()和$(l:mffs:machines)機器$()。隨手備上幾塊總是沒錯的。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mffs:focus_matrix",
+      "text": "合成聚焦矩陣。"
+    }
+  ]
+}

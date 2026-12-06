@@ -1,0 +1,12 @@
+{
+  "name": "伊頓麥碎",
+  "icon": "croptopia:eton_mess",
+  "category": "croptopia:desserts",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:shaped_eton_mess",
+      "text": "狂亂的配方。"
+    }
+  ]
+}

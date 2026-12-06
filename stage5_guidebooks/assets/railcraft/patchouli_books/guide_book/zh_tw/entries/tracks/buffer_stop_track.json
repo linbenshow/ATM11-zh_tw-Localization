@@ -1,0 +1,11 @@
+{
+  "name": "緩衝停車軌道",
+  "icon": "railcraft:iron_buffer_stop_track",
+  "category": "railcraft:tracks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "想為你的鐵路線增添一個時尚的收尾嗎？那麼這種軌道正適合你！它是完美的末端封口，可防止礦車從軌道末端滑出。礦車也不會在這裡彈跳或爆炸！"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "模組過濾器",
+  "category": "modularrouters:filters",
+  "icon": "modularrouters:mod_filter",
+  "pages": [
+    {
+      "type": "text",
+      "text": "此過濾器可根據物品所屬的模組進行匹配。每個已安裝的過濾器最多可新增6個模組。$(li)$(thing)右鍵點選/$過濾器開啟其GUI（或對已安裝在模組中的過濾器$(thing)按滑鼠中鍵/$/按下$(bold)$(4)[$(k:modularrouters.configure)]/$）。"
+    },
+    {
+      "type": "text",
+      "text": "$(li)將任意物品放入介面左上角的物品欄欄位中，物品所屬的模組名稱將顯示在右側。點選 $(bold)$(2)+/$ 按鈕將其新增到下方的模組列表中。$(li)點選條目旁邊的紅色 $(bold)$(4)X/$ 按鈕，即可將該模組從列表中移除。$(p)原版物品也可以新增，它們的“模組”將顯示為 $(italic)Minecraft/$。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modularrouters:mod_filter"
+    }
+  ]
+}

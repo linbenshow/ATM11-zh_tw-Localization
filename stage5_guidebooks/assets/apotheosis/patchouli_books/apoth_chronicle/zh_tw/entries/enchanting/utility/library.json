@@ -1,0 +1,36 @@
+{
+  "name": "魔咒圖書館",
+  "icon": "apothic_enchanting:library",
+  "category": "apotheosis:enchanting/utility",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "魔咒圖書館是魔咒的儲存系統。$(p)只需放入附魔書，書上的每一個魔咒都會被儲存為點數。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "每個圖書館都有一個$(6)等級容量$()，代表它能儲存的最高等級的魔咒。$(p)超過最高等級的附魔書放入後將化為虛無。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "點選一個已儲存的魔咒將提取該魔咒的一個等級。$(p)Shift-點選一個已儲存的魔咒將提取儘可能多的等級。$(p)根據需要，書會在輸出格中生成。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "你也可以在輸出格中放置一本書，向其中新增魔咒。$(p)圖書館記錄了每個魔咒曾經被放入的最高等級，並且只能提取至該等級。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apothic_enchanting:library",
+      "text": "標準$(9)魔咒圖書館$()的$(6)等級容量$()為16級（XVI）。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "apothic_enchanting:ender_library",
+      "link_recipe": true,
+      "text": "$(9)亞歷山大圖書館$()的$(6)等級容量$()為31級（XXXI）。$(p)它不能直接合成，必須用$(l:apotheosis:enchanting/table/infusion)灌注附魔$()合成。"
+    }
+  ]
+}

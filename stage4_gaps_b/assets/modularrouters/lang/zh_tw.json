@@ -1,0 +1,6 @@
+{
+  "modularrouters.guiText.label.inspectionOp.none": "",
+  "modularrouters.guiText.label.inspectionSubject.none": "",
+  "modularrouters.itemText.fluid.maxTransfer": "流體速率：每次運作最高 %s mB",
+  "modularrouters.itemText.sync.tuning": "調諧數值：%s"
+}

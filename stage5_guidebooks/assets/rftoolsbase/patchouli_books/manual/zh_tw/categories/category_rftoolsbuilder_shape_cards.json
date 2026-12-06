@@ -1,0 +1,7 @@
+{
+  "name": "塑形卡片",
+  "description": "塑形卡片是代表特定形狀的物品。它們可被建築機與護盾投射儀使用。",
+  "parent": "rftoolsbase:category_rftoolsbuilder",
+  "icon": "rftoolsbuilder:shape_card_def",
+  "sortnum": 10
+}

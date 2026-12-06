@@ -1,0 +1,166 @@
+{
+  "name": "環境控制器",
+  "icon": "rftoolsutility:environmental_controller",
+  "category": "rftoolsbase:category_rftoolsutility_machines",
+  "extra_recipe_mappings": {
+    "rftoolsutility:environmental_controller": 0,
+    "rftoolsutility:module_template": 0,
+    "rftoolsutility:moduleplus_template": 0,
+    "rftoolsutility:blindness_module": 0,
+    "rftoolsutility:featherfalling_module": 0,
+    "rftoolsutility:featherfallingplus_module": 0,
+    "rftoolsutility:haste_module": 0,
+    "rftoolsutility:hasteplus_module": 0,
+    "rftoolsutility:flight_module": 0,
+    "rftoolsutility:glowing_module": 0,
+    "rftoolsutility:luck_module": 0,
+    "rftoolsutility:nightvision_module": 0,
+    "rftoolsutility:noteleport_module": 0,
+    "rftoolsutility:peaceful_module": 0,
+    "rftoolsutility:poison_module": 0,
+    "rftoolsutility:regeneration_module": 0,
+    "rftoolsutility:regenerationplus_module": 0,
+    "rftoolsutility:saturation_module": 0,
+    "rftoolsutility:saturationplus_module": 0,
+    "rftoolsutility:slowness_module": 0,
+    "rftoolsutility:speed_module": 0,
+    "rftoolsutility:speedplus_module": 0,
+    "rftoolsutility:waterbreathing_module": 0,
+    "rftoolsutility:weakness_module": 0
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)環境控制器$()可用於向一片區域“注入”各種效果。$(thing)最多可同時支援七個效果$()，但這會增加能耗。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:environmental_controller"
+    },
+    {
+      "type": "image",
+      "images": [
+        "rftoolsutility:textures/manual/env_controller_gui.png"
+      ],
+      "text": "控制器的 GUI"
+    },
+    {
+      "type": "text",
+      "text": "該介面有幾個值得注意的元素。$(br2)左側是七個$(item)模組欄$()，用於插入啟用的模組。$(br2)頂部有一個滑塊，用於指定機器的工作半徑，下方是用於設定最小和最大 Y 等級的輸入框。"
+    },
+    {
+      "type": "text",
+      "text": "在其下方是過濾器，你可以在其中指定玩家來接受模組效果或免受其影響。過濾器有七種模式：所有生物和玩家、玩家黑名單、玩家白名單、被動生物、敵對生物，或敵對和被動生物。$(br2)最後，我們還有一個紅石控制按鈕（開啟時啟用、關閉時啟用或忽略），以及左下角的電力計。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:module_template",
+      "recipe2": "rftoolsutility:moduleplus_template"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:speed_module",
+      "text": "該模組為範圍內所有有效目標提供速度 I 效果。$(br2)能耗：0.001 RF / 刻（範圍內每方塊）"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:regeneration_module",
+      "text": "該模組為範圍內所有有效目標提供生命恢復 I 效果。$(br2)能耗：0.0015 RF / 刻（範圍內每方塊）"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:featherfalling_module",
+      "text": "該模組可將範圍內所有有效目標受到的跌落傷害減半。$(br2)能耗：0.001 RF / 刻（範圍內每方塊）"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:glowing_module",
+      "text": "該模組為範圍內所有有效目標施加發光效果。$(br2)能耗：0.001 RF / 刻（範圍內每方塊）"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:haste_module",
+      "text": "該模組為範圍內所有有效目標提供急迫 I 效果。$(br2)能耗：0.001 RF / 刻（範圍內每方塊）"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:nightvision_module",
+      "text": "該模組為範圍內所有有效目標提供夜視效果。$(br2)能耗：0.001 RF / 刻（範圍內每方塊）"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:saturation_module",
+      "text": "該模組為範圍內所有有效目標提供飽和效果。$(br2)能耗：0.001 RF / 刻（範圍內每方塊）"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:luck_module",
+      "text": "該模組為範圍內所有有效目標提供幸運效果。$(br2)能耗：0.002 RF / 刻（範圍內每方塊）"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:peaceful_module",
+      "text": "該模組可阻止敵對生物在範圍內生成。$(br2)能耗：0.001 RF / 刻（範圍內每方塊）"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:featherfallingplus_module",
+      "text": "該模組可免除範圍內所有有效目標受到的跌落傷害。$(br2)能耗：0.003 RF / 刻（範圍內每方塊）"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:hasteplus_module",
+      "text": "該模組為範圍內所有有效目標提供急迫 III 效果。$(br2)能耗：0.001 RF / 刻（範圍內每方塊）"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:waterbreathing_module",
+      "text": "該模組為範圍內所有有效目標提供水中呼吸效果。$(br2)能耗：0.001 RF / 刻（範圍內每方塊）"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:flight_module",
+      "text": "該模組為範圍內所有有效目標提供$(thing)創造飛行$()能力。$(br2)能耗：0.004 RF / 刻（範圍內每方塊）"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:regenerationplus_module",
+      "text": "該模組為範圍內所有有效目標提供生命恢復 III 效果。$(br2)能耗：0.001 RF / 刻（範圍內每方塊）"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:speedplus_module",
+      "text": "該模組為範圍內所有有效目標提供速度 III 效果。$(br2)能耗：0.003 RF / 刻（範圍內每方塊）"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:saturationplus_module",
+      "text": "該模組為範圍內所有有效目標提供飽和 III 效果。$(br2)能耗：0.003 RF / 刻（範圍內每方塊）"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:noteleport_module",
+      "text": "該模組可阻止界伏蚌和終界使者在範圍內傳送。$(br2)能耗：0.001 RF / 刻（範圍內每方塊）"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:blindness_module",
+      "text": "該模組為範圍內所有有效目標施加失明效果。$(br2)能耗：0.001 RF / 刻（範圍內每方塊）"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:poison_module",
+      "text": "該模組使範圍內所有有效目標中毒。$(br2)能耗：0.001 RF / 刻（範圍內每方塊）"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:weakness_module",
+      "text": "該模組為範圍內所有有效目標施加虛弱效果。$(br2)能耗：0.001 RF / 刻（範圍內每方塊）"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsutility:slowness_module",
+      "text": "該模組為範圍內所有有效目標施加緩慢效果。$(br2)能耗：0.001 RF / 刻（範圍內每方塊）"
+    }
+  ]
+}

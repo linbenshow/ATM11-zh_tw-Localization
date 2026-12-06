@@ -1,0 +1,15 @@
+{
+  "name": "抽取模組 Mk1",
+  "category": "modularrouters:modules",
+  "icon": "modularrouters:puller_module_1",
+  "pages": [
+    {
+      "type": "text",
+      "text": "該模組會嘗試從其$(l:intro/modules#direction)配置方向/$上相鄰的儲存空間中，將第一個符合條件的物品拉取至路由器的快取區。若快取區已滿，或其中含有無法與儲存空間中任何物品堆疊的東西，則不會拉取任何物品。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modularrouters:puller_module_1"
+    }
+  ]
+}

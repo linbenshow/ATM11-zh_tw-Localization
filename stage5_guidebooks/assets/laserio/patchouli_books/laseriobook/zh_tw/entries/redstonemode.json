@@ -1,0 +1,16 @@
+{
+  "name": "紅石模式",
+  "sortnum": 11,
+  "category": "laserio:mechanics",
+  "icon": "laserio:textures/gui/buttons/redstonehigh.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "紅石模式決定$(l:laserio:redstonechannel)紅石頻道$(/l)上的紅石訊號對卡的效果。$(br2)預設設為$(bold)忽略$()，意味著卡將一直工作，不受紅石訊號影響。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(br2)如果設定為低，卡只會在對應的紅石頻道$(bold)沒有$()訊號的時候工作（紅石頻道按鈕在紅石模式按鈕右邊）。$(br2)在高紅石訊號模式下，卡只會在對應紅石頻道$(bold)有$()訊號的時候工作。"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "烈焰啟用器",
+  "icon": "rftoolspower:blazing_agitator",
+  "category": "rftoolsbase:category_rftoolspower_powergeneration",
+  "extra_recipe_mappings": {
+    "rftoolspower:blazing_agitator": 0
+  },
+  "sortnum": 23,
+  "pages": [
+    {
+      "type": "text",
+      "text": "烈焰啟用器為$(l:rftoolsbase:powergeneration/blazinggenerator)烈焰發電機$(/l)準備烈焰桿。它消耗少量FE，將普通烈焰桿轉化為充能烈焰桿。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolspower:blazing_agitator"
+    },
+    {
+      "type": "text",
+      "text": "輸入格中附近的棒會互相強化。更好的棒完成得更快，並獲得更好的能量品質，因此在格中保留幾根強力棒是值得的。"
+    },
+    {
+      "type": "text",
+      "text": "九個鎖定開關可以阻止完成的棒移動到輸出。使用它們將高品質的棒固定在原位，作為未來棒的加速火把。"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "能量輸出模組",
+  "category": "modularrouters:modules",
+  "icon": "modularrouters:energy_output_module",
+  "pages": [
+    {
+      "type": "text",
+      "text": "該模組會嘗試沿其配置的方向，將FE（Forge能量）從路由器輸出到相鄰的接收能量的方塊。模組可以從路由器內部能量緩衝（如果安裝了任意$(l:upgrades/energy)能量升級/$）中提取能量，也可以從路由器物品緩衝中含能量的物品提取能量。預設優先使用內部能量緩衝。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modularrouters:energy_output_module"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "name": "回收",
+  "icon": "apotheosis:salvaging_table",
+  "category": "apotheosis:adventure/affix_loot",
+  "flag": "apotheosis:adventure",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apotheosis:salvaging_table",
+      "text": "$(9)回收臺$()用於將詞綴物品分解為其相應的$(9)珍寶材料$()。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "apotheosis:mysterious_scrap_metal",
+      "link_recipe": true,
+      "text": "一塊形狀怪異且無法辨認的金屬。$(p)這種材料是在回收普通物品時獲得的。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "apotheosis:timeworn_fabric",
+      "link_recipe": true,
+      "text": "一種非常耐用的布匹，經過無數次的歲月磨礪，它沒有一絲撕裂。$(p)在回收罕見物品時發現。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "apotheosis:luminous_crystal_shard",
+      "link_recipe": true,
+      "text": "一塊有史以來最明亮的水晶。雖然它只是一塊碎片，但它包含了強大的魔力。$(p)回收珍貴物品獲得。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "apotheosis:arcane_sands",
+      "link_recipe": true,
+      "text": "來自魔界的沙子，那裡的奧術魔法扭曲了所有的生命。$(p)回收史詩物品就會把它們還原成這種形式。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "apotheosis:godforged_pearl",
+      "link_recipe": true,
+      "text": "一顆淨化過的超神珍珠。封存在其中的強大力量使它相當不穩定。$(p)這些非凡的創造物只能透過回收神話物品獲得。"
+    }
+  ]
+}

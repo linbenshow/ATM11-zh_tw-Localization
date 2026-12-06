@@ -1,0 +1,23 @@
+{
+  "name": "路由器",
+  "icon": "xnet:router",
+  "category": "rftoolsbase:category_xnet_network",
+  "extra_recipe_mappings": {
+    "xnet:router": 0
+  },
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "text",
+      "text": "路由器用於連線多個XNet控制器網路。將它連線到路由網路線纜網路中，即可從相連的控制器上釋出或消耗頻道。"
+    },
+    {
+      "type": "text",
+      "text": "路由器網路需使用路由網路線纜和路由聯結器。普通線纜上色的線纜僅限於單個控制器網路的本地使用。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "xnet:router"
+    }
+  ]
+}

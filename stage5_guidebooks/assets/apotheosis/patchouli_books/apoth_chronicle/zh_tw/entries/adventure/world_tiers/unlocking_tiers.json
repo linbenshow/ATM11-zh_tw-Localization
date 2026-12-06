@@ -1,0 +1,42 @@
+{
+  "name": "解鎖層級",
+  "icon": "apotheosis:textures/gui/book/frontier_icon.png",
+  "category": "apotheosis:adventure/world_tiers",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "每個$(6)世界層級$()都必須在解鎖後才能啟用（居所除外，預設情況下已啟用）。$(p)解鎖世界層級需要完成特定的進度目標。$(p)解鎖層級後，你需要在$(l:apotheosis:adventure/world_tiers/select_screen)選擇介面$()啟用它。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "前言",
+      "text": "本節將介紹解鎖世界層級的預設要求。$(p)注意，模組包可能會改變這些要求，因此請務必參考“神化世界層級”進度標籤以獲取完整資訊。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "居所",
+      "text": "$(9)居所$()預設情況下已解鎖，儘管你在拾起第一個詞綴物品之前無法看到它。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "邊境",
+      "text": "$(9)邊境$()可透過在每個盔甲欄裝備詞綴物品，並在任意一隻手裡拿著詞綴武器解鎖。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "攀升",
+      "text": "解鎖$(9)攀升$()需要裝備一套$(#33FF33)罕見$()詞綴物品，包括武器。$(p)你還需要殺死一隻神化入侵者。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "高峰",
+      "text": "要達到$(9)高峰$()有點難。$(p)你需要獲得全套$(#5555FF)稀有$()詞綴物品，並殺死凋零。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "頂點",
+      "text": "最後一個層級是$(9)頂點$()，不僅需要獲得全套$(#BB00BB)史詩$()物品，還要解放終界。$(p)這意味著要殺死終界龍。"
+    }
+  ]
+}

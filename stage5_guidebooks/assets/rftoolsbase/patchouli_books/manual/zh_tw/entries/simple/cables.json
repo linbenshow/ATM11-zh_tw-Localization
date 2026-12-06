@@ -1,0 +1,31 @@
+{
+  "name": "沉浸線纜",
+  "icon": "xnet:netcable_red",
+  "category": "rftoolsbase:category_xnet_simple",
+  "extra_recipe_mappings": {
+    "xnet:netcable_red": 0,
+    "xnet:netcable_green": 0,
+    "xnet:netcable_blue": 0,
+    "xnet:netcable_yellow": 0,
+    "xnet:netcable_routing": 0
+  },
+  "sortnum": 20,
+  "pages": [
+    {
+      "type": "text",
+      "text": "彩色線纜構成區域性網路。紅色、綠色、藍色和黃色的線纜之間互不連線，即使將它們緊挨著放置也是如此。"
+    },
+    {
+      "type": "text",
+      "text": "路由線纜則不同：路由器 (Routers) 和無線路由器 (Wireless Routers) 使用它們將多個控制器網路連線在一起。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "xnet:netcable_red"
+    },
+    {
+      "type": "crafting",
+      "recipe": "xnet:netcable_routing"
+    }
+  ]
+}

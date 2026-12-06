@@ -1,0 +1,19 @@
+{
+  "name": "急迫",
+  "icon": "minecraft:textures/mob_effect/haste.png",
+  "category": "apotheosis:potion/recipes",
+  "flag": "apotheosis:potion",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)急迫$()是另一個有用的效果，在原版中沒有配方。$(p)每級提高20%挖掘速度。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "釀造配方",
+      "item": "minecraft:mushroom_stew",
+      "text": "這種藥水可以用粗製的藥水和蘑菇煲釀造。$(p)它可以被延長、加強，或者用通常的材料變成噴濺藥水。"
+    }
+  ]
+}

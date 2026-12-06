@@ -1,0 +1,29 @@
+{
+  "task.7ECFB3665B40F251.title": "升級組件",
+  "quest.6420E8B38993D8E3.title": "電力傳輸",
+  "quest.68ABBA8CB99AF6A1.quest_desc": [
+    "將滑鼠游標停在物品上並按住 &#EDD353Shift&r 即可檢視相關資訊。",
+    "",
+    "若要使用&#537CED連接器（Connector）&r，先對&#EDB553輸入端（Importer）&r按&7右鍵&r，再對&#5360ED輸出端（Exporter）&r按&7右鍵&r即可完成連結。"
+  ],
+  "quest.0A497EC17534D248.quest_desc": [
+    "&#53BAEDBBL 路由器（BBL Routers）&r是一款完全無線的物流模組。你只需要&#8B53ED輸入端&r與&#EDB753輸出端&r，就能傳輸物品、流體、電力、化學品與魔源。"
+  ],
+  "quest.3584DE12E1D7D14F.quest_desc": [
+    "此模組有 2 種過濾器，手持並按&7右鍵&r即可進行設定：",
+    "",
+    "1. &#EDDE53模組過濾器（Mod Filter）&r：必須輸入不含空格的完整模組名稱來設定過濾。",
+    "",
+    "2. &#EDDE53標籤過濾器（Tag Filter）&r：必須輸入不含 # 號的標籤名稱來設定過濾。"
+  ],
+  "quest.5312BD7BDC054E48.title": "傳輸物品",
+  "task.368EEAEC5B950F4D.title": "使用連接器",
+  "quest.3584DE12E1D7D14F.title": "過濾升級",
+  "quest.3E14842D5F454F98.title": "提升運作速度",
+  "quest.0A497EC17534D248.title": "&#45A5ED歡迎來到 BBL 路由器",
+  "quest.33A1316FD66C6428.quest_subtitle": "輸入端／輸出端必須安裝升級組件才能運作",
+  "quest.401A518B2D1BDB9A.quest_subtitle": "放置於接收物品的容器上",
+  "quest.671141CF874D89A4.title": "傳輸流體",
+  "quest.548676DCD1E09A7F.quest_subtitle": "放置於送出物品的容器上",
+  "quest.7742D896461A4632.quest_subtitle": "直接放入輸出端即可"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "暴擊率",
+  "icon": "minecraft:netherite_sword",
+  "category": "apotheosis:adventure/attributes",
+  "flag": "apotheosis:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)暴擊率$()是一種你造成的任何傷害成為致命一擊的機率。超過100%的值可以讓你再次暴擊。$(p)發現於武器。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "你的致命一擊造成的傷害量取決於你的$(l:apotheosis:adventure/attributes/crit_damage)暴擊傷害$()。"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "幸運",
+  "icon": "minecraft:rabbit_foot",
+  "category": "apotheosis:adventure/attributes",
+  "flag": "apotheosis:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)幸運$()使你感到幸運！好吧，也就是說，它增加了你掉落更好戰利品的機率。$(p)一切都可以賦予幸運。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "注意：你可以有負的幸運，這使得更好的戰利品掉落更難得到。"
+    }
+  ]
+}

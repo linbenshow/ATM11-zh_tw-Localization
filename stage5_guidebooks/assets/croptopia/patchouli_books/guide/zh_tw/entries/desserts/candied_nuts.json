@@ -1,0 +1,12 @@
+{
+  "name": "果仁蜜餞",
+  "icon": "croptopia:candied_nuts",
+  "category": "croptopia:desserts",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:candied_nuts",
+      "text": "果仁蜜餞的配方。"
+    }
+  ]
+}

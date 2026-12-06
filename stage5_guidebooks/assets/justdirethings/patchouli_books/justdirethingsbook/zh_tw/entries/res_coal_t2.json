@@ -1,0 +1,12 @@
+{
+  "name": "烈焰燼質",
+  "sortnum": 22,
+  "category": "justdirethings:resources",
+  "icon": "justdirethings:coal_t2",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "在$(l:justdirethings:goo_tier2)烈焰蕾凝膠$(/l)旁放置$(l:justdirethings:res_coal_t1)原初煤炭塊$(/l)即可製造出烈焰燼質。其燃燒溫度和效率均高於原初煤炭，每刻產能速度也更快。"
+    }
+  ]
+}

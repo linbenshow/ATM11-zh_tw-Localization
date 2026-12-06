@@ -1,0 +1,12 @@
+{
+  "name": "芝士堡",
+  "icon": "croptopia:cheeseburger",
+  "category": "croptopia:meals",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:cheeseburger",
+      "text": "芝士堡的配方。"
+    }
+  ]
+}

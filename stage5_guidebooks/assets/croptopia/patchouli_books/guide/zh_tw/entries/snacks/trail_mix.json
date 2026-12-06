@@ -1,0 +1,12 @@
+{
+  "name": "混合堅果",
+  "icon": "croptopia:trail_mix",
+  "category": "croptopia:snacks",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:trail_mix",
+      "text": "製作什錦雜果的配方。"
+    }
+  ]
+}

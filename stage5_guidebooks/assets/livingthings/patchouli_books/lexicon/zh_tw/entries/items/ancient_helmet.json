@@ -1,0 +1,16 @@
+{
+  "name": "古代頭盔",
+  "icon": "livingthings:ancient_helmet",
+  "category": "livingthings:item_category",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(br)$(bold)獲取：$()$(br)可由遠古烈焰使者掉落。"
+    },
+    {
+      "type": "spotlight",
+      "item": "livingthings:ancient_helmet",
+      "text": "$(br)$(bold)用法：$()$(li)穿戴時獲得防火效果"
+    }
+  ]
+}

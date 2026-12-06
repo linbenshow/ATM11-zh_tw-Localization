@@ -1,0 +1,4733 @@
+{
+  "total_mods": 202,
+  "total_namespaces": 206,
+  "written_namespaces": 204,
+  "total_en_keys": 120017,
+  "total_translated_keys": 85125,
+  "total_missing_keys": 34892,
+  "overall_coverage_pct": 70.93,
+  "placeholder_rejected_candidates": 195,
+  "failed_cfpa_fetches": [],
+  "by_tier": {
+    "1_內建繁中完整": {
+      "mods": 28,
+      "en_keys": 10717,
+      "translated_keys": 10531,
+      "coverage_pct": 98.26
+    },
+    "2_內建簡中完整": {
+      "mods": 76,
+      "en_keys": 38228,
+      "translated_keys": 37173,
+      "coverage_pct": 97.24
+    },
+    "4_CFPA舊版參考(1.21)": {
+      "mods": 86,
+      "en_keys": 68744,
+      "translated_keys": 36110,
+      "coverage_pct": 52.53
+    },
+    "5_部分翻譯需補完": {
+      "mods": 12,
+      "en_keys": 2328,
+      "translated_keys": 1311,
+      "coverage_pct": 56.31
+    }
+  },
+  "namespaces": {
+    "advanced_ae": {
+      "en_keys": 245,
+      "translated_keys": 245,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 243,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 2,
+      "missing_keys": 0
+    },
+    "ae2": {
+      "en_keys": 1019,
+      "translated_keys": 1018,
+      "coverage_pct": 99.9,
+      "from_builtin_tw": 1013,
+      "from_builtin_cn": 5,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 1
+    },
+    "ae2importexportcard": {
+      "en_keys": 8,
+      "translated_keys": 8,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 8,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "ae2netanalyser": {
+      "en_keys": 38,
+      "translated_keys": 38,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 24,
+      "from_cfpa_cn": 14,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "ae2wtlib": {
+      "en_keys": 44,
+      "translated_keys": 44,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 41,
+      "from_cfpa_cn": 3,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "aeinfinitybooster": {
+      "en_keys": 26,
+      "translated_keys": 5,
+      "coverage_pct": 19.23,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 2,
+      "from_cfpa_cn": 2,
+      "from_cfpa_en_val": 1,
+      "missing_keys": 21
+    },
+    "allthecompressed": {
+      "en_keys": 1580,
+      "translated_keys": 1553,
+      "coverage_pct": 98.29,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 1553,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 27
+    },
+    "allthemodium": {
+      "en_keys": 396,
+      "translated_keys": 230,
+      "coverage_pct": 58.08,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 212,
+      "from_cfpa_cn": 15,
+      "from_cfpa_en_val": 3,
+      "missing_keys": 166
+    },
+    "alltheores": {
+      "en_keys": 293,
+      "translated_keys": 281,
+      "coverage_pct": 95.9,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 241,
+      "from_cfpa_cn": 40,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 12
+    },
+    "allthetweaks": {
+      "en_keys": 50,
+      "translated_keys": 26,
+      "coverage_pct": 52.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 17,
+      "from_cfpa_cn": 9,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 24
+    },
+    "apotheosis": {
+      "en_keys": 802,
+      "translated_keys": 777,
+      "coverage_pct": 96.88,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 777,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 25
+    },
+    "apothic_attributes": {
+      "en_keys": 164,
+      "translated_keys": 164,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 164,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "apothic_enchanting": {
+      "en_keys": 427,
+      "translated_keys": 417,
+      "coverage_pct": 97.66,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 417,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 10
+    },
+    "apothic_spawners": {
+      "en_keys": 89,
+      "translated_keys": 89,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 89,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "appleskin": {
+      "en_keys": 22,
+      "translated_keys": 22,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 22,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "aquaculture": {
+      "en_keys": 284,
+      "translated_keys": 269,
+      "coverage_pct": 94.72,
+      "from_builtin_tw": 247,
+      "from_builtin_cn": 18,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 4,
+      "missing_keys": 15
+    },
+    "artifacts": {
+      "en_keys": 557,
+      "translated_keys": 549,
+      "coverage_pct": 98.56,
+      "from_builtin_tw": 383,
+      "from_builtin_cn": 166,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 8
+    },
+    "authme": {
+      "en_keys": 53,
+      "translated_keys": 46,
+      "coverage_pct": 86.79,
+      "from_builtin_tw": 46,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 7
+    },
+    "balm": {
+      "en_keys": 52,
+      "translated_keys": 47,
+      "coverage_pct": 90.38,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 47,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 5
+    },
+    "bcc": {
+      "en_keys": 2,
+      "translated_keys": 2,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 2,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "betteradvancements": {
+      "en_keys": 3,
+      "translated_keys": 1,
+      "coverage_pct": 33.33,
+      "from_builtin_tw": 1,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 2
+    },
+    "betterblockz": {
+      "en_keys": 1487,
+      "translated_keys": 1356,
+      "coverage_pct": 91.19,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 1356,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 131
+    },
+    "bhc": {
+      "en_keys": 67,
+      "translated_keys": 66,
+      "coverage_pct": 98.51,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 66,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 1
+    },
+    "buildinggadgets2": {
+      "en_keys": 113,
+      "translated_keys": 111,
+      "coverage_pct": 98.23,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 111,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 2
+    },
+    "cabletiers": {
+      "en_keys": 188,
+      "translated_keys": 150,
+      "coverage_pct": 79.79,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 147,
+      "from_cfpa_en_val": 3,
+      "missing_keys": 38
+    },
+    "charginggadgets": {
+      "en_keys": 6,
+      "translated_keys": 6,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 6,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "chisel": {
+      "en_keys": 38008,
+      "translated_keys": 11496,
+      "coverage_pct": 30.25,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 7,
+      "from_cfpa_en_val": 11489,
+      "missing_keys": 26512
+    },
+    "classicpipes": {
+      "en_keys": 173,
+      "translated_keys": 173,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 173,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "cloth-config2": {
+      "en_keys": 49,
+      "translated_keys": 49,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 49,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "cobblegengalore": {
+      "en_keys": 10,
+      "translated_keys": 9,
+      "coverage_pct": 90.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 9,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 1
+    },
+    "comforts": {
+      "en_keys": 84,
+      "translated_keys": 83,
+      "coverage_pct": 98.81,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 83,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 1
+    },
+    "commoncapabilities": {
+      "en_keys": 10,
+      "translated_keys": 10,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 10,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "configured": {
+      "en_keys": 72,
+      "translated_keys": 70,
+      "coverage_pct": 97.22,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 70,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 2
+    },
+    "constructionstick": {
+      "en_keys": 142,
+      "translated_keys": 139,
+      "coverage_pct": 97.89,
+      "from_builtin_tw": 138,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 1,
+      "missing_keys": 3
+    },
+    "controlling": {
+      "en_keys": 12,
+      "translated_keys": 12,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 10,
+      "from_builtin_cn": 2,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "cookingforblockheads": {
+      "en_keys": 295,
+      "translated_keys": 295,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 82,
+      "from_builtin_cn": 213,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "crafting_on_a_stick": {
+      "en_keys": 14,
+      "translated_keys": 4,
+      "coverage_pct": 28.57,
+      "from_builtin_tw": 4,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 10
+    },
+    "craftingtweaks": {
+      "en_keys": 41,
+      "translated_keys": 37,
+      "coverage_pct": 90.24,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 37,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 4
+    },
+    "cristellib": {
+      "en_keys": 4,
+      "translated_keys": 4,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 4,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "croptopia": {
+      "en_keys": 643,
+      "translated_keys": 611,
+      "coverage_pct": 95.02,
+      "from_builtin_tw": 539,
+      "from_builtin_cn": 72,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 32
+    },
+    "crystalix": {
+      "en_keys": 96,
+      "translated_keys": 30,
+      "coverage_pct": 31.25,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 23,
+      "from_cfpa_en_val": 7,
+      "missing_keys": 66
+    },
+    "cucumber": {
+      "en_keys": 16,
+      "translated_keys": 14,
+      "coverage_pct": 87.5,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 14,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 2
+    },
+    "curios": {
+      "en_keys": 48,
+      "translated_keys": 48,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 44,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 4,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "cyclopscore": {
+      "en_keys": 42,
+      "translated_keys": 42,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 28,
+      "from_cfpa_cn": 14,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "dimstorage": {
+      "en_keys": 36,
+      "translated_keys": 26,
+      "coverage_pct": 72.22,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 26,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 10
+    },
+    "drippyloadingscreen": {
+      "en_keys": 46,
+      "translated_keys": 45,
+      "coverage_pct": 97.83,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 45,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 1
+    },
+    "dungeons_arise": {
+      "en_keys": 119,
+      "translated_keys": 105,
+      "coverage_pct": 88.24,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 105,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 14
+    },
+    "dyenamics": {
+      "en_keys": 253,
+      "translated_keys": 253,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 253,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "easy_piglins": {
+      "en_keys": 5,
+      "translated_keys": 5,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 5,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "easy_villagers": {
+      "en_keys": 32,
+      "translated_keys": 32,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 32,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "elevatorid": {
+      "en_keys": 29,
+      "translated_keys": 29,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 29,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "enchdesc": {
+      "en_keys": 183,
+      "translated_keys": 183,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 44,
+      "from_builtin_cn": 24,
+      "from_cfpa_cn": 115,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "enderio": {
+      "en_keys": 605,
+      "translated_keys": 591,
+      "coverage_pct": 97.69,
+      "from_builtin_tw": 591,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 14
+    },
+    "enderio_endergy": {
+      "en_keys": 35,
+      "translated_keys": 12,
+      "coverage_pct": 34.29,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 12,
+      "missing_keys": 23
+    },
+    "enderthing": {
+      "en_keys": 30,
+      "translated_keys": 30,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 29,
+      "from_cfpa_en_val": 1,
+      "missing_keys": 0
+    },
+    "energizedpower": {
+      "en_keys": 1792,
+      "translated_keys": 1792,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 1792,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "energymeter": {
+      "en_keys": 90,
+      "translated_keys": 26,
+      "coverage_pct": 28.89,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 11,
+      "from_cfpa_en_val": 15,
+      "missing_keys": 64
+    },
+    "epitaphs": {
+      "en_keys": 90,
+      "translated_keys": 3,
+      "coverage_pct": 3.33,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 3,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 87
+    },
+    "euphoria_patcher": {
+      "en_keys": 21,
+      "translated_keys": 17,
+      "coverage_pct": 80.95,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 17,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 4
+    },
+    "evilcraft": {
+      "en_keys": 629,
+      "translated_keys": 628,
+      "coverage_pct": 99.84,
+      "from_builtin_tw": 20,
+      "from_builtin_cn": 608,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 1
+    },
+    "evilcraftcompat": {
+      "en_keys": 29,
+      "translated_keys": 0,
+      "coverage_pct": 0.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 29
+    },
+    "explorerscompass": {
+      "en_keys": 68,
+      "translated_keys": 68,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 68,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "extendedae": {
+      "en_keys": 267,
+      "translated_keys": 252,
+      "coverage_pct": 94.38,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 252,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 15
+    },
+    "extradisks": {
+      "en_keys": 127,
+      "translated_keys": 127,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 28,
+      "from_builtin_cn": 99,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "extremesoundmuffler": {
+      "en_keys": 97,
+      "translated_keys": 23,
+      "coverage_pct": 23.71,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 13,
+      "from_cfpa_en_val": 10,
+      "missing_keys": 74
+    },
+    "fancymenu": {
+      "en_keys": 4347,
+      "translated_keys": 4342,
+      "coverage_pct": 99.88,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 4342,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 5
+    },
+    "farmingforblockheads": {
+      "en_keys": 79,
+      "translated_keys": 47,
+      "coverage_pct": 59.49,
+      "from_builtin_tw": 13,
+      "from_builtin_cn": 5,
+      "from_cfpa_cn": 29,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 32
+    },
+    "forbidden_arcanus": {
+      "en_keys": 305,
+      "translated_keys": 264,
+      "coverage_pct": 86.56,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 138,
+      "from_cfpa_cn": 126,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 41
+    },
+    "forcecraft": {
+      "en_keys": 606,
+      "translated_keys": 194,
+      "coverage_pct": 32.01,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 194,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 412
+    },
+    "framedblocks": {
+      "en_keys": 681,
+      "translated_keys": 107,
+      "coverage_pct": 15.71,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 98,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 9,
+      "missing_keys": 574
+    },
+    "ftbchunks": {
+      "en_keys": 354,
+      "translated_keys": 76,
+      "coverage_pct": 21.47,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 41,
+      "from_cfpa_cn": 22,
+      "from_cfpa_en_val": 13,
+      "missing_keys": 278
+    },
+    "ftbessentials": {
+      "en_keys": 95,
+      "translated_keys": 94,
+      "coverage_pct": 98.95,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 94,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 1
+    },
+    "ftblibrary": {
+      "en_keys": 116,
+      "translated_keys": 113,
+      "coverage_pct": 97.41,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 113,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 3
+    },
+    "ftbquests": {
+      "en_keys": 766,
+      "translated_keys": 645,
+      "coverage_pct": 84.2,
+      "from_builtin_tw": 511,
+      "from_builtin_cn": 132,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 2,
+      "missing_keys": 121
+    },
+    "ftbteams": {
+      "en_keys": 124,
+      "translated_keys": 88,
+      "coverage_pct": 70.97,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 86,
+      "from_cfpa_en_val": 2,
+      "missing_keys": 36
+    },
+    "ftbultimine": {
+      "en_keys": 89,
+      "translated_keys": 89,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 89,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "functionalstorage": {
+      "en_keys": 166,
+      "translated_keys": 164,
+      "coverage_pct": 98.8,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 164,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 2
+    },
+    "gateways": {
+      "en_keys": 100,
+      "translated_keys": 96,
+      "coverage_pct": 96.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 96,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 4
+    },
+    "generatorgalore": {
+      "en_keys": 75,
+      "translated_keys": 71,
+      "coverage_pct": 94.67,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 70,
+      "from_cfpa_en_val": 1,
+      "missing_keys": 4
+    },
+    "geore": {
+      "en_keys": 457,
+      "translated_keys": 455,
+      "coverage_pct": 99.56,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 455,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 2
+    },
+    "guideme": {
+      "en_keys": 36,
+      "translated_keys": 36,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 35,
+      "from_cfpa_en_val": 1,
+      "missing_keys": 0
+    },
+    "hostilenetworks": {
+      "en_keys": 279,
+      "translated_keys": 278,
+      "coverage_pct": 99.64,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 101,
+      "from_cfpa_cn": 176,
+      "from_cfpa_en_val": 1,
+      "missing_keys": 1
+    },
+    "iceandfire": {
+      "en_keys": 1935,
+      "translated_keys": 1933,
+      "coverage_pct": 99.9,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 1933,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 2
+    },
+    "integratedcrafting": {
+      "en_keys": 137,
+      "translated_keys": 110,
+      "coverage_pct": 80.29,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 109,
+      "from_cfpa_cn": 1,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 27
+    },
+    "integrateddynamics": {
+      "en_keys": 1950,
+      "translated_keys": 1554,
+      "coverage_pct": 79.69,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 971,
+      "from_cfpa_cn": 546,
+      "from_cfpa_en_val": 37,
+      "missing_keys": 396
+    },
+    "integrateddynamicscompat": {
+      "en_keys": 213,
+      "translated_keys": 205,
+      "coverage_pct": 96.24,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 205,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 8
+    },
+    "integratedterminals": {
+      "en_keys": 236,
+      "translated_keys": 167,
+      "coverage_pct": 70.76,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 164,
+      "from_cfpa_en_val": 3,
+      "missing_keys": 69
+    },
+    "integratedterminalscompat": {
+      "en_keys": 19,
+      "translated_keys": 12,
+      "coverage_pct": 63.16,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 12,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 7
+    },
+    "integratedtunnels": {
+      "en_keys": 501,
+      "translated_keys": 482,
+      "coverage_pct": 96.21,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 362,
+      "from_cfpa_cn": 110,
+      "from_cfpa_en_val": 10,
+      "missing_keys": 19
+    },
+    "integratedtunnelscompat": {
+      "en_keys": 0,
+      "translated_keys": 0,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "inventoryessentials": {
+      "en_keys": 45,
+      "translated_keys": 16,
+      "coverage_pct": 35.56,
+      "from_builtin_tw": 11,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 5,
+      "missing_keys": 29
+    },
+    "iris": {
+      "en_keys": 73,
+      "translated_keys": 67,
+      "coverage_pct": 91.78,
+      "from_builtin_tw": 66,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 1,
+      "missing_keys": 6
+    },
+    "iris_search": {
+      "en_keys": 13,
+      "translated_keys": 13,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 13,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "ironfurnaces": {
+      "en_keys": 157,
+      "translated_keys": 156,
+      "coverage_pct": 99.36,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 156,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 1
+    },
+    "ironjetpacks": {
+      "en_keys": 41,
+      "translated_keys": 41,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 39,
+      "from_cfpa_cn": 2,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "irons_artifice": {
+      "en_keys": 214,
+      "translated_keys": 190,
+      "coverage_pct": 88.79,
+      "from_builtin_tw": 123,
+      "from_builtin_cn": 67,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 24
+    },
+    "irons_jewelry": {
+      "en_keys": 262,
+      "translated_keys": 220,
+      "coverage_pct": 83.97,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 220,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 42
+    },
+    "itemcollectors": {
+      "en_keys": 15,
+      "translated_keys": 15,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 15,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "jade": {
+      "en_keys": 499,
+      "translated_keys": 494,
+      "coverage_pct": 99.0,
+      "from_builtin_tw": 491,
+      "from_builtin_cn": 3,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 5
+    },
+    "jei": {
+      "en_keys": 649,
+      "translated_keys": 272,
+      "coverage_pct": 41.91,
+      "from_builtin_tw": 161,
+      "from_builtin_cn": 105,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 6,
+      "missing_keys": 377
+    },
+    "journeymap": {
+      "en_keys": 1399,
+      "translated_keys": 1399,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 1396,
+      "from_builtin_cn": 3,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "jupiter": {
+      "en_keys": 45,
+      "translated_keys": 45,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 45,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "justdirethings": {
+      "en_keys": 492,
+      "translated_keys": 487,
+      "coverage_pct": 98.98,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 487,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 5
+    },
+    "justenoughprofessions": {
+      "en_keys": 1,
+      "translated_keys": 1,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 1,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "justzoom": {
+      "en_keys": 72,
+      "translated_keys": 68,
+      "coverage_pct": 94.44,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 68,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 4
+    },
+    "keybindbundles": {
+      "en_keys": 27,
+      "translated_keys": 25,
+      "coverage_pct": 92.59,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 25,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 2
+    },
+    "keybindspurger": {
+      "en_keys": 4,
+      "translated_keys": 4,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 4,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "laserio": {
+      "en_keys": 97,
+      "translated_keys": 97,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 73,
+      "from_cfpa_cn": 24,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "little_big_redstone": {
+      "en_keys": 312,
+      "translated_keys": 305,
+      "coverage_pct": 97.76,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 287,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 18,
+      "missing_keys": 7
+    },
+    "livingthings": {
+      "en_keys": 106,
+      "translated_keys": 106,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 106,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "logisticsnetworks": {
+      "en_keys": 797,
+      "translated_keys": 468,
+      "coverage_pct": 58.72,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 468,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 329
+    },
+    "lollipop": {
+      "en_keys": 50,
+      "translated_keys": 50,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 50,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "lootr": {
+      "en_keys": 262,
+      "translated_keys": 262,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 262,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "mahoutsukai": {
+      "en_keys": 1928,
+      "translated_keys": 1843,
+      "coverage_pct": 95.59,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 1843,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 85
+    },
+    "matc": {
+      "en_keys": 40,
+      "translated_keys": 7,
+      "coverage_pct": 17.5,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 6,
+      "from_cfpa_en_val": 1,
+      "missing_keys": 33
+    },
+    "mcjtylib": {
+      "en_keys": 3,
+      "translated_keys": 3,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 3,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "mcwbridges": {
+      "en_keys": 156,
+      "translated_keys": 150,
+      "coverage_pct": 96.15,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 150,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 6
+    },
+    "mcwdoors": {
+      "en_keys": 288,
+      "translated_keys": 266,
+      "coverage_pct": 92.36,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 266,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 22
+    },
+    "mcwfences": {
+      "en_keys": 192,
+      "translated_keys": 192,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 192,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "mcwfurnitures": {
+      "en_keys": 723,
+      "translated_keys": 605,
+      "coverage_pct": 83.68,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 605,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 118
+    },
+    "mcwlights": {
+      "en_keys": 149,
+      "translated_keys": 146,
+      "coverage_pct": 97.99,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 146,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 3
+    },
+    "mcwroofs": {
+      "en_keys": 624,
+      "translated_keys": 610,
+      "coverage_pct": 97.76,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 610,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 14
+    },
+    "mcwstairs": {
+      "en_keys": 236,
+      "translated_keys": 228,
+      "coverage_pct": 96.61,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 228,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 8
+    },
+    "mcwtrpdoors": {
+      "en_keys": 217,
+      "translated_keys": 201,
+      "coverage_pct": 92.63,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 201,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 16
+    },
+    "mcwwindows": {
+      "en_keys": 344,
+      "translated_keys": 326,
+      "coverage_pct": 94.77,
+      "from_builtin_tw": 80,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 246,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 18
+    },
+    "measurements": {
+      "en_keys": 15,
+      "translated_keys": 15,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 15,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "merequester": {
+      "en_keys": 27,
+      "translated_keys": 27,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 23,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 4,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "mffs": {
+      "en_keys": 186,
+      "translated_keys": 183,
+      "coverage_pct": 98.39,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 183,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 3
+    },
+    "mininggadgets": {
+      "en_keys": 86,
+      "translated_keys": 86,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 65,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 21,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "moderndynamics": {
+      "en_keys": 72,
+      "translated_keys": 72,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 61,
+      "from_cfpa_cn": 11,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "modernfix": {
+      "en_keys": 155,
+      "translated_keys": 132,
+      "coverage_pct": 85.16,
+      "from_builtin_tw": 132,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 23
+    },
+    "modonomicon": {
+      "en_keys": 731,
+      "translated_keys": 217,
+      "coverage_pct": 29.69,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 217,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 514
+    },
+    "modularrouters": {
+      "en_keys": 371,
+      "translated_keys": 367,
+      "coverage_pct": 98.92,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 334,
+      "from_cfpa_cn": 33,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 4
+    },
+    "moreoverlays": {
+      "en_keys": 40,
+      "translated_keys": 35,
+      "coverage_pct": 87.5,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 35,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 5
+    },
+    "morered": {
+      "en_keys": 152,
+      "translated_keys": 31,
+      "coverage_pct": 20.39,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 17,
+      "from_cfpa_cn": 11,
+      "from_cfpa_en_val": 3,
+      "missing_keys": 121
+    },
+    "mysticalagradditions": {
+      "en_keys": 113,
+      "translated_keys": 104,
+      "coverage_pct": 92.04,
+      "from_builtin_tw": 39,
+      "from_builtin_cn": 65,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 9
+    },
+    "mysticalagriculture": {
+      "en_keys": 766,
+      "translated_keys": 742,
+      "coverage_pct": 96.87,
+      "from_builtin_tw": 431,
+      "from_builtin_cn": 190,
+      "from_cfpa_cn": 119,
+      "from_cfpa_en_val": 2,
+      "missing_keys": 24
+    },
+    "mysticalautomation": {
+      "en_keys": 42,
+      "translated_keys": 42,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 42,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "naturescompass": {
+      "en_keys": 44,
+      "translated_keys": 44,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 44,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "neovitae": {
+      "en_keys": 3761,
+      "translated_keys": 3739,
+      "coverage_pct": 99.42,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 3739,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 22
+    },
+    "occultism": {
+      "en_keys": 4341,
+      "translated_keys": 3899,
+      "coverage_pct": 89.82,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 3790,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 109,
+      "missing_keys": 442
+    },
+    "oritech": {
+      "en_keys": 1409,
+      "translated_keys": 1394,
+      "coverage_pct": 98.94,
+      "from_builtin_tw": 1393,
+      "from_builtin_cn": 1,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 15
+    },
+    "patchouli": {
+      "en_keys": 92,
+      "translated_keys": 92,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 88,
+      "from_cfpa_cn": 3,
+      "from_cfpa_en_val": 1,
+      "missing_keys": 0
+    },
+    "pipe_connector": {
+      "en_keys": 99,
+      "translated_keys": 62,
+      "coverage_pct": 62.63,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 62,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 37
+    },
+    "pipez": {
+      "en_keys": 84,
+      "translated_keys": 84,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 83,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 1,
+      "missing_keys": 0
+    },
+    "placebo": {
+      "en_keys": 6,
+      "translated_keys": 6,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 6,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "playershells": {
+      "en_keys": 49,
+      "translated_keys": 41,
+      "coverage_pct": 83.67,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 41,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 8
+    },
+    "potionsmaster": {
+      "en_keys": 15,
+      "translated_keys": 15,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 11,
+      "from_cfpa_cn": 4,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "powah": {
+      "en_keys": 190,
+      "translated_keys": 189,
+      "coverage_pct": 99.47,
+      "from_builtin_tw": 177,
+      "from_builtin_cn": 12,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 1
+    },
+    "productivebees": {
+      "en_keys": 1155,
+      "translated_keys": 1113,
+      "coverage_pct": 96.36,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 1097,
+      "from_cfpa_cn": 7,
+      "from_cfpa_en_val": 9,
+      "missing_keys": 42
+    },
+    "productivefarming": {
+      "en_keys": 870,
+      "translated_keys": 847,
+      "coverage_pct": 97.36,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 846,
+      "from_cfpa_en_val": 1,
+      "missing_keys": 23
+    },
+    "productivemetalworks": {
+      "en_keys": 377,
+      "translated_keys": 316,
+      "coverage_pct": 83.82,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 301,
+      "from_cfpa_cn": 12,
+      "from_cfpa_en_val": 3,
+      "missing_keys": 61
+    },
+    "productivetrees": {
+      "en_keys": 4145,
+      "translated_keys": 3842,
+      "coverage_pct": 92.69,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 3832,
+      "from_cfpa_en_val": 10,
+      "missing_keys": 303
+    },
+    "pylons": {
+      "en_keys": 94,
+      "translated_keys": 84,
+      "coverage_pct": 89.36,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 47,
+      "from_cfpa_cn": 37,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 10
+    },
+    "quarryplus": {
+      "en_keys": 241,
+      "translated_keys": 241,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 241,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "railcraft": {
+      "en_keys": 1156,
+      "translated_keys": 1079,
+      "coverage_pct": 93.34,
+      "from_builtin_tw": 916,
+      "from_builtin_cn": 153,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 10,
+      "missing_keys": 77
+    },
+    "rangedpumps": {
+      "en_keys": 9,
+      "translated_keys": 9,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 9,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "refinedstorage": {
+      "en_keys": 781,
+      "translated_keys": 779,
+      "coverage_pct": 99.74,
+      "from_builtin_tw": 776,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 3,
+      "missing_keys": 2
+    },
+    "refinedstorage_curios_integration": {
+      "en_keys": 1,
+      "translated_keys": 1,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 1,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "refinedstorage_jei_integration": {
+      "en_keys": 11,
+      "translated_keys": 11,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 11,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "refinedstorage_quartz_arsenal": {
+      "en_keys": 23,
+      "translated_keys": 23,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 22,
+      "from_builtin_cn": 1,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "refinedtypes": {
+      "en_keys": 223,
+      "translated_keys": 164,
+      "coverage_pct": 73.54,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 164,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 59
+    },
+    "regions_unexplored": {
+      "en_keys": 967,
+      "translated_keys": 831,
+      "coverage_pct": 85.94,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 469,
+      "from_cfpa_cn": 325,
+      "from_cfpa_en_val": 37,
+      "missing_keys": 136
+    },
+    "reliquary": {
+      "en_keys": 552,
+      "translated_keys": 397,
+      "coverage_pct": 71.92,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 359,
+      "from_cfpa_cn": 1,
+      "from_cfpa_en_val": 37,
+      "missing_keys": 155
+    },
+    "rftoolsbase": {
+      "en_keys": 55,
+      "translated_keys": 55,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 55,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "rftoolsbuilder": {
+      "en_keys": 98,
+      "translated_keys": 94,
+      "coverage_pct": 95.92,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 92,
+      "from_cfpa_en_val": 2,
+      "missing_keys": 4
+    },
+    "rftoolspower": {
+      "en_keys": 65,
+      "translated_keys": 65,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 65,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "rftoolsutility": {
+      "en_keys": 245,
+      "translated_keys": 242,
+      "coverage_pct": 98.78,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 242,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 3
+    },
+    "rootsclassic": {
+      "en_keys": 496,
+      "translated_keys": 460,
+      "coverage_pct": 92.74,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 453,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 7,
+      "missing_keys": 36
+    },
+    "routers": {
+      "en_keys": 160,
+      "translated_keys": 32,
+      "coverage_pct": 20.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 23,
+      "from_cfpa_cn": 4,
+      "from_cfpa_en_val": 5,
+      "missing_keys": 128
+    },
+    "searchables": {
+      "en_keys": 2,
+      "translated_keys": 2,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 1,
+      "from_builtin_cn": 1,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "sfm": {
+      "en_keys": 277,
+      "translated_keys": 276,
+      "coverage_pct": 99.64,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 276,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 1
+    },
+    "sgearmetalworks": {
+      "en_keys": 139,
+      "translated_keys": 117,
+      "coverage_pct": 84.17,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 117,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 22
+    },
+    "silentgear": {
+      "en_keys": 1200,
+      "translated_keys": 1060,
+      "coverage_pct": 88.33,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 610,
+      "from_cfpa_cn": 440,
+      "from_cfpa_en_val": 10,
+      "missing_keys": 140
+    },
+    "silentgems": {
+      "en_keys": 117,
+      "translated_keys": 115,
+      "coverage_pct": 98.29,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 115,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 2
+    },
+    "silentlib": {
+      "en_keys": 5,
+      "translated_keys": 5,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 5,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "simplebackups": {
+      "en_keys": 42,
+      "translated_keys": 6,
+      "coverage_pct": 14.29,
+      "from_builtin_tw": 6,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 36
+    },
+    "simplemagnets": {
+      "en_keys": 38,
+      "translated_keys": 38,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 38,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "sodium-extra": {
+      "en_keys": 422,
+      "translated_keys": 380,
+      "coverage_pct": 90.05,
+      "from_builtin_tw": 380,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 42
+    },
+    "solcarrot": {
+      "en_keys": 64,
+      "translated_keys": 61,
+      "coverage_pct": 95.31,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 60,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 1,
+      "missing_keys": 3
+    },
+    "sophisticatedbackpacks": {
+      "en_keys": 410,
+      "translated_keys": 410,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 179,
+      "from_builtin_cn": 231,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "sophisticatedcore": {
+      "en_keys": 320,
+      "translated_keys": 317,
+      "coverage_pct": 99.06,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 317,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 3
+    },
+    "sophisticatedstorage": {
+      "en_keys": 442,
+      "translated_keys": 390,
+      "coverage_pct": 88.24,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 390,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 52
+    },
+    "sophisticatedstorageinmotion": {
+      "en_keys": 8,
+      "translated_keys": 8,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 8,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "starcatcher": {
+      "en_keys": 1720,
+      "translated_keys": 1450,
+      "coverage_pct": 84.3,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 1450,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 270
+    },
+    "strainers": {
+      "en_keys": 96,
+      "translated_keys": 42,
+      "coverage_pct": 43.75,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 34,
+      "from_cfpa_en_val": 8,
+      "missing_keys": 54
+    },
+    "terralith": {
+      "en_keys": 144,
+      "translated_keys": 144,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 144,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "thaumaturge": {
+      "en_keys": 2738,
+      "translated_keys": 2642,
+      "coverage_pct": 96.49,
+      "from_builtin_tw": 2642,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 96
+    },
+    "the_bumblezone": {
+      "en_keys": 1854,
+      "translated_keys": 1799,
+      "coverage_pct": 97.03,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 1795,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 4,
+      "missing_keys": 55
+    },
+    "theurgy": {
+      "en_keys": 2873,
+      "translated_keys": 2873,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 2873,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "tiab": {
+      "en_keys": 5,
+      "translated_keys": 3,
+      "coverage_pct": 60.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 3,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 2
+    },
+    "titanium": {
+      "en_keys": 53,
+      "translated_keys": 53,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 53,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "toastcontrol": {
+      "en_keys": 2,
+      "translated_keys": 2,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 1,
+      "from_cfpa_en_val": 1,
+      "missing_keys": 0
+    },
+    "toolbelt": {
+      "en_keys": 26,
+      "translated_keys": 13,
+      "coverage_pct": 50.0,
+      "from_builtin_tw": 13,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 13
+    },
+    "transmog": {
+      "en_keys": 25,
+      "translated_keys": 14,
+      "coverage_pct": 56.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 14,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 11
+    },
+    "trashcans": {
+      "en_keys": 34,
+      "translated_keys": 32,
+      "coverage_pct": 94.12,
+      "from_builtin_tw": 32,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 2
+    },
+    "trashslot": {
+      "en_keys": 27,
+      "translated_keys": 25,
+      "coverage_pct": 92.59,
+      "from_builtin_tw": 22,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 1,
+      "from_cfpa_en_val": 2,
+      "missing_keys": 2
+    },
+    "twilightforest": {
+      "en_keys": 2018,
+      "translated_keys": 2007,
+      "coverage_pct": 99.45,
+      "from_builtin_tw": 1535,
+      "from_builtin_cn": 470,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 2,
+      "missing_keys": 11
+    },
+    "undergarden": {
+      "en_keys": 791,
+      "translated_keys": 694,
+      "coverage_pct": 87.74,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 486,
+      "from_cfpa_cn": 181,
+      "from_cfpa_en_val": 27,
+      "missing_keys": 97
+    },
+    "universalgrid": {
+      "en_keys": 16,
+      "translated_keys": 16,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 16,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "utilitarian": {
+      "en_keys": 124,
+      "translated_keys": 78,
+      "coverage_pct": 62.9,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 77,
+      "from_cfpa_cn": 1,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 46
+    },
+    "waystones": {
+      "en_keys": 315,
+      "translated_keys": 305,
+      "coverage_pct": 96.83,
+      "from_builtin_tw": 60,
+      "from_builtin_cn": 245,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 10
+    },
+    "witchery": {
+      "en_keys": 2347,
+      "translated_keys": 1356,
+      "coverage_pct": 57.78,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 979,
+      "from_cfpa_en_val": 377,
+      "missing_keys": 991
+    },
+    "wstweaks": {
+      "en_keys": 2,
+      "translated_keys": 2,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 2,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    },
+    "xnet": {
+      "en_keys": 188,
+      "translated_keys": 186,
+      "coverage_pct": 98.94,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 0,
+      "from_cfpa_cn": 186,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 2
+    },
+    "z_core": {
+      "en_keys": 8,
+      "translated_keys": 8,
+      "coverage_pct": 100.0,
+      "from_builtin_tw": 0,
+      "from_builtin_cn": 8,
+      "from_cfpa_cn": 0,
+      "from_cfpa_en_val": 0,
+      "missing_keys": 0
+    }
+  },
+  "mods": [
+    {
+      "mod_id": "thaumaturge",
+      "display_name": "Thaumaturge",
+      "status_tier": "1_內建繁中完整",
+      "jar_name": "thaumaturge-26.1.2-NeoForge-1.1.0.jar",
+      "namespaces": [
+        "thaumaturge"
+      ],
+      "en_keys": 2738,
+      "translated_keys": 2642,
+      "missing_keys": 96,
+      "coverage_pct": 96.49
+    },
+    {
+      "mod_id": "oritech",
+      "display_name": "Oritech",
+      "status_tier": "1_內建繁中完整",
+      "jar_name": "oritech-2.0.0-exp15.jar",
+      "namespaces": [
+        "oritech"
+      ],
+      "en_keys": 1409,
+      "translated_keys": 1394,
+      "missing_keys": 15,
+      "coverage_pct": 98.94
+    },
+    {
+      "mod_id": "journeymap",
+      "display_name": "Journeymap",
+      "status_tier": "1_內建繁中完整",
+      "jar_name": "journeymap-neoforge-26.1.2-6.0.11.jar",
+      "namespaces": [
+        "journeymap"
+      ],
+      "en_keys": 1399,
+      "translated_keys": 1399,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "ae2",
+      "display_name": "Applied Energistics 2",
+      "status_tier": "1_內建繁中完整",
+      "jar_name": "appliedenergistics2-26.1.14-beta.jar",
+      "namespaces": [
+        "ae2"
+      ],
+      "en_keys": 1019,
+      "translated_keys": 1018,
+      "missing_keys": 1,
+      "coverage_pct": 99.9
+    },
+    {
+      "mod_id": "refinedstorage",
+      "display_name": "Refined Storage",
+      "status_tier": "1_內建繁中完整",
+      "jar_name": "refinedstorage-neoforge-3.2.1.jar",
+      "namespaces": [
+        "refinedstorage"
+      ],
+      "en_keys": 781,
+      "translated_keys": 779,
+      "missing_keys": 2,
+      "coverage_pct": 99.74
+    },
+    {
+      "mod_id": "enderio",
+      "display_name": "Ender IO",
+      "status_tier": "1_內建繁中完整",
+      "jar_name": "enderio-9.0.7-alpha.jar",
+      "namespaces": [
+        "enderio"
+      ],
+      "en_keys": 605,
+      "translated_keys": 591,
+      "missing_keys": 14,
+      "coverage_pct": 97.69
+    },
+    {
+      "mod_id": "jade",
+      "display_name": "Jade",
+      "status_tier": "1_內建繁中完整",
+      "jar_name": "Jade-mc26.1-NeoForge-26.1.12.jar",
+      "namespaces": [
+        "jade"
+      ],
+      "en_keys": 499,
+      "translated_keys": 494,
+      "missing_keys": 5,
+      "coverage_pct": 99.0
+    },
+    {
+      "mod_id": "sodium_extra",
+      "display_name": "Sodium Extra",
+      "status_tier": "1_內建繁中完整",
+      "jar_name": "sodium-extra-neoforge-0.9.5+mc26.1.2.jar",
+      "namespaces": [
+        "sodium-extra"
+      ],
+      "en_keys": 422,
+      "translated_keys": 380,
+      "missing_keys": 42,
+      "coverage_pct": 90.05
+    },
+    {
+      "mod_id": "lootr",
+      "display_name": "Lootr",
+      "status_tier": "1_內建繁中完整",
+      "jar_name": "lootr-neoforge-26.1.2-1.23.38.123.jar",
+      "namespaces": [
+        "lootr"
+      ],
+      "en_keys": 262,
+      "translated_keys": 262,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "advanced_ae",
+      "display_name": "Advanced AE",
+      "status_tier": "1_內建繁中完整",
+      "jar_name": "AdvancedAE-26.1.7.jar",
+      "namespaces": [
+        "advanced_ae"
+      ],
+      "en_keys": 245,
+      "translated_keys": 245,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "quarryplus",
+      "display_name": "QuarryPlus",
+      "status_tier": "1_內建繁中完整",
+      "jar_name": "AdditionalEnchantedMiner-26.1.2-neoforge-26.12.173.jar",
+      "namespaces": [
+        "quarryplus"
+      ],
+      "en_keys": 241,
+      "translated_keys": 241,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "mcwfences",
+      "display_name": "Macaw's Fences and Walls",
+      "status_tier": "1_內建繁中完整",
+      "jar_name": "mcw-fences-1.2.1-mc26.1neoforge.jar",
+      "namespaces": [
+        "mcwfences"
+      ],
+      "en_keys": 192,
+      "translated_keys": 192,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "classicpipes",
+      "display_name": "Classic Pipes",
+      "status_tier": "1_內建繁中完整",
+      "jar_name": "classicpipes-neoforge-26.1.2-1.1.7.jar",
+      "namespaces": [
+        "classicpipes"
+      ],
+      "en_keys": 173,
+      "translated_keys": 173,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "terralith",
+      "display_name": "Terralith",
+      "status_tier": "1_內建繁中完整",
+      "jar_name": "Terralith_26.1_v2.6.1_Neoforge.jar",
+      "namespaces": [
+        "terralith"
+      ],
+      "en_keys": 144,
+      "translated_keys": 144,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "constructionstick",
+      "display_name": "Construction Sticks",
+      "status_tier": "1_內建繁中完整",
+      "jar_name": "ConstructionSticks-26.1.2-3.2.1.jar",
+      "namespaces": [
+        "constructionstick"
+      ],
+      "en_keys": 142,
+      "translated_keys": 139,
+      "missing_keys": 3,
+      "coverage_pct": 97.89
+    },
+    {
+      "mod_id": "iris",
+      "display_name": "Iris",
+      "status_tier": "1_內建繁中完整",
+      "jar_name": "iris-neoforge-1.11.4+mc26.1.2.jar",
+      "namespaces": [
+        "iris"
+      ],
+      "en_keys": 73,
+      "translated_keys": 67,
+      "missing_keys": 6,
+      "coverage_pct": 91.78
+    },
+    {
+      "mod_id": "explorerscompass",
+      "display_name": "Explorer's Compass",
+      "status_tier": "1_內建繁中完整",
+      "jar_name": "ExplorersCompass-26.1-3.3.0-neoforge.jar",
+      "namespaces": [
+        "explorerscompass"
+      ],
+      "en_keys": 68,
+      "translated_keys": 68,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "cloth_config",
+      "display_name": "Cloth Config v26.1 API",
+      "status_tier": "1_內建繁中完整",
+      "jar_name": "cloth-config-26.1.154.jar",
+      "namespaces": [
+        "cloth-config2"
+      ],
+      "en_keys": 49,
+      "translated_keys": 49,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "curios",
+      "display_name": "Curios API",
+      "status_tier": "1_內建繁中完整",
+      "jar_name": "curios-neoforge-15.0.0+26.1.2.jar",
+      "namespaces": [
+        "curios"
+      ],
+      "en_keys": 48,
+      "translated_keys": 48,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "naturescompass",
+      "display_name": "Nature's Compass",
+      "status_tier": "1_內建繁中完整",
+      "jar_name": "NaturesCompass-26.1-3.3.0-neoforge.jar",
+      "namespaces": [
+        "naturescompass"
+      ],
+      "en_keys": 44,
+      "translated_keys": 44,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "trashcans",
+      "display_name": "Trash Cans",
+      "status_tier": "1_內建繁中完整",
+      "jar_name": "trashcans-1.1.2a-neoforge-mc26.1.jar",
+      "namespaces": [
+        "trashcans"
+      ],
+      "en_keys": 34,
+      "translated_keys": 32,
+      "missing_keys": 2,
+      "coverage_pct": 94.12
+    },
+    {
+      "mod_id": "easy_villagers",
+      "display_name": "Easy Villagers",
+      "status_tier": "1_內建繁中完整",
+      "jar_name": "easy-villagers-neoforge-1.1.49+26.1.2.jar",
+      "namespaces": [
+        "easy_villagers"
+      ],
+      "en_keys": 32,
+      "translated_keys": 32,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "elevatorid",
+      "display_name": "ElevatorMod",
+      "status_tier": "1_內建繁中完整",
+      "jar_name": "elevatorid-neoforge-26.1.2-1.16.4.jar",
+      "namespaces": [
+        "elevatorid"
+      ],
+      "en_keys": 29,
+      "translated_keys": 29,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "refinedstorage_quartz_arsenal",
+      "display_name": "Refined Storage - Quartz Arsenal",
+      "status_tier": "1_內建繁中完整",
+      "jar_name": "refinedstorage-quartz-arsenal-neoforge-2.0.6.jar",
+      "namespaces": [
+        "refinedstorage_quartz_arsenal"
+      ],
+      "en_keys": 23,
+      "translated_keys": 23,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "appleskin",
+      "display_name": "AppleSkin",
+      "status_tier": "1_內建繁中完整",
+      "jar_name": "appleskin-neoforge-mc26.1-3.0.9.jar",
+      "namespaces": [
+        "appleskin"
+      ],
+      "en_keys": 22,
+      "translated_keys": 22,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "refinedstorage_jei_integration",
+      "display_name": "Refined Storage - JEI Integration",
+      "status_tier": "1_內建繁中完整",
+      "jar_name": "refinedstorage-jei-integration-neoforge-2.0.1.jar",
+      "namespaces": [
+        "refinedstorage_jei_integration"
+      ],
+      "en_keys": 11,
+      "translated_keys": 11,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "ae2importexportcard",
+      "display_name": "AE2 Import Export Card",
+      "status_tier": "1_內建繁中完整",
+      "jar_name": "ae2importexportcard-26.1.2-2.3.1.jar",
+      "namespaces": [
+        "ae2importexportcard"
+      ],
+      "en_keys": 8,
+      "translated_keys": 8,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "easy_piglins",
+      "display_name": "Easy Piglins",
+      "status_tier": "1_內建繁中完整",
+      "jar_name": "easy-piglins-neoforge-1.1.7+26.1.2.jar",
+      "namespaces": [
+        "easy_piglins"
+      ],
+      "en_keys": 5,
+      "translated_keys": 5,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "fancymenu",
+      "display_name": "FancyMenu",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "fancymenu_neoforge_3.11.0_MC_26.1.2.jar",
+      "namespaces": [
+        "fancymenu"
+      ],
+      "en_keys": 4347,
+      "translated_keys": 4342,
+      "missing_keys": 5,
+      "coverage_pct": 99.88
+    },
+    {
+      "mod_id": "neovitae",
+      "display_name": "Neo Vitae",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "neovitae-26.1.2-1.1.54.jar",
+      "namespaces": [
+        "neovitae"
+      ],
+      "en_keys": 3761,
+      "translated_keys": 3739,
+      "missing_keys": 22,
+      "coverage_pct": 99.42
+    },
+    {
+      "mod_id": "theurgy",
+      "display_name": "Theurgy",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "theurgy-26.1.2-neoforge-1.119.0.jar",
+      "namespaces": [
+        "theurgy"
+      ],
+      "en_keys": 2873,
+      "translated_keys": 2873,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "twilightforest",
+      "display_name": "The Twilight Forest",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "twilightforest-26.1.2-4.9.3960-universal.jar",
+      "namespaces": [
+        "twilightforest"
+      ],
+      "en_keys": 2018,
+      "translated_keys": 2007,
+      "missing_keys": 11,
+      "coverage_pct": 99.45
+    },
+    {
+      "mod_id": "iceandfire",
+      "display_name": "Ice And Fire Community Edition",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "IceAndFireCE-2.2.2-26.1.2-neoforge.jar",
+      "namespaces": [
+        "iceandfire"
+      ],
+      "en_keys": 1935,
+      "translated_keys": 1933,
+      "missing_keys": 2,
+      "coverage_pct": 99.9
+    },
+    {
+      "mod_id": "mahoutsukai",
+      "display_name": "Mahou Tsukai",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "mahoutsukai-26.1.2-v1.36.36.jar",
+      "namespaces": [
+        "mahoutsukai"
+      ],
+      "en_keys": 1928,
+      "translated_keys": 1843,
+      "missing_keys": 85,
+      "coverage_pct": 95.59
+    },
+    {
+      "mod_id": "the_bumblezone",
+      "display_name": "The Bumblezone",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "the_bumblezone-7.19.8-26.1.2-neoforge.jar",
+      "namespaces": [
+        "the_bumblezone"
+      ],
+      "en_keys": 1854,
+      "translated_keys": 1799,
+      "missing_keys": 55,
+      "coverage_pct": 97.03
+    },
+    {
+      "mod_id": "energizedpower",
+      "display_name": "Energized Power",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "energizedpower-3.0.11-26.1.x-neoforge.jar",
+      "namespaces": [
+        "energizedpower"
+      ],
+      "en_keys": 1792,
+      "translated_keys": 1792,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "starcatcher",
+      "display_name": "Starcatcher",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "starcatcher-3.3.10.2-NEOFORGE-26.1.2.jar",
+      "namespaces": [
+        "starcatcher"
+      ],
+      "en_keys": 1720,
+      "translated_keys": 1450,
+      "missing_keys": 270,
+      "coverage_pct": 84.3
+    },
+    {
+      "mod_id": "allthecompressed",
+      "display_name": "AllTheCompressed",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "allthecompressed-26.1.2-5.0.1.jar",
+      "namespaces": [
+        "allthecompressed"
+      ],
+      "en_keys": 1580,
+      "translated_keys": 1553,
+      "missing_keys": 27,
+      "coverage_pct": 98.29
+    },
+    {
+      "mod_id": "betterblockz",
+      "display_name": "BetterBlockZ",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "betterblockz-0.3.3-26.1.2-neoforge.jar",
+      "namespaces": [
+        "betterblockz"
+      ],
+      "en_keys": 1487,
+      "translated_keys": 1356,
+      "missing_keys": 131,
+      "coverage_pct": 91.19
+    },
+    {
+      "mod_id": "railcraft",
+      "display_name": "Railcraft Reborn",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "railcraft-reborn-26.1.2-1.4.13.jar",
+      "namespaces": [
+        "railcraft"
+      ],
+      "en_keys": 1156,
+      "translated_keys": 1079,
+      "missing_keys": 77,
+      "coverage_pct": 93.34
+    },
+    {
+      "mod_id": "productivebees",
+      "display_name": "Productive Bees",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "productivebees-26.1.2-15.6.0.jar",
+      "namespaces": [
+        "productivebees"
+      ],
+      "en_keys": 1155,
+      "translated_keys": 1113,
+      "missing_keys": 42,
+      "coverage_pct": 96.36
+    },
+    {
+      "mod_id": "apotheosis",
+      "display_name": "Apotheosis",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "Apotheosis-26.1.2-9.1.0.jar",
+      "namespaces": [
+        "apotheosis"
+      ],
+      "en_keys": 802,
+      "translated_keys": 777,
+      "missing_keys": 25,
+      "coverage_pct": 96.88
+    },
+    {
+      "mod_id": "evilcraft",
+      "display_name": "EvilCraft",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "evilcraft-26.1.2-neoforge-1.2.113-1242.jar",
+      "namespaces": [
+        "evilcraft",
+        "evilcraftcompat"
+      ],
+      "en_keys": 658,
+      "translated_keys": 628,
+      "missing_keys": 30,
+      "coverage_pct": 95.44
+    },
+    {
+      "mod_id": "croptopia",
+      "display_name": "Croptopia",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "croptopia-neoforge-26.1.2-4.3.2.jar",
+      "namespaces": [
+        "croptopia"
+      ],
+      "en_keys": 643,
+      "translated_keys": 611,
+      "missing_keys": 32,
+      "coverage_pct": 95.02
+    },
+    {
+      "mod_id": "artifacts",
+      "display_name": "Artifacts",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "artifacts-neoforge-15.1.3.jar",
+      "namespaces": [
+        "artifacts"
+      ],
+      "en_keys": 557,
+      "translated_keys": 549,
+      "missing_keys": 8,
+      "coverage_pct": 98.56
+    },
+    {
+      "mod_id": "rootsclassic",
+      "display_name": "Roots Classic",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "RootsClassic-26.1.2-1.6.7.jar",
+      "namespaces": [
+        "rootsclassic"
+      ],
+      "en_keys": 496,
+      "translated_keys": 460,
+      "missing_keys": 36,
+      "coverage_pct": 92.74
+    },
+    {
+      "mod_id": "justdirethings",
+      "display_name": "Just Dire Things",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "justdirethings-1.6.11.jar",
+      "namespaces": [
+        "justdirethings"
+      ],
+      "en_keys": 492,
+      "translated_keys": 487,
+      "missing_keys": 5,
+      "coverage_pct": 98.98
+    },
+    {
+      "mod_id": "sophisticatedstorage",
+      "display_name": "Sophisticated Storage",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "sophisticatedstorage-26.1.2-1.5.134.2245.jar",
+      "namespaces": [
+        "sophisticatedstorage"
+      ],
+      "en_keys": 442,
+      "translated_keys": 390,
+      "missing_keys": 52,
+      "coverage_pct": 88.24
+    },
+    {
+      "mod_id": "apothic_enchanting",
+      "display_name": "Apothic Enchanting",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "ApothicEnchanting-26.1.2-2.1.0.jar",
+      "namespaces": [
+        "apothic_enchanting"
+      ],
+      "en_keys": 427,
+      "translated_keys": 417,
+      "missing_keys": 10,
+      "coverage_pct": 97.66
+    },
+    {
+      "mod_id": "sophisticatedbackpacks",
+      "display_name": "Sophisticated Backpacks",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "sophisticatedbackpacks-26.1.2-3.26.23.2262.jar",
+      "namespaces": [
+        "sophisticatedbackpacks"
+      ],
+      "en_keys": 410,
+      "translated_keys": 410,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "modularrouters",
+      "display_name": "Modular Routers",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "modular-routers-26.1.2.2.jar",
+      "namespaces": [
+        "modularrouters"
+      ],
+      "en_keys": 371,
+      "translated_keys": 367,
+      "missing_keys": 4,
+      "coverage_pct": 98.92
+    },
+    {
+      "mod_id": "sophisticatedcore",
+      "display_name": "Sophisticated Core",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "sophisticatedcore-26.1.2-1.5.43.2501.jar",
+      "namespaces": [
+        "sophisticatedcore"
+      ],
+      "en_keys": 320,
+      "translated_keys": 317,
+      "missing_keys": 3,
+      "coverage_pct": 99.06
+    },
+    {
+      "mod_id": "waystones",
+      "display_name": "Waystones",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "waystones-neoforge-26.1.2-26.1.2.18.jar",
+      "namespaces": [
+        "waystones"
+      ],
+      "en_keys": 315,
+      "translated_keys": 305,
+      "missing_keys": 10,
+      "coverage_pct": 96.83
+    },
+    {
+      "mod_id": "cookingforblockheads",
+      "display_name": "Cooking for Blockheads",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "cookingforblockheads-neoforge-26.1.2-26.1.2.7.jar",
+      "namespaces": [
+        "cookingforblockheads"
+      ],
+      "en_keys": 295,
+      "translated_keys": 295,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "aquaculture",
+      "display_name": "Aquaculture 2",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "Aquaculture-26.1.2-2.9.4.jar",
+      "namespaces": [
+        "aquaculture"
+      ],
+      "en_keys": 284,
+      "translated_keys": 269,
+      "missing_keys": 15,
+      "coverage_pct": 94.72
+    },
+    {
+      "mod_id": "sfm",
+      "display_name": "Super Factory Manager (SFM)",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "Super Factory Manager (SFM)-MC26.1.2-4.34.0.jar",
+      "namespaces": [
+        "sfm"
+      ],
+      "en_keys": 277,
+      "translated_keys": 276,
+      "missing_keys": 1,
+      "coverage_pct": 99.64
+    },
+    {
+      "mod_id": "extendedae",
+      "display_name": "ExtendedAE",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "ExtendedAE-26.1-1.1.1-neoforge.jar",
+      "namespaces": [
+        "extendedae"
+      ],
+      "en_keys": 267,
+      "translated_keys": 252,
+      "missing_keys": 15,
+      "coverage_pct": 94.38
+    },
+    {
+      "mod_id": "powah",
+      "display_name": "Powah",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "Powah-7.0.4-alpha.jar",
+      "namespaces": [
+        "lollipop",
+        "powah"
+      ],
+      "en_keys": 240,
+      "translated_keys": 239,
+      "missing_keys": 1,
+      "coverage_pct": 99.58
+    },
+    {
+      "mod_id": "mcwstairs",
+      "display_name": "Macaw's Stairs and Balconies",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "mcw-stairs-1.0.2-mc26.1neoforge.jar",
+      "namespaces": [
+        "mcwstairs"
+      ],
+      "en_keys": 236,
+      "translated_keys": 228,
+      "missing_keys": 8,
+      "coverage_pct": 96.61
+    },
+    {
+      "mod_id": "allthemodium",
+      "display_name": "AllTheModium",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "allthemodium-26.1.2-4.3.0.jar",
+      "namespaces": [
+        "allthemodium"
+      ],
+      "en_keys": 225,
+      "translated_keys": 221,
+      "missing_keys": 4,
+      "coverage_pct": 98.22
+    },
+    {
+      "mod_id": "mcwtrpdoors",
+      "display_name": "Macaw's Trapdoors",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "mcw-trapdoors-1.1.5-mc26.1neoforge.jar",
+      "namespaces": [
+        "mcwtrpdoors"
+      ],
+      "en_keys": 217,
+      "translated_keys": 201,
+      "missing_keys": 16,
+      "coverage_pct": 92.63
+    },
+    {
+      "mod_id": "mffs",
+      "display_name": "Modular Force Field System",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "mffs-5.8.39.jar",
+      "namespaces": [
+        "mffs"
+      ],
+      "en_keys": 186,
+      "translated_keys": 183,
+      "missing_keys": 3,
+      "coverage_pct": 98.39
+    },
+    {
+      "mod_id": "functionalstorage",
+      "display_name": "Functional Storage",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "functionalstorage-26.1.2-1.6.5.jar",
+      "namespaces": [
+        "functionalstorage"
+      ],
+      "en_keys": 166,
+      "translated_keys": 164,
+      "missing_keys": 2,
+      "coverage_pct": 98.8
+    },
+    {
+      "mod_id": "apothic_attributes",
+      "display_name": "Apothic Attributes",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "ApothicAttributes-26.1.2-3.1.0.jar",
+      "namespaces": [
+        "apothic_attributes"
+      ],
+      "en_keys": 164,
+      "translated_keys": 164,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "mcwbridges",
+      "display_name": "Macaw's Bridges",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "mcw-bridges-3.1.2-mc26.1neoforge.jar",
+      "namespaces": [
+        "mcwbridges"
+      ],
+      "en_keys": 156,
+      "translated_keys": 150,
+      "missing_keys": 6,
+      "coverage_pct": 96.15
+    },
+    {
+      "mod_id": "mcwlights",
+      "display_name": "Macaw's Lights and Lamps",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "mcw-lights-1.1.5-mc26.1neoforge.jar",
+      "namespaces": [
+        "mcwlights"
+      ],
+      "en_keys": 149,
+      "translated_keys": 146,
+      "missing_keys": 3,
+      "coverage_pct": 97.99
+    },
+    {
+      "mod_id": "extradisks",
+      "display_name": "Extra Disks",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "ExtraDisks-26.1.1.jar",
+      "namespaces": [
+        "extradisks"
+      ],
+      "en_keys": 127,
+      "translated_keys": 127,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "ftblibrary",
+      "display_name": "FTB Library",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "ftb-library-neoforge-26.1.2.12.jar",
+      "namespaces": [
+        "ftblibrary"
+      ],
+      "en_keys": 116,
+      "translated_keys": 113,
+      "missing_keys": 3,
+      "coverage_pct": 97.41
+    },
+    {
+      "mod_id": "buildinggadgets2",
+      "display_name": "Building Gadgets 2",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "buildinggadgets2-26.1.2.3.jar",
+      "namespaces": [
+        "buildinggadgets2"
+      ],
+      "en_keys": 113,
+      "translated_keys": 111,
+      "missing_keys": 2,
+      "coverage_pct": 98.23
+    },
+    {
+      "mod_id": "mysticalagradditions",
+      "display_name": "Mystical Agradditions",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "MysticalAgradditions-26.1.2-9.0.4.jar",
+      "namespaces": [
+        "mysticalagradditions"
+      ],
+      "en_keys": 113,
+      "translated_keys": 104,
+      "missing_keys": 9,
+      "coverage_pct": 92.04
+    },
+    {
+      "mod_id": "livingthings",
+      "display_name": "Living Things",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "livingthings-neoforge-26.1.2-2.3.2.jar",
+      "namespaces": [
+        "livingthings"
+      ],
+      "en_keys": 106,
+      "translated_keys": 106,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "gateways",
+      "display_name": "Gateways To Eternity",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "GatewaysToEternity-26.1.2-6.0.2.jar",
+      "namespaces": [
+        "gateways"
+      ],
+      "en_keys": 100,
+      "translated_keys": 96,
+      "missing_keys": 4,
+      "coverage_pct": 96.0
+    },
+    {
+      "mod_id": "ftbessentials",
+      "display_name": "FTB Essentials",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "ftb-essentials-neoforge-26.1.2.5.jar",
+      "namespaces": [
+        "ftbessentials"
+      ],
+      "en_keys": 95,
+      "translated_keys": 94,
+      "missing_keys": 1,
+      "coverage_pct": 98.95
+    },
+    {
+      "mod_id": "patchouli",
+      "display_name": "Patchouli",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "patchouli-neoforge-26.1-94.jar",
+      "namespaces": [
+        "patchouli"
+      ],
+      "en_keys": 92,
+      "translated_keys": 92,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "apothic_spawners",
+      "display_name": "Apothic Spawners",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "ApothicSpawners-26.1.2-2.0.1.jar",
+      "namespaces": [
+        "apothic_spawners"
+      ],
+      "en_keys": 89,
+      "translated_keys": 89,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "ftbultimine",
+      "display_name": "FTB Ultimine",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "ftb-ultimine-neoforge-26.1.2.7.jar",
+      "namespaces": [
+        "ftbultimine"
+      ],
+      "en_keys": 89,
+      "translated_keys": 89,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "comforts",
+      "display_name": "Comforts",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "comforts-neoforge-15.0.0+26.1.2.jar",
+      "namespaces": [
+        "comforts"
+      ],
+      "en_keys": 84,
+      "translated_keys": 83,
+      "missing_keys": 1,
+      "coverage_pct": 98.81
+    },
+    {
+      "mod_id": "pipez",
+      "display_name": "Pipez",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "pipez-neoforge-1.2.31+26.1.2.jar",
+      "namespaces": [
+        "pipez"
+      ],
+      "en_keys": 84,
+      "translated_keys": 84,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "justzoom",
+      "display_name": "Just Zoom",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "justzoom_neoforge_3.1.0_MC_26.1.2.jar",
+      "namespaces": [
+        "justzoom"
+      ],
+      "en_keys": 72,
+      "translated_keys": 68,
+      "missing_keys": 4,
+      "coverage_pct": 94.44
+    },
+    {
+      "mod_id": "solcarrot",
+      "display_name": "Spice of Life: Carrot Edition",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "solcarrot-26.1-1.19.0.jar",
+      "namespaces": [
+        "solcarrot"
+      ],
+      "en_keys": 64,
+      "translated_keys": 61,
+      "missing_keys": 3,
+      "coverage_pct": 95.31
+    },
+    {
+      "mod_id": "balm",
+      "display_name": "Balm",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "balm-neoforge-26.1.2-26.1.2.15.jar",
+      "namespaces": [
+        "balm"
+      ],
+      "en_keys": 52,
+      "translated_keys": 47,
+      "missing_keys": 5,
+      "coverage_pct": 90.38
+    },
+    {
+      "mod_id": "drippyloadingscreen",
+      "display_name": "Drippy Loading Screen",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "drippyloadingscreen_neoforge_3.1.5_MC_26.1.2.jar",
+      "namespaces": [
+        "drippyloadingscreen"
+      ],
+      "en_keys": 46,
+      "translated_keys": 45,
+      "missing_keys": 1,
+      "coverage_pct": 97.83
+    },
+    {
+      "mod_id": "jupiter",
+      "display_name": "Jupiter",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "jupiter-2.4.3-26.1.2-universal.jar",
+      "namespaces": [
+        "jupiter"
+      ],
+      "en_keys": 45,
+      "translated_keys": 45,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "ae2wtlib",
+      "display_name": "AE2WTLib",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "ae2wtlib-26.1.3-beta.jar",
+      "namespaces": [
+        "ae2wtlib"
+      ],
+      "en_keys": 44,
+      "translated_keys": 44,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "mysticalautomation",
+      "display_name": "Mystical Automation",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "MysticalAutomation-26.1.2-2.0.8.jar",
+      "namespaces": [
+        "mysticalautomation"
+      ],
+      "en_keys": 42,
+      "translated_keys": 42,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "craftingtweaks",
+      "display_name": "Crafting Tweaks",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "craftingtweaks-neoforge-26.1.2-26.1.2.4.jar",
+      "namespaces": [
+        "craftingtweaks"
+      ],
+      "en_keys": 41,
+      "translated_keys": 37,
+      "missing_keys": 4,
+      "coverage_pct": 90.24
+    },
+    {
+      "mod_id": "ironjetpacks",
+      "display_name": "Iron Jetpacks",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "IronJetpacks-26.1.2-9.0.3.jar",
+      "namespaces": [
+        "ironjetpacks"
+      ],
+      "en_keys": 41,
+      "translated_keys": 41,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "simplemagnets",
+      "display_name": "Simple Magnets",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "simplemagnets-1.1.12-neoforge-mc26.1.jar",
+      "namespaces": [
+        "simplemagnets"
+      ],
+      "en_keys": 38,
+      "translated_keys": 38,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "keybindbundles",
+      "display_name": "KeyBind Bundles",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "keybindbundles-2.1.1.jar",
+      "namespaces": [
+        "keybindbundles"
+      ],
+      "en_keys": 27,
+      "translated_keys": 25,
+      "missing_keys": 2,
+      "coverage_pct": 92.59
+    },
+    {
+      "mod_id": "universalgrid",
+      "display_name": "Universal Grid",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "universalgrid-neoforge-26.1.2-1.0.3.jar",
+      "namespaces": [
+        "universalgrid"
+      ],
+      "en_keys": 16,
+      "translated_keys": 16,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "itemcollectors",
+      "display_name": "Item Collectors",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "itemcollectors-1.1.12a-neoforge-mc26.1.jar",
+      "namespaces": [
+        "itemcollectors"
+      ],
+      "en_keys": 15,
+      "translated_keys": 15,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "iris_search",
+      "display_name": "IrisSearch",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "IrisSearch-1.8.4-neoforge.jar",
+      "namespaces": [
+        "iris_search"
+      ],
+      "en_keys": 13,
+      "translated_keys": 13,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "controlling",
+      "display_name": "Controlling",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "Controlling-neoforge-26.1.2-26.1.2.7.jar",
+      "namespaces": [
+        "controlling"
+      ],
+      "en_keys": 12,
+      "translated_keys": 12,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "rangedpumps",
+      "display_name": "Ranged Pumps",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "rangedpumps-2.0.0.jar",
+      "namespaces": [
+        "rangedpumps"
+      ],
+      "en_keys": 9,
+      "translated_keys": 9,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "sophisticatedstorageinmotion",
+      "display_name": "Sophisticated Storage In Motion",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "sophisticatedstorageinmotion-26.1.2-0.10.39.388.jar",
+      "namespaces": [
+        "sophisticatedstorageinmotion"
+      ],
+      "en_keys": 8,
+      "translated_keys": 8,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "z_core",
+      "display_name": "Z-Core",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "z_core-0.1.3-26.1.2-neoforge.jar",
+      "namespaces": [
+        "z_core"
+      ],
+      "en_keys": 8,
+      "translated_keys": 8,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "placebo",
+      "display_name": "Placebo",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "Placebo-26.1.2-10.0.2.jar",
+      "namespaces": [
+        "placebo"
+      ],
+      "en_keys": 6,
+      "translated_keys": 6,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "silentlib",
+      "display_name": "Silent Lib",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "silent-lib-26.1.2-neoforge-11.2.0.jar",
+      "namespaces": [
+        "silentlib"
+      ],
+      "en_keys": 5,
+      "translated_keys": 5,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "cristellib",
+      "display_name": "Cristel Lib",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "cristellib-neoforge-26.1.2-3.1.13.jar",
+      "namespaces": [
+        "cristellib"
+      ],
+      "en_keys": 4,
+      "translated_keys": 4,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "keybindspurger",
+      "display_name": "KeybindsPurger",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "KeybindsPurger-1.4.0-neoforge-26.1.2.jar",
+      "namespaces": [
+        "keybindspurger"
+      ],
+      "en_keys": 4,
+      "translated_keys": 4,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "bcc",
+      "display_name": "Better Compatibility Checker",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "better-compatability-checker-neoforge-26.1.2.1.jar",
+      "namespaces": [
+        "bcc"
+      ],
+      "en_keys": 2,
+      "translated_keys": 2,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "searchables",
+      "display_name": "Searchables",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "Searchables-neoforge-26.1.2-1.0.2.jar",
+      "namespaces": [
+        "searchables"
+      ],
+      "en_keys": 2,
+      "translated_keys": 2,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "wstweaks",
+      "display_name": "Wither Skeleton Tweaks",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "WitherSkeletonTweaks-26.1.2-11.0.1.jar",
+      "namespaces": [
+        "wstweaks"
+      ],
+      "en_keys": 2,
+      "translated_keys": 2,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "justenoughprofessions",
+      "display_name": "Just Enough Professions (JEP)",
+      "status_tier": "2_內建簡中完整",
+      "jar_name": "JustEnoughProfessions-neoforge-26.1.2-11.0.2.jar",
+      "namespaces": [
+        "justenoughprofessions"
+      ],
+      "en_keys": 1,
+      "translated_keys": 1,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "chisel",
+      "display_name": "Chisel",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "chisel-26.1.2.21.jar",
+      "namespaces": [
+        "chisel"
+      ],
+      "en_keys": 38008,
+      "translated_keys": 11496,
+      "missing_keys": 26512,
+      "coverage_pct": 30.25
+    },
+    {
+      "mod_id": "occultism",
+      "display_name": "Occultism",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "occultism-26.1.2-neoforge-1.266.3.jar",
+      "namespaces": [
+        "occultism"
+      ],
+      "en_keys": 4341,
+      "translated_keys": 3899,
+      "missing_keys": 442,
+      "coverage_pct": 89.82
+    },
+    {
+      "mod_id": "productivetrees",
+      "display_name": "Productive Trees",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "productivetrees-26.1.2-1.3.1.jar",
+      "namespaces": [
+        "productivetrees"
+      ],
+      "en_keys": 4145,
+      "translated_keys": 3842,
+      "missing_keys": 303,
+      "coverage_pct": 92.69
+    },
+    {
+      "mod_id": "witchery",
+      "display_name": "Witchery",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "witchery-0.5.40-mc26.1.2.jar",
+      "namespaces": [
+        "witchery"
+      ],
+      "en_keys": 2347,
+      "translated_keys": 1356,
+      "missing_keys": 991,
+      "coverage_pct": 57.78
+    },
+    {
+      "mod_id": "integrateddynamics",
+      "display_name": "IntegratedDynamics",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "integrateddynamics-26.1.2-neoforge-1.37.1-2455.jar",
+      "namespaces": [
+        "integrateddynamics",
+        "integrateddynamicscompat"
+      ],
+      "en_keys": 2163,
+      "translated_keys": 1759,
+      "missing_keys": 404,
+      "coverage_pct": 81.32
+    },
+    {
+      "mod_id": "silentgear",
+      "display_name": "Silent Gear",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "silent-gear-26.1.2-neoforge-4.2.3.jar",
+      "namespaces": [
+        "silentgear"
+      ],
+      "en_keys": 1200,
+      "translated_keys": 1060,
+      "missing_keys": 140,
+      "coverage_pct": 88.33
+    },
+    {
+      "mod_id": "regions_unexplored",
+      "display_name": "Regions Unexplored",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "regions-unexplored-0.7.0+beta4-neoforge-26.1.jar",
+      "namespaces": [
+        "regions_unexplored"
+      ],
+      "en_keys": 967,
+      "translated_keys": 831,
+      "missing_keys": 136,
+      "coverage_pct": 85.94
+    },
+    {
+      "mod_id": "productivefarming",
+      "display_name": "Productive Farming",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "productivefarming-26.1.2-0.14.1.jar",
+      "namespaces": [
+        "productivefarming"
+      ],
+      "en_keys": 870,
+      "translated_keys": 847,
+      "missing_keys": 23,
+      "coverage_pct": 97.36
+    },
+    {
+      "mod_id": "undergarden",
+      "display_name": "The Undergarden",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "The_Undergarden-26.1.2-0.9.8.jar",
+      "namespaces": [
+        "undergarden"
+      ],
+      "en_keys": 791,
+      "translated_keys": 694,
+      "missing_keys": 97,
+      "coverage_pct": 87.74
+    },
+    {
+      "mod_id": "ftbquests",
+      "display_name": "FTB Quests",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "ftb-quests-neoforge-26.1.2.10.jar",
+      "namespaces": [
+        "ftbquests"
+      ],
+      "en_keys": 766,
+      "translated_keys": 645,
+      "missing_keys": 121,
+      "coverage_pct": 84.2
+    },
+    {
+      "mod_id": "mysticalagriculture",
+      "display_name": "Mystical Agriculture",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "MysticalAgriculture-26.1.2-9.0.11.jar",
+      "namespaces": [
+        "mysticalagriculture"
+      ],
+      "en_keys": 766,
+      "translated_keys": 742,
+      "missing_keys": 24,
+      "coverage_pct": 96.87
+    },
+    {
+      "mod_id": "modonomicon",
+      "display_name": "Modonomicon",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "modonomicon-26.1.2-neoforge-2.23.1.jar",
+      "namespaces": [
+        "modonomicon"
+      ],
+      "en_keys": 731,
+      "translated_keys": 217,
+      "missing_keys": 514,
+      "coverage_pct": 29.69
+    },
+    {
+      "mod_id": "mcwfurnitures",
+      "display_name": "Macaw's Furniture",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "mcw-furniture-3.4.2-mc26.1neoforge.jar",
+      "namespaces": [
+        "mcwfurnitures"
+      ],
+      "en_keys": 723,
+      "translated_keys": 605,
+      "missing_keys": 118,
+      "coverage_pct": 83.68
+    },
+    {
+      "mod_id": "framedblocks",
+      "display_name": "FramedBlocks",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "FramedBlocks-11.4.0.jar",
+      "namespaces": [
+        "framedblocks"
+      ],
+      "en_keys": 681,
+      "translated_keys": 107,
+      "missing_keys": 574,
+      "coverage_pct": 15.71
+    },
+    {
+      "mod_id": "jei",
+      "display_name": "Just Enough Items",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "jei-26.1.2-neoforge-29.54.0.123.jar",
+      "namespaces": [
+        "jei"
+      ],
+      "en_keys": 649,
+      "translated_keys": 272,
+      "missing_keys": 377,
+      "coverage_pct": 41.91
+    },
+    {
+      "mod_id": "mcwroofs",
+      "display_name": "Macaw's Roofs",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "mcw-roofs-2.3.2-mc26.1neoforge.jar",
+      "namespaces": [
+        "mcwroofs"
+      ],
+      "en_keys": 624,
+      "translated_keys": 610,
+      "missing_keys": 14,
+      "coverage_pct": 97.76
+    },
+    {
+      "mod_id": "reliquary",
+      "display_name": "Reliquary Reincarnations",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "reliquary-26.1.2-2.0.102.1602.jar",
+      "namespaces": [
+        "reliquary"
+      ],
+      "en_keys": 552,
+      "translated_keys": 397,
+      "missing_keys": 155,
+      "coverage_pct": 71.92
+    },
+    {
+      "mod_id": "integratedtunnels",
+      "display_name": "IntegratedTunnels",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "integratedtunnels-26.1.2-neoforge-1.13.3-835.jar",
+      "namespaces": [
+        "integratedtunnels",
+        "integratedtunnelscompat"
+      ],
+      "en_keys": 501,
+      "translated_keys": 482,
+      "missing_keys": 19,
+      "coverage_pct": 96.21
+    },
+    {
+      "mod_id": "geore",
+      "display_name": "GeOre",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "GeOre-26.1.2-8.1.0.jar",
+      "namespaces": [
+        "geore"
+      ],
+      "en_keys": 457,
+      "translated_keys": 455,
+      "missing_keys": 2,
+      "coverage_pct": 99.56
+    },
+    {
+      "mod_id": "productivemetalworks",
+      "display_name": "Productive Metalworks",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "productivemetalworks-26.1.2-1.18.1.jar",
+      "namespaces": [
+        "productivemetalworks"
+      ],
+      "en_keys": 377,
+      "translated_keys": 316,
+      "missing_keys": 61,
+      "coverage_pct": 83.82
+    },
+    {
+      "mod_id": "ftbchunks",
+      "display_name": "FTB Chunks",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "ftb-chunks-neoforge-26.1.2.11.jar",
+      "namespaces": [
+        "ftbchunks"
+      ],
+      "en_keys": 354,
+      "translated_keys": 76,
+      "missing_keys": 278,
+      "coverage_pct": 21.47
+    },
+    {
+      "mod_id": "mcwwindows",
+      "display_name": "Macaw's Windows",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "mcw-windows-2.4.2-mc26.1neoforge.jar",
+      "namespaces": [
+        "mcwwindows"
+      ],
+      "en_keys": 344,
+      "translated_keys": 326,
+      "missing_keys": 18,
+      "coverage_pct": 94.77
+    },
+    {
+      "mod_id": "little_big_redstone",
+      "display_name": "Little Big Redstone",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "little-big-redstone-1.9.12-26.1.2.jar",
+      "namespaces": [
+        "little_big_redstone"
+      ],
+      "en_keys": 312,
+      "translated_keys": 305,
+      "missing_keys": 7,
+      "coverage_pct": 97.76
+    },
+    {
+      "mod_id": "forbidden_arcanus",
+      "display_name": "Forbidden Arcanus",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "forbidden_arcanus-26.1.2-2.8.0.jar",
+      "namespaces": [
+        "forbidden_arcanus"
+      ],
+      "en_keys": 305,
+      "translated_keys": 264,
+      "missing_keys": 41,
+      "coverage_pct": 86.56
+    },
+    {
+      "mod_id": "mcwdoors",
+      "display_name": "Macaw's Doors",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "mcw-doors-1.1.5-mc26.1neoforge.jar",
+      "namespaces": [
+        "mcwdoors"
+      ],
+      "en_keys": 288,
+      "translated_keys": 266,
+      "missing_keys": 22,
+      "coverage_pct": 92.36
+    },
+    {
+      "mod_id": "alltheores",
+      "display_name": "AllTheOres",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "alltheores-4.0.4.jar",
+      "namespaces": [
+        "alltheores"
+      ],
+      "en_keys": 283,
+      "translated_keys": 281,
+      "missing_keys": 2,
+      "coverage_pct": 99.29
+    },
+    {
+      "mod_id": "hostilenetworks",
+      "display_name": "Hostile Neural Networks",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "HostileNeuralNetworks-26.1.2-7.0.0.jar",
+      "namespaces": [
+        "hostilenetworks"
+      ],
+      "en_keys": 279,
+      "translated_keys": 278,
+      "missing_keys": 1,
+      "coverage_pct": 99.64
+    },
+    {
+      "mod_id": "integratedterminals",
+      "display_name": "IntegratedTerminals",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "integratedterminals-26.1.2-neoforge-1.11.3-1125.jar",
+      "namespaces": [
+        "integratedterminals",
+        "integratedterminalscompat"
+      ],
+      "en_keys": 255,
+      "translated_keys": 179,
+      "missing_keys": 76,
+      "coverage_pct": 70.2
+    },
+    {
+      "mod_id": "dyenamics",
+      "display_name": "Dyenamics",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "dyenamics-26.1.2-3.5.0.jar",
+      "namespaces": [
+        "dyenamics"
+      ],
+      "en_keys": 253,
+      "translated_keys": 253,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "rftoolsutility",
+      "display_name": "RFToolsUtility",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "rftoolsutility-26.1.2-8.0.2.jar",
+      "namespaces": [
+        "rftoolsutility"
+      ],
+      "en_keys": 245,
+      "translated_keys": 242,
+      "missing_keys": 3,
+      "coverage_pct": 98.78
+    },
+    {
+      "mod_id": "refinedtypes",
+      "display_name": "Refined Types",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "refined-types-26.1.2-1.0.2.jar",
+      "namespaces": [
+        "refinedtypes"
+      ],
+      "en_keys": 223,
+      "translated_keys": 164,
+      "missing_keys": 59,
+      "coverage_pct": 73.54
+    },
+    {
+      "mod_id": "cabletiers",
+      "display_name": "Cable Tiers",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "cabletiers-neoforge-26.1.2-1.0.3.jar",
+      "namespaces": [
+        "cabletiers"
+      ],
+      "en_keys": 188,
+      "translated_keys": 150,
+      "missing_keys": 38,
+      "coverage_pct": 79.79
+    },
+    {
+      "mod_id": "xnet",
+      "display_name": "XNet",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "xnet-26.1.2-8.0.3.jar",
+      "namespaces": [
+        "xnet"
+      ],
+      "en_keys": 188,
+      "translated_keys": 186,
+      "missing_keys": 2,
+      "coverage_pct": 98.94
+    },
+    {
+      "mod_id": "enchdesc",
+      "display_name": "EnchantmentDescriptions",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "EnchantmentDescriptions-neoforge-MC26.1.2-26.1.2.6.jar",
+      "namespaces": [
+        "enchdesc"
+      ],
+      "en_keys": 183,
+      "translated_keys": 183,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "atmcompat",
+      "display_name": "ATM: Compat",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "atmcompat-26.1.2-1.2.0.jar",
+      "namespaces": [
+        "allthemodium",
+        "alltheores"
+      ],
+      "en_keys": 181,
+      "translated_keys": 9,
+      "missing_keys": 172,
+      "coverage_pct": 4.97
+    },
+    {
+      "mod_id": "routers",
+      "display_name": "BBL Routers",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "routers-26.1.2-2.14.4.jar",
+      "namespaces": [
+        "routers"
+      ],
+      "en_keys": 160,
+      "translated_keys": 32,
+      "missing_keys": 128,
+      "coverage_pct": 20.0
+    },
+    {
+      "mod_id": "ironfurnaces",
+      "display_name": "Iron Furnaces",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "ironfurnaces-neoforge-26.1.2-4.4.2.jar",
+      "namespaces": [
+        "ironfurnaces"
+      ],
+      "en_keys": 157,
+      "translated_keys": 156,
+      "missing_keys": 1,
+      "coverage_pct": 99.36
+    },
+    {
+      "mod_id": "morered",
+      "display_name": "More Red",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "morered-26.1.2.3.jar",
+      "namespaces": [
+        "morered"
+      ],
+      "en_keys": 152,
+      "translated_keys": 31,
+      "missing_keys": 121,
+      "coverage_pct": 20.39
+    },
+    {
+      "mod_id": "sgearmetalworks",
+      "display_name": "Silent Gear Metalworks",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "sgearmetalworks-26.1.2-1.6.1.jar",
+      "namespaces": [
+        "sgearmetalworks"
+      ],
+      "en_keys": 139,
+      "translated_keys": 117,
+      "missing_keys": 22,
+      "coverage_pct": 84.17
+    },
+    {
+      "mod_id": "integratedcrafting",
+      "display_name": "IntegratedCrafting",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "integratedcrafting-26.1.2-neoforge-1.8.2-899.jar",
+      "namespaces": [
+        "integratedcrafting"
+      ],
+      "en_keys": 137,
+      "translated_keys": 110,
+      "missing_keys": 27,
+      "coverage_pct": 80.29
+    },
+    {
+      "mod_id": "ftbteams",
+      "display_name": "FTB Teams",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "ftb-teams-neoforge-26.1.2.5.jar",
+      "namespaces": [
+        "ftbteams"
+      ],
+      "en_keys": 124,
+      "translated_keys": 88,
+      "missing_keys": 36,
+      "coverage_pct": 70.97
+    },
+    {
+      "mod_id": "utilitarian",
+      "display_name": "Utilitarian",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "utilitarian-26.1.2-0.24.1.jar",
+      "namespaces": [
+        "utilitarian"
+      ],
+      "en_keys": 124,
+      "translated_keys": 78,
+      "missing_keys": 46,
+      "coverage_pct": 62.9
+    },
+    {
+      "mod_id": "dungeons_arise",
+      "display_name": "When Dungeons Arise",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "DungeonsArise-26.1.2-2.1.71-release.jar",
+      "namespaces": [
+        "dungeons_arise"
+      ],
+      "en_keys": 119,
+      "translated_keys": 105,
+      "missing_keys": 14,
+      "coverage_pct": 88.24
+    },
+    {
+      "mod_id": "silentgems",
+      "display_name": "Silent's Gems",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "silentgems-26.1.2-neoforge-5.1.4.jar",
+      "namespaces": [
+        "silentgems"
+      ],
+      "en_keys": 117,
+      "translated_keys": 115,
+      "missing_keys": 2,
+      "coverage_pct": 98.29
+    },
+    {
+      "mod_id": "rftoolsbuilder",
+      "display_name": "RFToolsBuilder",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "rftoolsbuilder-26.1.2-8.0.2.jar",
+      "namespaces": [
+        "rftoolsbuilder"
+      ],
+      "en_keys": 98,
+      "translated_keys": 94,
+      "missing_keys": 4,
+      "coverage_pct": 95.92
+    },
+    {
+      "mod_id": "extremesoundmuffler",
+      "display_name": "Extreme Sound Muffler",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "ExtremeSoundMuffler-4.04_NeoForge-26.1.jar",
+      "namespaces": [
+        "extremesoundmuffler"
+      ],
+      "en_keys": 97,
+      "translated_keys": 23,
+      "missing_keys": 74,
+      "coverage_pct": 23.71
+    },
+    {
+      "mod_id": "laserio",
+      "display_name": "LaserIO",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "laserio-1.10.2.jar",
+      "namespaces": [
+        "laserio"
+      ],
+      "en_keys": 97,
+      "translated_keys": 97,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "strainers",
+      "display_name": "BBL Strainers",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "strainers-26.1.2-6.14.0.jar",
+      "namespaces": [
+        "strainers"
+      ],
+      "en_keys": 96,
+      "translated_keys": 42,
+      "missing_keys": 54,
+      "coverage_pct": 43.75
+    },
+    {
+      "mod_id": "crystalix",
+      "display_name": "Crystalix",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "crystalix-4.1.1+26.1.2.jar",
+      "namespaces": [
+        "crystalix"
+      ],
+      "en_keys": 96,
+      "translated_keys": 30,
+      "missing_keys": 66,
+      "coverage_pct": 31.25
+    },
+    {
+      "mod_id": "pylons",
+      "display_name": "Pylons",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "pylons-26.1-6.0.1.jar",
+      "namespaces": [
+        "pylons"
+      ],
+      "en_keys": 94,
+      "translated_keys": 84,
+      "missing_keys": 10,
+      "coverage_pct": 89.36
+    },
+    {
+      "mod_id": "energymeter",
+      "display_name": "Energy Meter",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "energymeter-neoforge-26.1.2-0.6.0.jar",
+      "namespaces": [
+        "energymeter"
+      ],
+      "en_keys": 90,
+      "translated_keys": 26,
+      "missing_keys": 64,
+      "coverage_pct": 28.89
+    },
+    {
+      "mod_id": "mininggadgets",
+      "display_name": "Mining Gadgets",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "mininggadgets-1.19.3.jar",
+      "namespaces": [
+        "mininggadgets"
+      ],
+      "en_keys": 86,
+      "translated_keys": 86,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "farmingforblockheads",
+      "display_name": "Farming for Blockheads",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "farmingforblockheads-neoforge-26.1.2-26.1.2.6.jar",
+      "namespaces": [
+        "farmingforblockheads"
+      ],
+      "en_keys": 79,
+      "translated_keys": 47,
+      "missing_keys": 32,
+      "coverage_pct": 59.49
+    },
+    {
+      "mod_id": "generatorgalore",
+      "display_name": "Generator Galore",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "generatorgalore-26.1.2-1.8.0.jar",
+      "namespaces": [
+        "generatorgalore"
+      ],
+      "en_keys": 75,
+      "translated_keys": 71,
+      "missing_keys": 4,
+      "coverage_pct": 94.67
+    },
+    {
+      "mod_id": "configured",
+      "display_name": "Configured",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "configured-neoforge-26.1.2-2.7.5.jar",
+      "namespaces": [
+        "configured"
+      ],
+      "en_keys": 72,
+      "translated_keys": 70,
+      "missing_keys": 2,
+      "coverage_pct": 97.22
+    },
+    {
+      "mod_id": "moderndynamics",
+      "display_name": "Modern Dynamics",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "Modern-Dynamics-26.1.2.1.jar",
+      "namespaces": [
+        "moderndynamics"
+      ],
+      "en_keys": 72,
+      "translated_keys": 72,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "bhc",
+      "display_name": "Baubley Heart Canisters",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "baubley-heart-canisters-26.1.2-1.9.0.jar",
+      "namespaces": [
+        "bhc"
+      ],
+      "en_keys": 67,
+      "translated_keys": 66,
+      "missing_keys": 1,
+      "coverage_pct": 98.51
+    },
+    {
+      "mod_id": "rftoolspower",
+      "display_name": "RFToolsPower",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "rftoolspower-26.1.2-8.0.5.jar",
+      "namespaces": [
+        "rftoolspower"
+      ],
+      "en_keys": 65,
+      "translated_keys": 65,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "rftoolsbase",
+      "display_name": "RFToolsBase",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "rftoolsbase-26.1.2-7.0.3.jar",
+      "namespaces": [
+        "rftoolsbase"
+      ],
+      "en_keys": 55,
+      "translated_keys": 55,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "authme",
+      "display_name": "Auth Me",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "authme-neoforge-9.2.1+26.1.jar",
+      "namespaces": [
+        "authme"
+      ],
+      "en_keys": 53,
+      "translated_keys": 46,
+      "missing_keys": 7,
+      "coverage_pct": 86.79
+    },
+    {
+      "mod_id": "titanium",
+      "display_name": "Titanium",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "titanium-26.1.2-4.0.18.jar",
+      "namespaces": [
+        "titanium"
+      ],
+      "en_keys": 53,
+      "translated_keys": 53,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "allthetweaks",
+      "display_name": "AllTheTweaks",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "allthetweaks-26.1.2-3.1.3.jar",
+      "namespaces": [
+        "allthetweaks"
+      ],
+      "en_keys": 50,
+      "translated_keys": 26,
+      "missing_keys": 24,
+      "coverage_pct": 52.0
+    },
+    {
+      "mod_id": "playershells",
+      "display_name": "Player Shells",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "playershells-26.1.2-1.0.0.jar",
+      "namespaces": [
+        "playershells"
+      ],
+      "en_keys": 49,
+      "translated_keys": 41,
+      "missing_keys": 8,
+      "coverage_pct": 83.67
+    },
+    {
+      "mod_id": "inventoryessentials",
+      "display_name": "Inventory Essentials",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "inventoryessentials-neoforge-26.1.2-26.1.2.7.jar",
+      "namespaces": [
+        "inventoryessentials"
+      ],
+      "en_keys": 45,
+      "translated_keys": 16,
+      "missing_keys": 29,
+      "coverage_pct": 35.56
+    },
+    {
+      "mod_id": "cyclopscore",
+      "display_name": "Cyclops Core",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "cyclopscore-26.1.2-neoforge-1.31.6-1259.jar",
+      "namespaces": [
+        "cyclopscore"
+      ],
+      "en_keys": 42,
+      "translated_keys": 42,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "moreoverlays",
+      "display_name": "More Overlays Updated",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "moreoverlays-1.24.4-mc26.1.2-neoforge.jar",
+      "namespaces": [
+        "moreoverlays"
+      ],
+      "en_keys": 40,
+      "translated_keys": 35,
+      "missing_keys": 5,
+      "coverage_pct": 87.5
+    },
+    {
+      "mod_id": "matc",
+      "display_name": "Mystical Agriculture Tiered Crystals",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "matc-1.8.0.jar",
+      "namespaces": [
+        "matc"
+      ],
+      "en_keys": 40,
+      "translated_keys": 7,
+      "missing_keys": 33,
+      "coverage_pct": 17.5
+    },
+    {
+      "mod_id": "ae2netanalyser",
+      "display_name": "AE2NetworkAnalyzer",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "AE2NetworkAnalyzer-26.1-1.0.1-neoforge.jar",
+      "namespaces": [
+        "ae2netanalyser"
+      ],
+      "en_keys": 38,
+      "translated_keys": 38,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "dimstorage",
+      "display_name": "DimStorage",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "DimStorage-26.1.2-10.0.2.jar",
+      "namespaces": [
+        "dimstorage"
+      ],
+      "en_keys": 36,
+      "translated_keys": 26,
+      "missing_keys": 10,
+      "coverage_pct": 72.22
+    },
+    {
+      "mod_id": "guideme",
+      "display_name": "GuideME",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "guideme-26.1.17-beta.jar",
+      "namespaces": [
+        "guideme"
+      ],
+      "en_keys": 36,
+      "translated_keys": 36,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "enderio_endergy",
+      "display_name": "Ender IO - Endergy",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "enderio_endergy-9.0.1-alpha.jar",
+      "namespaces": [
+        "enderio_endergy"
+      ],
+      "en_keys": 35,
+      "translated_keys": 12,
+      "missing_keys": 23,
+      "coverage_pct": 34.29
+    },
+    {
+      "mod_id": "enderthing",
+      "display_name": "Enderthing",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "Enderthing-26.1.2-1.10.3.jar",
+      "namespaces": [
+        "enderthing"
+      ],
+      "en_keys": 30,
+      "translated_keys": 30,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "merequester",
+      "display_name": "ME Requester",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "merequester-neoforge-26.1.2-1.5.2.jar",
+      "namespaces": [
+        "merequester"
+      ],
+      "en_keys": 27,
+      "translated_keys": 27,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "trashslot",
+      "display_name": "TrashSlot",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "trashslot-neoforge-26.1.2-26.1.2.5.jar",
+      "namespaces": [
+        "trashslot"
+      ],
+      "en_keys": 27,
+      "translated_keys": 25,
+      "missing_keys": 2,
+      "coverage_pct": 92.59
+    },
+    {
+      "mod_id": "aeinfinitybooster",
+      "display_name": "AEInfinityBooster",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "aeinfinitybooster-neoforge-2.1.2-mc26.1.2.jar",
+      "namespaces": [
+        "aeinfinitybooster"
+      ],
+      "en_keys": 26,
+      "translated_keys": 5,
+      "missing_keys": 21,
+      "coverage_pct": 19.23
+    },
+    {
+      "mod_id": "toolbelt",
+      "display_name": "Tool Belt",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "ToolBelt-26.1.2-2.9.5.jar",
+      "namespaces": [
+        "toolbelt"
+      ],
+      "en_keys": 26,
+      "translated_keys": 13,
+      "missing_keys": 13,
+      "coverage_pct": 50.0
+    },
+    {
+      "mod_id": "cucumber",
+      "display_name": "Cucumber Library",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "Cucumber-26.1.2-9.0.8.jar",
+      "namespaces": [
+        "cucumber"
+      ],
+      "en_keys": 16,
+      "translated_keys": 14,
+      "missing_keys": 2,
+      "coverage_pct": 87.5
+    },
+    {
+      "mod_id": "measurements",
+      "display_name": "Measurements",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "Measurements-neoforge-26.1-4.0.0.jar",
+      "namespaces": [
+        "measurements"
+      ],
+      "en_keys": 15,
+      "translated_keys": 15,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "potionsmaster",
+      "display_name": "PotionsMaster",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "potionsmaster-26.1.2.122-2.0.3.jar",
+      "namespaces": [
+        "potionsmaster"
+      ],
+      "en_keys": 15,
+      "translated_keys": 15,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "cobblegengalore",
+      "display_name": "Cobblegen Galore",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "cobblegengalore-26.1.2-0.2.9.jar",
+      "namespaces": [
+        "cobblegengalore"
+      ],
+      "en_keys": 10,
+      "translated_keys": 9,
+      "missing_keys": 1,
+      "coverage_pct": 90.0
+    },
+    {
+      "mod_id": "commoncapabilities",
+      "display_name": "CommonCapabilities",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "commoncapabilities-26.1.2-neoforge-2.11.8-403.jar",
+      "namespaces": [
+        "commoncapabilities"
+      ],
+      "en_keys": 10,
+      "translated_keys": 10,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "charginggadgets",
+      "display_name": "Charging Gadgets",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "charginggadgets-1.16.1.jar",
+      "namespaces": [
+        "charginggadgets"
+      ],
+      "en_keys": 6,
+      "translated_keys": 6,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "tiab",
+      "display_name": "Time In A Bottle",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "tiab-neoforge-8.0.0.jar",
+      "namespaces": [
+        "tiab"
+      ],
+      "en_keys": 5,
+      "translated_keys": 3,
+      "missing_keys": 2,
+      "coverage_pct": 60.0
+    },
+    {
+      "mod_id": "mcjtylib",
+      "display_name": "McJtyLib",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "mcjtylib-26.1.2-10.0.4.jar",
+      "namespaces": [
+        "mcjtylib"
+      ],
+      "en_keys": 3,
+      "translated_keys": 3,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "toastcontrol",
+      "display_name": "Toast Control",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "ToastControl-26.1.2-10.0.0.jar",
+      "namespaces": [
+        "toastcontrol"
+      ],
+      "en_keys": 2,
+      "translated_keys": 2,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "refinedstorage_curios_integration",
+      "display_name": "Refined Storage - Curios Integration",
+      "status_tier": "4_CFPA舊版參考(1.21)",
+      "jar_name": "refinedstorage-curios-integration-2.0.1.jar",
+      "namespaces": [
+        "refinedstorage_curios_integration"
+      ],
+      "en_keys": 1,
+      "translated_keys": 1,
+      "missing_keys": 0,
+      "coverage_pct": 100.0
+    },
+    {
+      "mod_id": "logisticsnetworks",
+      "display_name": "LogisticsNetworks",
+      "status_tier": "5_部分翻譯需補完",
+      "jar_name": "logisticsnetworks-26.1.2-1.14.0.jar",
+      "namespaces": [
+        "logisticsnetworks"
+      ],
+      "en_keys": 797,
+      "translated_keys": 468,
+      "missing_keys": 329,
+      "coverage_pct": 58.72
+    },
+    {
+      "mod_id": "forcecraft",
+      "display_name": "ForceCraft",
+      "status_tier": "5_部分翻譯需補完",
+      "jar_name": "ForceCraft-26.1.2-7.0.9.jar",
+      "namespaces": [
+        "forcecraft"
+      ],
+      "en_keys": 606,
+      "translated_keys": 194,
+      "missing_keys": 412,
+      "coverage_pct": 32.01
+    },
+    {
+      "mod_id": "irons_jewelry",
+      "display_name": "Iron's Gems 'n Jewelry",
+      "status_tier": "5_部分翻譯需補完",
+      "jar_name": "irons_jewelry-26.1.2-2.0.2.1.jar",
+      "namespaces": [
+        "irons_jewelry"
+      ],
+      "en_keys": 262,
+      "translated_keys": 220,
+      "missing_keys": 42,
+      "coverage_pct": 83.97
+    },
+    {
+      "mod_id": "irons_artifice",
+      "display_name": "Iron's Arms 'n Artifice",
+      "status_tier": "5_部分翻譯需補完",
+      "jar_name": "irons_artifice-26.1.2-1.2.0.jar",
+      "namespaces": [
+        "irons_artifice"
+      ],
+      "en_keys": 214,
+      "translated_keys": 190,
+      "missing_keys": 24,
+      "coverage_pct": 88.79
+    },
+    {
+      "mod_id": "modernfix",
+      "display_name": "ModernFix",
+      "status_tier": "5_部分翻譯需補完",
+      "jar_name": "modernfix-neoforge-5.27.27-mc26.1.2.jar",
+      "namespaces": [
+        "modernfix"
+      ],
+      "en_keys": 155,
+      "translated_keys": 132,
+      "missing_keys": 23,
+      "coverage_pct": 85.16
+    },
+    {
+      "mod_id": "pipe_connector",
+      "display_name": "Pipe Connector",
+      "status_tier": "5_部分翻譯需補完",
+      "jar_name": "pipe_connector-neoforge-0.6.12.jar",
+      "namespaces": [
+        "pipe_connector"
+      ],
+      "en_keys": 99,
+      "translated_keys": 62,
+      "missing_keys": 37,
+      "coverage_pct": 62.63
+    },
+    {
+      "mod_id": "epitaphs",
+      "display_name": "Epitaphs",
+      "status_tier": "5_部分翻譯需補完",
+      "jar_name": "epitaphs-2.4.0+26.1.2.jar",
+      "namespaces": [
+        "epitaphs"
+      ],
+      "en_keys": 90,
+      "translated_keys": 3,
+      "missing_keys": 87,
+      "coverage_pct": 3.33
+    },
+    {
+      "mod_id": "simplebackups",
+      "display_name": "Simple Backups",
+      "status_tier": "5_部分翻譯需補完",
+      "jar_name": "SimpleBackups-26.1.6.jar",
+      "namespaces": [
+        "simplebackups"
+      ],
+      "en_keys": 42,
+      "translated_keys": 6,
+      "missing_keys": 36,
+      "coverage_pct": 14.29
+    },
+    {
+      "mod_id": "transmog",
+      "display_name": "Transmog",
+      "status_tier": "5_部分翻譯需補完",
+      "jar_name": "transmog-neoforge-1.8.0+26.1.jar",
+      "namespaces": [
+        "transmog"
+      ],
+      "en_keys": 25,
+      "translated_keys": 14,
+      "missing_keys": 11,
+      "coverage_pct": 56.0
+    },
+    {
+      "mod_id": "euphoria_patcher",
+      "display_name": "Euphoria Patcher",
+      "status_tier": "5_部分翻譯需補完",
+      "jar_name": "EuphoriaPatcher-1.11.2-r5.10-neoforge.jar",
+      "namespaces": [
+        "euphoria_patcher"
+      ],
+      "en_keys": 21,
+      "translated_keys": 17,
+      "missing_keys": 4,
+      "coverage_pct": 80.95
+    },
+    {
+      "mod_id": "crafting_on_a_stick",
+      "display_name": "Crafting on a Stick",
+      "status_tier": "5_部分翻譯需補完",
+      "jar_name": "crafting_on_a_stick-neoforge-26.1-1.1.jar",
+      "namespaces": [
+        "crafting_on_a_stick"
+      ],
+      "en_keys": 14,
+      "translated_keys": 4,
+      "missing_keys": 10,
+      "coverage_pct": 28.57
+    },
+    {
+      "mod_id": "betteradvancements",
+      "display_name": "Better Advancements",
+      "status_tier": "5_部分翻譯需補完",
+      "jar_name": "BetterAdvancements-NeoForge-26.1.2-0.6.0.76.jar",
+      "namespaces": [
+        "betteradvancements"
+      ],
+      "en_keys": 3,
+      "translated_keys": 1,
+      "missing_keys": 2,
+      "coverage_pct": 33.33
+    }
+  ]
+}

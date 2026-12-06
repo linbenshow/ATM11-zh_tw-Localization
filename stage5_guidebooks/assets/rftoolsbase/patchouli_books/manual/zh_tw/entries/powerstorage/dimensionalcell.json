@@ -1,0 +1,49 @@
+{
+  "name": "維度能量單元",
+  "icon": "rftoolspower:dimensionalcell",
+  "category": "rftoolsbase:category_rftoolspower_powerstorage",
+  "extra_recipe_mappings": {
+    "rftoolspower:dimensionalcell_simple": 0,
+    "rftoolspower:dimensionalcell": 0,
+    "rftoolspower:dimensionalcell_advanced": 0,
+    "rftoolspower:dimensionalcell_creative": 0
+  },
+  "sortnum": 20,
+  "pages": [
+    {
+      "type": "text",
+      "text": "維度能量單元（基礎）是一種跨維度的儲能裝置。與$(l:rftoolsbase:powerstorage/powercell)能量單元$(/l)類似，它可以儲存和傳輸FE，但相互連結的單元無需接觸即可共享能量。"
+    },
+    {
+      "type": "text",
+      "text": "維度能量單元需要使用$(l:rftoolsbase:powerstorage/powercell_card)能量單元卡$(/l)進行連結。插入一張未連結的卡即可建立連結，也可以將現有的單元連結複製到另一張卡上。"
+    },
+    {
+      "type": "text",
+      "text": "該GUI包含用於連線/複製的車票插槽、一個用於FE物品的充能格子、一條網路儲存條、各面模式按鈕，以及一個顯示輸入/提取FE的引數按鈕。"
+    },
+    {
+      "type": "text",
+      "text": "無、輸入和輸出按鈕可將所有面設定為忽略、接收或傳輸FE。也可以用$(l:rftoolsbase:tools/smartwrench)智慧扳手$(/l)單獨更改每個面：藍色為輸入，黃色為輸出，空白為禁用。"
+    },
+    {
+      "type": "text",
+      "text": "不過，維度能量單元有一個缺點：當設定為$(thing)輸出模式$()時，從遠端單元提取RF會產生少量損耗。損耗並不多，通常只有幾個百分點，但積少成多。幸運的是，維度能量單元可以透過$(l:rftoolsbase:machines/infusing)注魔$()來降低這種損耗。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolspower:dimensionalcell_simple",
+      "text": "最低階的維度能量單元可儲存250,000 RF，輸入或輸出速度最高為1,250 RF/tick。該速度可以透過$(l:rftoolsbase:machines/infusing)注魔$()來提升。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolspower:dimensionalcell",
+      "text": "中級的維度能量單元可儲存1,000,000 RF，輸入或輸出速度最高為5,000 RF/tick。該速度可以透過$(l:rftoolsbase:machines/infusing)注魔$()來提升。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolspower:dimensionalcell_advanced",
+      "text": "最高階的維度能量單元可儲存4,000,000 RF，輸入或輸出速度最高為20,000 RF/tick。該速度可以透過$(l:rftoolsbase:machines/infusing)注魔$()來提升。"
+    }
+  ]
+}

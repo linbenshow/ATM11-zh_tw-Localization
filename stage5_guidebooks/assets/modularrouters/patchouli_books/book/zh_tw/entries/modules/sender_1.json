@@ -1,0 +1,16 @@
+{
+  "name": "傳送模組 Mk1",
+  "category": "modularrouters:modules",
+  "icon": "modularrouters:sender_module_1",
+  "pages": [
+    {
+      "type": "text",
+      "text": "此模組會嘗試將路由器緩衝區中的物品傳送至模組$(l:intro/modules#direction)所配置方向/$上的容器：$(li)目標容器最遠可達8格遠（安裝$(l:augments/range_up)範圍升級拓展/$後可達16格）$(li)目標容器$(italic)必須/$位於X、Y或Z軸的正方向上。$(li)路由器$(italic)必須/$與目標保持視線接觸；不能有不透明方塊阻擋，但玻璃、柵欄、鐵欄杆等方塊是允許的。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modularrouters:sender_module_1",
+      "recipe2": "modularrouters:sender_module_1_alt"
+    }
+  ]
+}

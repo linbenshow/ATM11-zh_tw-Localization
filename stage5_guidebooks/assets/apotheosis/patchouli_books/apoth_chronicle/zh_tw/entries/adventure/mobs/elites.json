@@ -1,0 +1,17 @@
+{
+  "name": "精英怪",
+  "icon": "minecraft:skeleton_skull",
+  "category": "apotheosis:adventure/mobs",
+  "flag": "apotheosis:adventure",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "有時，你可能會在你的世界中遇到命名或強化的怪物。$(p)這些可能是$(9)神化精英怪$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "這些怪物會隨機出現，代替它們的正常個體。$(p)它們不像入侵者那樣閃亮登場，所以要提高警惕。$(p)它們還可能掉落詞綴物品。"
+    }
+  ]
+}

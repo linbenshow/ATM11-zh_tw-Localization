@@ -1,0 +1,10 @@
+{
+  "itemGroup.sophisticatedstorageinmotion": "精妙物流",
+  "item.sophisticatedstorageinmotion.storage_minecart": "帶%s的礦車",
+  "item.sophisticatedstorageinmotion.storage_boat": "帶%2$s的%1$s船",
+  "item.sophisticatedstorageinmotion.storage_raft": "帶%2$s的%1$s筏",
+  "entity.sophisticatedstorageinmotion.storage_minecart": "帶%s的礦車",
+  "entity.sophisticatedstorageinmotion.storage_boat": "帶%2$s的%1$s船",
+  "entity.sophisticatedstorageinmotion.storage_raft": "帶%2$s的%1$s筏",
+  "entity.sophisticatedstorageinmotion.chested_horse_with_storage": "帶%2$s的%1$s"
+}

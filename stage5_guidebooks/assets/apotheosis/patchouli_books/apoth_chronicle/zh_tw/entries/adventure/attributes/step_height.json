@@ -1,0 +1,13 @@
+{
+  "name": "臺階高度",
+  "icon": "minecraft:iron_boots",
+  "category": "apotheosis:adventure/attributes",
+  "flag": "apotheosis:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)臺階高度$()改變你可以自動走上方塊的高度。$(p)只發現於靴子。"
+    }
+  ]
+}

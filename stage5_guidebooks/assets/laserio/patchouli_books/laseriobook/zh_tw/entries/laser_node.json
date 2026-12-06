@@ -1,0 +1,65 @@
+{
+  "name": "鐳射節點",
+  "icon": "laserio:laser_node",
+  "sortnum": 0,
+  "category": "laserio:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "鐳射節點是本模組最重要的方塊，它能與附近的方塊互動。$(br2)使用各種卡，比如$(l:laserio:card_item)物品卡$(/l)，節點可以與相鄰的方塊傳遞物品、流體、能量和紅石訊號。"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "鐳射節點",
+      "images": [
+        "laserio:textures/book/entries/laser_node1.png"
+      ],
+      "border": true,
+      "text": "與箱子互動的節點"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "節點的每個面都有一個 3*3 的欄位放置卡。右鍵節點的一個面開啟介面。$(br2)當你想要編輯的那一面不便點到的時候，使用頂部的按鈕切換面。$(br2)旁邊的圖片展示了一個與西側的容器互動的節點。"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "節點介面",
+      "images": [
+        "laserio:textures/book/entries/laser_node_gui1.png"
+      ],
+      "border": true,
+      "text": "帶有卡的節點介面"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "節點可以同時與相鄰的多個容器互動。"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "節點在工作",
+      "images": [
+        "laserio:textures/book/entries/laser_node2.png"
+      ],
+      "border": true,
+      "text": "兩個箱子之間的節點"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "節點可以使用$(l:laserio:laser_wrench)鐳射扳手$(/l)連線在一起，這樣就能連線兩個容器。最大連線範圍是 8 個方塊。$(br2)如果你的節點之間比這還遠，建議使用$(l:laserio:laser_connector)鐳射聯結器$()。"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "連線的節點",
+      "images": [
+        "laserio:textures/book/entries/laser_node3.png"
+      ],
+      "border": true,
+      "text": "連線的兩個節點"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "鐳射節點",
+      "recipe": "laserio:laser_node"
+    }
+  ]
+}

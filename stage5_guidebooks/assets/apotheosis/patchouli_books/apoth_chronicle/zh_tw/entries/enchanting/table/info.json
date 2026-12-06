@@ -1,0 +1,64 @@
+{
+  "name": "資訊選單",
+  "icon": "apotheosis:textures/gui/book/question_mark.png",
+  "category": "apotheosis:enchanting/table",
+  "flag": "apotheosis:enchanting",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "附魔臺有一個實用介面，讓你瞭解有哪些魔咒可用。$(p)要訪問它，把一個物品放在附魔臺中，然後點選右上方的問號。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "本章的目的是介紹這個介面，並幫助你瀏覽它。$(p)如果你對它有充分的瞭解，你就不會再被附魔所迷惑。"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "欄位選擇",
+      "images": [
+        "apotheosis:textures/gui/book/slot_selector.png"
+      ],
+      "text": "這可以讓你選擇檢視哪個附魔選項。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "當前選擇的選項將被高亮顯示，而不可用的選項將以灰色顯示。$(p)懸停在選項上將顯示等級、$(4)最小魔咒威力$()和$(9)最大魔咒威力$()。"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "魔咒視窗",
+      "images": [
+        "apotheosis:textures/gui/book/enchantments_window.png"
+      ],
+      "text": "這將為你顯示有哪些魔咒可用。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "當前給與的物品、當前選擇的附魔威力將決定一個確定的可用魔咒序列。$(p)這個視窗顯示每個魔咒、它們的等級、稀有度和被選中的機率。$(p)它還會顯示哪些魔咒是互斥的。"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "附魔威力滑塊",
+      "images": [
+        "apotheosis:textures/gui/book/power_slider.png"
+      ],
+      "text": "這可以讓你改變模擬的附魔能力。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "當你選擇一個選項時，附魔威力滑塊會直接自動設定至附魔威力範圍中心。$(p)調節器只能下調到當前選項的$(4)最小附魔威力$()，上調到$(9)最大附魔威力$()。"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "稀有度權重",
+      "images": [
+        "apotheosis:textures/gui/book/weights.png"
+      ],
+      "text": "這顯示了每種稀有度的權重。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "每個魔咒都有一個稀有度，每個稀有度都有一個權重。$(p)選擇一個魔咒的機率是其單獨的權重除以總池（所有可用魔咒的權重）。$(p)$(#A800A8)阿卡那$()可以改變稀有度權重。"
+    }
+  ]
+}

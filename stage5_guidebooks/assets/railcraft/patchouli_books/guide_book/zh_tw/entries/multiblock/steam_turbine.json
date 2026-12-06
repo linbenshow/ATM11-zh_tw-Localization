@@ -1,0 +1,16 @@
+{
+  "name": "蒸汽渦輪",
+  "icon": "railcraft:steam_turbine",
+  "category": "railcraft:multiblock",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "也許你已經到了擁有大量蒸汽卻無處可用的時候？我們可以幫忙。向你隆重推出強大的蒸汽渦輪，一臺能將蒸汽轉化為電力的裝置。$(br2)它以2x3x2的結構搭建，與粉碎機相同。此外，它還需要安裝渦輪轉子才能執行。一個轉子在持續使用（現實時間）下應能堅持數天。之後你可以使用原版修復機制，將兩個轉子合併來修復轉子。"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "name": "蒸汽渦輪",
+      "multiblock_id": "railcraft:steam_turbine"
+    }
+  ]
+}

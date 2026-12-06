@@ -1,0 +1,27 @@
+{
+  "name": "調節拓展",
+  "category": "modularrouters:augments",
+  "icon": "modularrouters:regulator_augment",
+  "pages": [
+    {
+      "type": "text",
+      "text": "該拓展可精確控制傳送到容器或從容器、路由器緩衝區中抽取的物品數量。$(p)當模組裝有調節拓展時，你會在其圖形介面中看到一個額外的數字輸入框，可在其中設定限額。根據具體模組的不同，該限額的含義也有所不同："
+    },
+    {
+      "type": "text",
+      "text": "$(li)對於傳送模組 $(l:modules/sender_1)Mk1/$ / $(l:modules/sender_2)Mk2/$ / $(l:modules/sender_3)Mk3/$ 以及處於插入模式的$(l:modules/player)玩家模組/$，只有當容器中該物品的數量少於設定數量時，模組才會向容器傳送物品。$(li)對於抽取模組 $(l:modules/puller_1)Mk1/$ / $(l:modules/puller_2)Mk2/$ 以及處於提取模式的$(l:modules/player)玩家模組/$，只有當容器中該物品的數量多於設定數量時，模組才會從容器中抽取物品。"
+    },
+    {
+      "type": "text",
+      "text": "$(li)對於 $(l:modules/dropper)投擲器/$、$(l:modules/flinger)拋擲術/$、$(l:modules/placer)放置器/$ & $(l:modules/void)銷燬/$ 模組，只有當路由器快取中該物品的數量超過設定數量時，模組才會執行。$(li)對於 $(l:modules/breaker)破壞器/$ & $(l:modules/vacuum)虛空/$ 模組，只有當路由器快取中該物品的數量少於設定數量時，模組才會執行。"
+    },
+    {
+      "type": "text",
+      "text": "$(li)對於流體模組 $(l:modules/fluid)Mk1/$ / $(l:modules/fluid_2)Mk2/$，限額可以是目標儲罐容量的百分比，也可以是以 mB 為單位的絕對數量（可在圖形介面中選擇），而非物品數量。抽取流體時，只有目標中的流體$(italic)多於/$設定數量時模組才會執行；推送流體時，只有目標中的流體$(italic)少於/$設定數量時模組才會執行。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modularrouters:regulator_augment"
+    }
+  ]
+}

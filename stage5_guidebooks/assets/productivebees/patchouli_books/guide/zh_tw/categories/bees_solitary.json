@@ -1,0 +1,6 @@
+{
+  "name": "獨居蜜蜂",
+  "description": "獨居蜜蜂可在主世界的獨居蜜蜂蜂巢中自然生成。$(br2)$(l:hives/nests)在此閱讀有關蜂巢的內容$(/l)",
+  "icon": "productivebees:oak_wood_nest",
+  "parent": "productivebees:bees"
+}

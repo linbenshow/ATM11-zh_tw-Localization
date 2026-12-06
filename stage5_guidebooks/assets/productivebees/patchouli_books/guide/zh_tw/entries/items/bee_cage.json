@@ -1,0 +1,21 @@
+{
+  "name": "蜜蜂籠",
+  "icon": "productivebees:bee_cage",
+  "category": "productivebees:items",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "productivebees:bee_cage",
+      "text": "蜜蜂籠可用於捕捉蜜蜂，以便儲存或運輸。要捕捉蜜蜂，只需手持籠子右鍵點選蜜蜂即可。將裝有蜜蜂的籠子對著地面右鍵點選，即可釋放蜜蜂。$(br2)外出旅行時務必隨身攜帶幾個籠子，以防遇到有趣的蜜蜂。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "productivebees:bee_cage",
+      "text": "遊戲前期很容易獲得"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "在有效的花朵方塊上釋放蜜蜂，會將蜜蜂的花朵位置設定為該方塊。同樣，在潛行狀態下於有效的蜂箱或蜂巢上釋放蜜蜂，會將蜜蜂的家園位置設定為該蜂箱或蜂巢。"
+    }
+  ]
+}

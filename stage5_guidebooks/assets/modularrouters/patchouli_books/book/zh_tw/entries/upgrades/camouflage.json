@@ -1,0 +1,15 @@
+{
+  "name": "偽裝升級",
+  "category": "modularrouters:upgrades",
+  "icon": "modularrouters:camouflage_upgrade",
+  "pages": [
+    {
+      "type": "text",
+      "text": "此升級允許你將路由器偽裝成其他方塊。$(thing)潛行+右鍵點選/$一個方塊，即可將該方塊記錄到偽裝升級上。插入路由器後，該路由器將呈現所記錄方塊的外觀。$(p)注意：手持$(thing)模組化路由器/$時，附近處於偽裝狀態的路由器會被高亮顯示。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modularrouters:camouflage_upgrade"
+    }
+  ]
+}

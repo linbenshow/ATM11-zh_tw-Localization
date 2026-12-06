@@ -1,0 +1,142 @@
+{
+  "quest.418E0A23EC74F320.quest_desc": [
+    "這是一臺對你後續發展至關重要的機器。"
+  ],
+  "quest.46EFCAE81C09368A.title": "機器核心",
+  "quest.208F759905CF7744.quest_subtitle": "沒錯，這裡有無人機",
+  "quest.35BC118040E7428F.quest_subtitle": "不要在貓附近使用",
+  "quest.46EFCAE81C09368A.quest_subtitle": "所有機器都要用到機器核心",
+  "quest.1DBF1D4061518B0B.quest_subtitle": "把一份變成更多份",
+  "quest.3EB34CC8A3B0DB3C.quest_subtitle": "不適合拿去喂倉鼠",
+  "quest.3DD27DED791C6A0B.quest_subtitle": "最大產出",
+  "quest.1B2BD489D5173B40.quest_subtitle": "獲取它的方法有很多",
+  "quest.58819CE09A648A43.title": "基礎構件",
+  "quest.7032AC2B9066CC39.quest_desc": [
+    "把它安裝在外掛欄位上，你就能獲得更多可安裝外掛的空間。"
+  ],
+  "quest.4EAD06B0B3AD7D6E.quest_subtitle": "將粗礦粉碎成碎塊",
+  "quest.53D5A6F210DF199C.title": "能量傳輸",
+  "quest.5932B5AD48F6AB74.quest_desc": [
+    "使用&5管道昇壓器&r供能，可以提高&2Oritech&r管道的提取速度。"
+  ],
+  "quest.55DCCC4035B8BB2A.quest_subtitle": "將獄髓與鉑混合",
+  "quest.4A19FA0912FE38B5.title": "尚未實裝",
+  "quest.175509632CBF8631.quest_desc": [
+    "提高所有磨粉配方的產量。"
+  ],
+  "quest.0C9F9196CA49FF8D.title": "Oritech 起步",
+  "quest.6134991F25B25B42.quest_subtitle": "不只是個合成臺",
+  "task.7C454550A8F933AC.title": "發電",
+  "task.6E85FE06F0AA556A.title": "寶石",
+  "quest.01C0DC225CB25A0C.title": "攻擊生物",
+  "quest.6FFD0301AC8C83ED.quest_subtitle": "降低能量消耗",
+  "quest.7032AC2B9066CC39.quest_subtitle": "更多外掛！",
+  "quest.53D5A6F210DF199C.quest_subtitle": "平穩傳輸 10k RF/t",
+  "quest.290C1416EA2B5DF2.quest_subtitle": "它們看起來有點乾巴巴的",
+  "quest.35BC118040E7428F.quest_desc": [
+    "終界鐳射器有多種用途：",
+    "",
+    "1. 它可以以非常炫酷的方式傳輸能量。",
+    "2. 它可以用來轉化材料。",
+    "3. 它可以破壞方塊。",
+    "4. 它能加速紫水晶生長。"
+  ],
+  "quest.70FAD4013FA8A14A.quest_subtitle": "提高處理速度",
+  "quest.161EDD68FF1A7F1B.quest_subtitle": "以熔岩為燃料",
+  "quest.5E9AF8BB2C67DCCE.quest_subtitle": "運輸液體的方法可不少",
+  "quest.0EC0F93FA4B4BE49.quest_desc": [
+    "這臺機器只能由&5終界鐳射器&r供能，可用於製作高價值物品。"
+  ],
+  "task.7C85CBE79E91F28B.title": "外掛",
+  "quest.1D9A00C81C2A97F0.quest_subtitle": "有點不過癮",
+  "quest.6539582429A70EE8.quest_subtitle": "Oritech 可以使用本模組包中多數來源產生的能量",
+  "quest.1F139091C1B4E50B.quest_subtitle": "普通電路",
+  "quest.3DD27DED791C6A0B.quest_desc": [
+    "要使用&5Oritech&r處理礦石，你需要使用裝有&6流體處理外掛&r的&a離心機&r，以及&a磨粉機&r或&6粉碎工廠&r。"
+  ],
+  "quest.418E0A23EC74F320.quest_subtitle": "你把我轉得暈頭轉向……",
+  "task.3CC9C741B461AD4B.title": "碎塊",
+  "quest.0EC0F93FA4B4BE49.quest_subtitle": "終極合成機器",
+  "quest.175509632CBF8631.quest_subtitle": "更好的磨粉機",
+  "quest.7D2F41DD9774DDA7.title": "物品運輸",
+  "quest.5F8363EC8F4499B6.quest_subtitle": "製作合金",
+  "quest.6134991F25B25B42.quest_desc": [
+    "&l裝配器&r不僅能讓你製作&a更高階的物品&r，還能提高某些其他物品的產量。"
+  ],
+  "quest.0C9F9196CA49FF8D.quest_subtitle": "找到鎳礦石，開始你的旅程",
+  "quest.4ED29ACF4A699E1B.quest_subtitle": "更上一層樓",
+  "quest.4F89C04CEBF812F9.quest_subtitle": "將寶石熔煉成錠",
+  "quest.114EACA9B32B32FB.quest_subtitle": "你懂的……",
+  "quest.4EAD06B0B3AD7D6E.title": "碎塊",
+  "quest.5189D72ED3808DC6.quest_desc": [
+    "對紫水晶簇使用你的目標指示器&a潛行右鍵&r，然後再對鐳射器&a潛行右鍵&r以設定目標。",
+    "",
+    "這些小晶體可不只是好看。它們可以儲存能量，還能用來製作更復雜的機器。"
+  ],
+  "quest.5932B5AD48F6AB74.quest_subtitle": "讓它們更快",
+  "quest.7937DE650CABC1FF.quest_subtitle": "以熔爐燃料運轉",
+  "quest.4CFA7EE8174E3FD8.quest_subtitle": "提高能量輸入速率",
+  "quest.334AB2ED426108C7.quest_subtitle": "隨你怎麼叫，反正它就是拿來磨的",
+  "task.2687A493F6A78164.title": "寶石",
+  "quest.5E9AF8BB2C67DCCE.title": "液體運輸",
+  "quest.38F4448F9603FE68.quest_subtitle": "距離偉大還差兩步",
+  "task.400E42F53FDE783C.title": "錠",
+  "quest.7CBAD1047B087803.quest_desc": [
+    "現在你有了&e碎塊&r，給離心機裝上流體處理外掛後，就可以向其中輸入&a硫酸&r。當&e碎塊&r經過這種酸處理後，你將得到寶石。",
+    "",
+    "或者，你也可以使用&9水&r，但產出會更低。",
+    "",
+    "&l&o&n注意&r",
+    "",
+    "目前，有些配方存在問題，會產出粉末或粒。"
+  ],
+  "quest.124CD4B8876B81F6.quest_subtitle": "儲存你產出的能量",
+  "quest.1630CFBFB562C43B.quest_subtitle": "使用液體燃料發電",
+  "quest.3DD27DED791C6A0B.title": "礦石處理",
+  "quest.02315D55EB638E3C.quest_subtitle": "製出生物質並加以利用",
+  "quest.53880926982968FD.quest_subtitle": "說出我的名字",
+  "quest.6EBFA16D212A7B22.quest_subtitle": "登峰造極",
+  "quest.58819CE09A648A43.quest_subtitle": "這些會用於製造大多數機器",
+  "quest.24310BEACE75749D.quest_desc": [
+    "外掛既是&5Oritech&r的升級部件，也是功能模組。",
+    "",
+    "外掛需要安裝在類似插口的欄位上。可安裝的外掛數量取決於所使用的機器核心。",
+    "",
+    "",
+    "{image:atm:textures/questpics/oritech/ori-addon-slot.png width:50 height:100 align:left}",
+    "",
+    "外掛還會為機器增加額外功能。有時你需要安裝特定外掛，相關配方才能正常工作。"
+  ],
+  "quest.4F89C04CEBF812F9.title": "金屬錠",
+  "quest.1DBF1D4061518B0B.title": "精煉礦石",
+  "quest.7084E47579D62B52.quest_subtitle": "用來實現更多功能的電路",
+  "quest.24310BEACE75749D.quest_subtitle": "讓機器更有價值",
+  "quest.50243E5CF1B156ED.quest_subtitle": "從晶質鈾到鈽",
+  "quest.1831B35A3239B583.quest_subtitle": "同時處理多個配方",
+  "quest.7CBAD1047B087803.quest_subtitle": "離心碎塊居然能得到寶石……？",
+  "quest.208F759905CF7744.quest_desc": [
+    "無人機港速度相當快，但要正常工作，二者之間至少需要相隔&450 格&r。",
+    "",
+    "要使用無人機港，先放下 2 個無人機港，並用你的&5目標指示器&r對其中一個&a潛行右鍵&r，記錄它的位置。開啟第二個無人機港的介面，把&5目標指示器&r放進去。",
+    "",
+    "現在，當放入了&5目標指示器&r的那個無人機港中有物品時，它就會發射無人機來運輸這些物品。"
+  ],
+  "quest.46EFCAE81C09368A.quest_desc": [
+    "機器核心構成了&9Oritech&r機器的基礎。手持機器核心右鍵對應機器即可完成搭建。",
+    "",
+    "它們不會直接影響機器的速度或效率，只會影響可安裝的外掛數量。"
+  ],
+  "quest.50243E5CF1B156ED.quest_desc": [
+    "要獲得&5鈽粉&r，你必須在粉碎工廠中處理&a粗鈾&r，以獲得&5少量鈽粉&r，或者對&a鈾晶體&r發射一道&5終界鐳射器&r。"
+  ],
+  "quest.310FA9380CB3E0BB.quest_subtitle": "讓離心機能夠使用流體",
+  "quest.49D03933633D6A45.quest_subtitle": "它是 AI",
+  "quest.72E7AE66F2A7C4C4.quest_subtitle": "讓機器能夠使用流體",
+  "quest.6134991F25B25B42.title": "組裝萬物",
+  "quest.7CBAD1047B087803.title": "離心出寶石",
+  "quest.11A4C57600E692EC.quest_subtitle": "提高機器的能量容量",
+  "quest.5189D72ED3808DC6.quest_subtitle": "用鐳射給紫水晶充能",
+  "quest.01C0DC225CB25A0C.quest_subtitle": "生物校位外掛可讓鐳射器瞄準生物",
+  "quest.124CD4B8876B81F6.title": "儲存能量",
+  "quest.2A69272FD3C57924.quest_subtitle": "稍微更上一層樓"
+}

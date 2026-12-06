@@ -1,0 +1,17 @@
+{
+  "name": "殘暴生怪磚",
+  "icon": "minecraft:zombie_head",
+  "category": "apotheosis:adventure/rogue_spawners",
+  "flag": "apotheosis:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "殘暴生怪磚是流氓生怪磚的一個子型別，它所生成的怪物比平時更強大。$(p)這些怪物的生命值、盔甲和傷害都比一般的怪物高，而且不怕火。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "唯一的好處是，這些生怪磚在召喚增援之前會有明顯的延遲。"
+    }
+  ]
+}

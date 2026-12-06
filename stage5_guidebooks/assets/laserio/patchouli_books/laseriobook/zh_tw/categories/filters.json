@@ -1,0 +1,6 @@
+{
+  "name": "過濾器",
+  "description": "使用過濾器，你可以控制什麼東西能或者不能被卡轉移。",
+  "sortnum": 3,
+  "icon": "laserio:filter_basic"
+}

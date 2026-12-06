@@ -1,0 +1,19 @@
+{
+  "name": "分配模組",
+  "category": "modularrouters:modules",
+  "icon": "modularrouters:distributor_module",
+  "pages": [
+    {
+      "type": "text",
+      "text": "這是$(l:modules/sender_2)傳送模組 Mk2/$的擴充套件版本，可以將物品傳送至多個目標。$(thing)潛行右鍵點選/$一個容器即可將其新增到分配模組，再次$(thing)潛行右鍵點選/$該容器則可將其移除。$(p)分配模組最多可分配至 8 個目標。"
+    },
+    {
+      "type": "text",
+      "text": "你可以透過右側的圖形介面控制元件對分配策略進行更多控制：$(li)$(bold)輪詢排程/$ - 儘可能均勻地輪流分配到各個容器$(li)$(bold)隨機/$ - 隨機選擇一個目標$(li)$(bold)最近/$ - 始終填滿有物品空間的最靠近的目標$(li)$(bold)最遠/$ - 始終填滿有物品空間的最遠的目標"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modularrouters:distributor_module"
+    }
+  ]
+}

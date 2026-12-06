@@ -1,0 +1,31 @@
+{
+  "name": "寶石櫃",
+  "icon": "apotheosis:gem_case",
+  "category": "apotheosis:adventure/gems",
+  "flag": "apotheosis:adventure",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apotheosis:gem_case",
+      "text": "$(9)寶石櫃$()是用於存放$(l:apotheosis:adventure/gems/gems)寶石$()的儲存裝置。$(p)每種型別與純度的寶石最多可存放三萬兩千顆，還可升級為容量更大的版本。"
+    },
+    {
+      "title": "過濾器",
+      "type": "patchouli:text",
+      "text": "寶石櫃擁有兩個過濾器：名稱過濾器與物品過濾器。$(p)名稱過濾器可按寶石名稱進行搜尋，而物品過濾器則可搜尋適用於指定物品的寶石。"
+    },
+    {
+      "title": "寶石切割",
+      "type": "patchouli:text",
+      "text": "寶石櫃還擁有六個輔助欄位，用於容納升級材料。$(p)若材料與寶石數量足夠，可按照純度升級配方，在寶石櫃內直接升級寶石。$(p)這一功能實際上完全淘汰了$(l:apotheosis:adventure/gems/gem_cutting)寶石切割臺$()。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "apotheosis:ender_gem_case",
+      "title": "至尊寶石櫃",
+      "link_recipe": true,
+      "text": "$(9)法貝熱公司寶石櫃$()擁有二十億的$(6)儲存容量$()。$(p)它無法直接合成，必須透過$(l:apotheosis:enchanting/table/infusion)灌注附魔$()來製作。"
+    }
+  ]
+}

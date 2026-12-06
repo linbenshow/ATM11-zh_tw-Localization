@@ -1,0 +1,29 @@
+{
+  "name": "收集資源",
+  "icon": "mffs:steel_compound",
+  "category": "mffs:getting_started",
+  "sortnum": 1,
+  "turnin": "mffs:smelt_steel",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "邁向力場的第一步是獲取基礎資源。$(br)MFFS 的元件主要由$(5)鋼錠$()製成，只需兩個簡單步驟即可合成。首先，在工作臺中合成一些$(5)鋼複合物$()，然後將其熔鍊成錠。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mffs:steel_compound",
+      "text": "將 1 個鐵錠與 4 個煤炭合成，得到鋼複合物。"
+    },
+    {
+      "type": "patchouli:smelting",
+      "recipe": "mffs:steel_ingot",
+      "text": "將鋼複合物熔鍊成鋼錠。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mffs:steel_ingot",
+      "link_recipe": true,
+      "text": "這是你在MFFS中最常用的合成材料之一。它用於合成$(5)聚焦矩陣$()、$(2)空白卡$()等基礎元件，以及力場機械。"
+    }
+  ]
+}

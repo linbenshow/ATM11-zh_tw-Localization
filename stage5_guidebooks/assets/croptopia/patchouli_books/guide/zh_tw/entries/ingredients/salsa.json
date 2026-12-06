@@ -1,0 +1,12 @@
+{
+  "name": "薩爾薩醬",
+  "icon": "croptopia:salsa",
+  "category": "croptopia:ingredients",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:salsa",
+      "text": "辣蔥醬的配方。"
+    }
+  ]
+}

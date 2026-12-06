@@ -1,0 +1,15 @@
+{
+  "name": "紅石訊號",
+  "icon": "rftoolsutility:redstone_information",
+  "category": "rftoolsbase:category_rftoolsutility_logic",
+  "extra_recipe_mappings": {
+    "rftoolsutility:redstone_information": 0,
+    "rftoolsutility:tablet_redstone": 0
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "此物品可以儲存多個紅石頻道（$(5)右鍵點選$()$(l:rftoolsbase:logic/redstone_transmitter)紅石訊號發信器$(/l)或$(l:rftoolsbase:logic/redstone_receiver)紅石訊號接收器$(/l)即可新增頻道）。然後你可以將它放入$(l:rftoolsbase:tools/tablet)石板$(/l)中，從而從任何地方檢視和更改紅石訊號。"
+    }
+  ]
+}

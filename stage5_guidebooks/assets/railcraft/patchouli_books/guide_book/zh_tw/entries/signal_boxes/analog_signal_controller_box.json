@@ -1,0 +1,11 @@
+{
+  "name": "模擬訊號控制盒",
+  "icon": "railcraft:analog_signal_controller_box",
+  "category": "railcraft:signal_boxes",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "模擬訊號控制盒，與它的前代控制箱一樣可以發出訊號，但它並不是簡單地在供能時發出一種訊號、斷電時發出另一種訊號。它會根據接收到的紅石充能強度發出不同型別的訊號。你可以在GUI中設定，例如紅石充能為5時發出綠色訊號、紅石充能為0時發出紅色訊號，並在紅石充能為15時設為關閉。"
+    }
+  ]
+}

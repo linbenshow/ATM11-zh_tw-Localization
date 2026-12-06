@@ -1,0 +1,13 @@
+{
+  "name": "寒冰荊棘",
+  "icon": "minecraft:enchanted_book",
+  "category": "apotheosis:enchanting/enchantments",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)寒冰荊棘$()是一個胸甲魔咒。$(p)它對攻擊者施加緩慢效果。持續時間和強度隨魔咒等級而變化。$(p)它與$(9)荊棘$()互斥。"
+    }
+  ]
+}

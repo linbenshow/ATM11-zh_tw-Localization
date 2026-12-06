@@ -1,0 +1,36 @@
+{
+  "name": "力場子容器",
+  "icon": "mffs:fortron_capacitor",
+  "category": "mffs:machines",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "mffs:fortron_capacitor",
+      "link_recipe": true,
+      "text": "$(9)Fortron電容器$()是MFFS機器的能量儲存與管理裝置。它用於收集$(l:mffs:machines/coercion_deriver)能源轉換器$()產生的力場子，並將其傳輸給其他需要$(l:mffs:getting_started/fortron)力場子$()才能執行的機器，本質上充當一個“大廳”。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mffs:fortron_capacitor",
+      "text": "合成$(9)Fortron電容器$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "用法",
+      "text": "放置電容器並設定它應使用的頻率。預設情況下，電容器使用頻率編號0，但可以透過以下方式更改：$(li)右鍵點選電容器，並在其GUI中輸入所需的頻率編號$(li)手持$(l:mffs:tools/frequency_card)頻率卡$()並Shift+右鍵點選電容器。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "透過提供紅石訊號來啟用Fortron電容器。啟用後，電容器將從紅色變為藍色，並開始在相同頻率且處於範圍內（預設15格）的其他MFFS裝置之間傳輸$(l:mffs:getting_started/fortron)力場子$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "可升級性",
+      "text": "Fortron電容器可以透過安裝各種模組來增強其能力：$(li)$(l:mffs:upgrade_modules/scale_module)$(5)尺寸模組$()：使電容器能夠在更遠的距離上與其他MFFS機器連線。每個模組將範圍從預設的15格增加1格。$(li)$(l:mffs:upgrade_modules/speed_module)$(5)速度模組$()：使電容器能夠更快地在機器之間傳輸$(l:mffs:getting_started/fortron)力場子$()。每個模組將傳輸速率提高50 FE。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l:mffs:upgrade_modules/capacity_module)$(5)電容模組$()：增加電容器能夠儲存的$(l:mffs:getting_started/fortron)力場子$()數量。"
+    }
+  ]
+}

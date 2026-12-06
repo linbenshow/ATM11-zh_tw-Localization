@@ -1,0 +1,21 @@
+{
+  "name": "高階投物器",
+  "sortnum": 12,
+  "category": "justdirethings:machines",
+  "icon": "justdirethings:droppert2",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "高階投物器是$(l:justdirethings:mach_droppert1)初級投物器$(/l)的升級版。$(br2)與大多數高階機器不同，高階投物器不可更改半徑，但仍可更改偏移，也即可以在更遠處投出物品。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "介面中央 3x3 的網格用於存放可以投出的物品。$(br2)過濾槽用於指定何種物品可以投出，以及按照何種$(l)順序$()投出！例如，向過濾槽放入鵝卵石，再放入紅石粉；則投物器會首先投出鵝卵石，再投出紅石粉。$(br2)紅石粉耗盡後投物器會停滯，直至再次補充。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "高階投物器",
+      "recipe": "justdirethings:droppert2"
+    }
+  ]
+}

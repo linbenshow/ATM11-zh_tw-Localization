@@ -1,0 +1,16 @@
+{
+  "name": "鯊魚利齒",
+  "icon": "livingthings:shark_tooth",
+  "category": "livingthings:item_category",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(br)$(bold)獲取：$()$(br)可由鯊魚掉落"
+    },
+    {
+      "type": "spotlight",
+      "item": "livingthings:shark_tooth",
+      "text": "$(br)$(bold)用法：$()$(li)可用於製作箭矢$(li)可合成骨粉"
+    }
+  ]
+}

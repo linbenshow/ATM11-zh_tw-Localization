@@ -1,0 +1,9 @@
+{
+  "defaultoptions.configuration.title": "預設選項",
+  "defaultoptions.configuration.defaultDifficulty": "預設難易度",
+  "defaultoptions.configuration.defaultDifficulty.tooltip": "新建世界時預設選取的難易度。",
+  "defaultoptions.configuration.lockDifficulty": "鎖定難易度",
+  "defaultoptions.configuration.lockDifficulty.tooltip": "設為 true 時，新建世界的難易度將鎖定為指定預設值。若不使用外部工具，玩家將無法解鎖！這恐怕不是好主意，不建議啟用。我到底為什麼要加這個選項？",
+  "defaultoptions.configuration.defaultResourcePacks": "預設資源包",
+  "defaultoptions.configuration.defaultResourcePacks.tooltip": "首次啟動時預設啟用的資源包 ID 清單。"
+}

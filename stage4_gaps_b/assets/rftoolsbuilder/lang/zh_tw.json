@@ -1,0 +1,6 @@
+{
+  "block.rftoolsbuilder.composer": "形狀組合器",
+  "block.rftoolsbuilder.projector": "投影器",
+  "block.rftoolsbuilder.scanner": "掃描器",
+  "message.rftoolsbuilder.composer.header": "此機器可將多張形狀卡合併為組合卡，並允許對每個子形狀進行旋轉、翻轉與布林運算"
+}

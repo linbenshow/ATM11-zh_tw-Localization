@@ -1,0 +1,25 @@
+{
+  "name": "機器基座",
+  "icon": "rftoolsbase:machine_base",
+  "category": "rftoolsbase:category_basics",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)機器基座$()與$(l:rftoolsbase:basics/machine_frames)機器框架$()類似，都是合成材料，但製成的機器略有不同。$(br2)機器基座製作的機器高度只有四分之一格，且通常帶有某種形式的$(thing)紅石$()輸出或輸入。"
+    },
+    {
+      "type": "text",
+      "text": "當你放置這些機器時，它朝向的方向由$(thing)游標距離方塊哪條邊最近$()決定。$(br2)你可以想象在要放置機器的方塊側面有一個X形，然後想想你看的是X的哪個'四分之一'。$(br2)輸出將朝向這個方向，輸入則來自相反方向。"
+    },
+    {
+      "type": "text",
+      "text": "這對於將機器放置在狹窄空間或牆壁上尤其有用——這也是這些方塊較為便利的特性之一。$(br2)當然，如果你不喜歡方塊朝向的方向，你可以隨時用$(l:rftoolsbase:tools/smartwrench)扳手$()調整——只需在扳手模式下右鍵點選即可改變它的朝向。"
+    },
+    {
+      "type": "crafting",
+      "heading": "機器基座",
+      "recipe": "rftoolsbase:machine_base",
+      "text": "$(item)機器基座$()本身沒有任何功能，但它是許多配方中其他方塊的基礎材料。"
+    }
+  ]
+}

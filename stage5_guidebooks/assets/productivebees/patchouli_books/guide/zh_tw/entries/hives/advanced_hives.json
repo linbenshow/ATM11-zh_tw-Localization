@@ -1,0 +1,26 @@
+{
+  "name": "高階蜂箱",
+  "icon": "productivebees:advanced_oak_beehive",
+  "category": "productivebees:hives",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "productivebees:advanced_oak_beehive",
+      "text": "資源蜜蜂在原版蜂箱的基礎上擴充套件出了高階蜂箱。與原版蜂箱不同，高階蜂箱在可採集時不需要附近有篝火，即使蜜蜂仍在其中，也可以不使用絲綢之觸直接破壞和移動它。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "productivebees:hives/advanced_oak_beehive",
+      "text": "根據你的模組包中可用的其他木材，有多種樣式的高階蜂箱可供選擇。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "高階蜂箱擁有一個GUI，你可以在其中檢視當前蜂箱內有哪些蜜蜂，並取出任何已產出的資源。高階蜂箱還可以使用$(l:hives/expansion_boxes)擴容盒$(/l)進一步升級。安裝一個$(l:hives/expansion_boxes)擴容盒$(/l)可以將蜜蜂容量從3提升到5，並允許安裝$(l:items/upgrades)升級卡$(/l)。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "如果你厭倦了等待蜜蜂完成工作並離開蜂箱，你可以用木棍敲擊蜂箱或蜂巢將其強制趕出，但這會丟失所有生產進度。只有在蜜蜂能夠安全離開時才有效。"
+    }
+  ]
+}

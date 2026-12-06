@@ -1,0 +1,19 @@
+{
+  "name": "企鵝",
+  "icon": "livingthings:penguin_spawn_egg",
+  "category": "livingthings:passive_mobs_category",
+  "pages": [
+    {
+      "type": "text",
+      "text": "一種非常健談的可愛動物。$(br2)$(bold)生命值：$()5顆紅心$(br2)$(bold)繁殖食物：$()$(li)生鮭魚$(li)生鱈魚$(li)河豚"
+    },
+    {
+      "type": "entity",
+      "entity": "livingthings:penguin",
+      "rotate": false,
+      "scale": 1.0,
+      "default_rotation": 45,
+      "text": "可以在$(bold)雪$()類生態域中找到。"
+    }
+  ]
+}

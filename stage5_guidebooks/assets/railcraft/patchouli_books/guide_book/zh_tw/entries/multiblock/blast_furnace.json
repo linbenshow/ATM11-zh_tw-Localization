@@ -1,0 +1,16 @@
+{
+  "name": "高爐",
+  "icon": "railcraft:blast_furnace_bricks",
+  "category": "railcraft:multiblock",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "高爐是一個3x3x4的磚塊結構，中間為空心，用於將鐵錠轉化為鋼錠。$(br2)烤爐由34塊特殊磚塊構成，這些磚塊由地獄磚、靈魂砂和岩漿膏製成。若將其拆解，建造一個高爐需要36塊地獄磚、36份靈魂砂和9份岩漿膏。高爐之間不能緊鄰建造——兩個高爐之間必須至少隔一個方格。"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "name": "高爐",
+      "multiblock_id": "railcraft:blast_furnace"
+    }
+  ]
+}

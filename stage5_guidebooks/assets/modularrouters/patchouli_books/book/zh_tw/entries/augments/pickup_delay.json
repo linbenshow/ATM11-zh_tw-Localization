@@ -1,0 +1,15 @@
+{
+  "name": "延遲拾取拓展",
+  "category": "modularrouters:augments",
+  "icon": "modularrouters:pickup_delay_augment",
+  "pages": [
+    {
+      "type": "text",
+      "text": "此增強件只能新增到$(l:modules/dropper)投擲器/$和$(l:modules/flinger)投擲模組/$模組中。$(p)該增強件可以堆疊；每增加一個增強件，掉落/投擲出的物品的撿拾延遲就會增加10刻（0.5秒）。例如，當你不想玩家不小心撿拾到附近掉落的物品時，這就很有用。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modularrouters:pickup_delay_augment"
+    }
+  ]
+}

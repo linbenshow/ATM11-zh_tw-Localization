@@ -1,0 +1,11 @@
+{
+  "name": "高速過渡軌道",
+  "icon": "railcraft:high_speed_transition_track",
+  "category": "railcraft:tracks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "這種定向加速鐵軌在通電後只會向一個方向加速礦車。反向行駛的礦車，在鐵軌通電時會被減速至普通礦車速度，未通電時則會被減速至停止。"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "模組",
+  "description": "模組需放入模組化路由器中，用於定義路由器的功能。",
+  "icon": "modularrouters:sender_module_1",
+  "sortnum": 2
+}

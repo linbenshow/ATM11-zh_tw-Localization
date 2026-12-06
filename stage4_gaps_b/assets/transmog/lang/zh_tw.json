@@ -1,0 +1,13 @@
+{
+  "tag.item.transmog.transmog_fuels": "塑形燃料",
+  "transmog.config.disable_during_pvp_duration": "PvP 期間停用塑形",
+  "transmog.config.disable_during_pvp_duration.label": "%d 秒",
+  "transmog.config.disable_during_pvp_duration.tooltip": "當你攻擊或被其他玩家攻擊時，在指定時間內暫時停用塑形外觀顯示。設為 0 則忽略 PvP。",
+  "transmog.config.tooltip": "工具提示詳細程度",
+  "transmog.config.tooltip.full": "完整",
+  "transmog.config.tooltip.full.tooltip": "將塑形目標外觀物品的完整工具提示加入此物品的提示中。此為預設選項。",
+  "transmog.config.tooltip.minimal": "精簡",
+  "transmog.config.tooltip.minimal.tooltip": "僅將塑形目標外觀物品的名稱加入此物品的工具提示中。",
+  "transmog.config.tooltip.none": "無",
+  "transmog.config.tooltip.none.tooltip": "不在工具提示中加入任何塑形相關資訊。"
+}

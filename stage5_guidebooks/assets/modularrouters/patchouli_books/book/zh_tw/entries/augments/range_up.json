@@ -1,0 +1,16 @@
+{
+  "name": "範圍升級拓展",
+  "category": "modularrouters:augments",
+  "icon": "modularrouters:range_up_augment",
+  "pages": [
+    {
+      "type": "text",
+      "text": "此增強件可新增到任何具有法術距離的模組中（寄件人 $(l:modules/sender_1)Mk1/$ / $(l:modules/sender_2)Mk2/$，抽取模組 $(l:modules/puller_1)Mk1/$ / $(l:modules/puller_2)Mk2/$，擠壓機 $(l:modules/extruder_1)Mk1/$ / $(l:modules/extruder_2)Mk2/$，$(l:modules/fluid_2)流體 Mk2/$，$(l:modules/vacuum)真空/$）。$(p)可以堆疊；每個增強件都會將模組的法術距離增加一個方塊。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modularrouters:range_up_augment",
+      "recipe2": "modularrouters:range_up_from_down"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "advancement.dungeons_arise.find_kisegi_sanctuary.title": "同情惡魔",
+  "advancement.dungeons_arise.find_kisegi_sanctuary.desc": "找到奇蹟聖所",
+  "advancement.dungeons_arise.find_mining_complex.title": "餵飽機器",
+  "advancement.dungeons_arise.find_mining_complex.desc": "找到採礦複合設施",
+  "enchantment.dungeons_arise.purification": "淨化",
+  "enchantment.dungeons_arise.purification.desc": "有機率抵銷所有即將施加的中毒與凋零效果，並釋放能量衝擊波傷害附近敵人。",
+  "enchantment.dungeons_arise.voltaic_shot": "伏特射擊",
+  "enchantment.dungeons_arise.voltaic_shot.desc": "為箭矢注入電能，使其筆直飛行並在命中時引發爆炸。",
+  "enchantment.dungeons_arise.discharge": "過載放電",
+  "enchantment.dungeons_arise.discharge.desc": "攻擊敵人會累積速度，但當速度達到高峰時會引發劇烈爆炸放電，同時傷害目標與攻擊者。",
+  "enchantment.dungeons_arise.lolths_curse": "羅絲之詛咒",
+  "enchantment.dungeons_arise.lolths_curse.desc": "攻擊敵人時有機率回復生命值，但敵人身上可能鑽出蜘蛛。傷害節肢生物會將傷害反彈給持有者。",
+  "enchantment.dungeons_arise.ensnaring": "誘捕",
+  "enchantment.dungeons_arise.ensnaring.desc": "傷害敵人時有機率施加更強的緩速效果，並召喚尖牙攻擊周圍所有怪物。"
+}

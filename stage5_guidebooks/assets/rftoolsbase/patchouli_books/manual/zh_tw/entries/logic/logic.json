@@ -1,0 +1,24 @@
+{
+  "name": "邏輯器",
+  "icon": "rftoolsutility:logic",
+  "category": "rftoolsbase:category_rftoolsutility_logic",
+  "extra_recipe_mappings": {
+    "rftoolsutility:logic": 0
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "此方塊擁有三個紅石輸入和一個輸出。透過GUI，你可以將這三個輸入的任意組合轉換為單一輸出。對於每一種輸入組合，你都可以將輸出設定為關、開或保持。在“保持”模式下，輸出的狀態將與輸入切換至此狀態之前的狀態相同。"
+    },
+    {
+      "type": "text",
+      "title": "GUI",
+      "text": "GUI 列出了三個輸入側的所有輸入組合。將每一行設定為關閉、開啟或保留；保留會保持之前的輸出狀態。"
+    },
+    {
+      "type": "crafting",
+      "heading": "數字",
+      "recipe": "rftoolsutility:logic"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "掉落物傳送",
+  "sortnum": 1,
+  "category": "justdirethings:upgrades",
+  "icon": "justdirethings:upgrade_dropteleport",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "掉落物傳送升級能確保你搜刮的戰利品完好無損。這一新穎升級會將掉落物直接傳送到繫結的容器中。$(br2)手持工具 Shift 右鍵點選箱子等容器即可繫結。此後，礦石、生物等產生的掉落物就會直接傳送到那裡面！"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "掉落物傳送升級的配方",
+      "recipe": "justdirethings:upgrade_dropteleport"
+    }
+  ]
+}

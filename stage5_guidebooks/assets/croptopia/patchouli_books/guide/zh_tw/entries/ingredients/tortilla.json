@@ -1,0 +1,12 @@
+{
+  "name": "墨西哥玉米餅",
+  "icon": "croptopia:tortilla",
+  "category": "croptopia:ingredients",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:tortilla",
+      "text": "玉米餅的配方。"
+    }
+  ]
+}

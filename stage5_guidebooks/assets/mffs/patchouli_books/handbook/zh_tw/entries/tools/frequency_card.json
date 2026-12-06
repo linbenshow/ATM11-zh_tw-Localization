@@ -1,0 +1,18 @@
+{
+  "name": "頻率卡",
+  "icon": "mffs:frequency_card",
+  "category": "mffs:tools",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "mffs:frequency_card",
+      "link_recipe": true,
+      "text": "$(5)頻率卡$()可以儲存、記憶並生成互動機器所需的頻率。將它放入機器的頻率槽中即可設定其頻率。對任意機器使用它，該機器的頻率就會被設定為卡上所儲存的頻率。手持頻率卡潛行並右鍵點選，即可生成一個隨機頻率。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mffs:frequency_card",
+      "text": "合成$(5)頻率卡$()。"
+    }
+  ]
+}

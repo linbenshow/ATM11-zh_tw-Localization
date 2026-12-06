@@ -1,0 +1,13 @@
+{
+  "name": "攻擊速度",
+  "icon": "minecraft:golden_sword",
+  "category": "apotheosis:adventure/attributes",
+  "flag": "apotheosis:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)攻擊速度$()控制你的攻擊頻率。如果你的攻擊速度為2，那麼你每秒可以攻擊兩次。$(p)各種物品可以增加你的攻擊速度。"
+    }
+  ]
+}

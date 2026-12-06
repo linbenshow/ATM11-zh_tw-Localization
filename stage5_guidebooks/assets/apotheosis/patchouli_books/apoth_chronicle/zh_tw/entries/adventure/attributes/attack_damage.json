@@ -1,0 +1,13 @@
+{
+  "name": "攻擊傷害",
+  "icon": "minecraft:diamond_sword",
+  "category": "apotheosis:adventure/attributes",
+  "flag": "apotheosis:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)攻擊傷害$()是控制你的攻擊能造成多少傷害的屬性。$(p)通常情況下，武器會提供這個屬性。"
+    }
+  ]
+}

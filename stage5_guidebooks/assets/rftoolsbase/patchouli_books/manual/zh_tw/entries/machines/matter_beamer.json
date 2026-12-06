@@ -1,0 +1,29 @@
+{
+  "name": "物質投影儀",
+  "icon": "rftoolsutility:matter_beamer",
+  "category": "rftoolsbase:category_rftoolsutility_machines",
+  "extra_recipe_mappings": {
+    "rftoolsutility:matter_beamer": 0
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "物質投影儀將材料物品傳送到$(l:rftoolsbase:machines/spawner)生物生成器$(/l)。它有一個輸入槽，啟用時消耗FE，並且只在連結的生物生成器可以使用物品時才發射物品。"
+    },
+    {
+      "type": "crafting",
+      "heading": "物質投影儀",
+      "recipe": "rftoolsutility:matter_beamer"
+    },
+    {
+      "type": "text",
+      "title": "連線",
+      "text": "對物質投影儀使用扳手，然後對目標生物生成器使用扳手。再次對已選定的投影儀使用扳手可清除目的地。"
+    },
+    {
+      "type": "text",
+      "title": "操作",
+      "text": "向物質投影儀發出紅石訊號，並插入生物生成器配方所需的材料。$(5)注魔$()模式每次脈衝傳送更多物品並降低FE消耗。"
+    }
+  ]
+}

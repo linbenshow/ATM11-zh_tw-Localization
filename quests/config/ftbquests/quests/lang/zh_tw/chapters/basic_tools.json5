@@ -1,0 +1,136 @@
+{
+  "quest.609D03E335CF32E2.quest_subtitle": "等級：&d6",
+  "quest.4CE6EB54B12EF6C5.quest_subtitle": "&f10 &c攻擊傷害",
+  "quest.47AED7219704EB3E.quest_subtitle": "&f18 &c攻擊傷害",
+  "task.57DD9261905988F3.title": "通用機械鋼劍",
+  "task.20210147BF5613E5.title": "探索模組鐵劍",
+  "quest.64EED65F80A91D9E.quest_subtitle": "等級：&b3",
+  "quest.579DA82672BF632C.quest_subtitle": "&f6 &c攻擊傷害",
+  "quest.70ED849A2EB44DEE.quest_subtitle": "等級：&b3",
+  "quest.17FE0C7748DD65CA.quest_desc": [
+    "&5等級 4&r 是鑽石工具等級，用於獲取黑曜石和獄髓。也用於一些模組礦石，如鈾和鉑。"
+  ],
+  "quest.09733948CBCB3FB9.title": "&d採集等級 6",
+  "quest.3CD307DDD6A5F5A3.quest_subtitle": "&f4 &c攻擊傷害",
+  "quest.1756F81ACFC56C58.quest_subtitle": "等級：&e5",
+  "quest.2A6753C806D2AF8D.quest_subtitle": "&f∞ &c攻擊傷害",
+  "task.236DA60F43220525.title": "魔法模組鐵劍",
+  "quest.2664388EBA1E8F90.quest_subtitle": "&f8 &c攻擊傷害",
+  "quest.5CD65553EF60029B.quest_desc": [
+    "探天者之鎬可以將挖掘的方塊直接傳送至玩家的揹包中。"
+  ],
+  "quest.03E05018D64DDEE1.title": "&e採集等級 5",
+  "quest.36A3ECD4F6CA2732.quest_subtitle": "&f8 &c攻擊傷害",
+  "quest.161878AB4236C58B.quest_subtitle": "&f6.5 &c攻擊傷害",
+  "task.6A098C929647B0A6.title": "魔法模組鑽石劍",
+  "task.485E17B9E80D5DFF.title": "神秘學鎬",
+  "task.63EB4BCA531A9F2A.title": "探索模組獄髓鎬",
+  "quest.70DB76D3E7704E2C.quest_subtitle": "&f12 &c攻擊傷害",
+  "task.735F8BA70FBE24BF.title": "探索模組鐵鎬",
+  "quest.2DB53A77C3CD90F1.quest_desc": [
+    "植物學家之鎬在與方塊互動時，會將其轉換為對應的苔蘚變種，前提是該方塊有苔蘚變種。"
+  ],
+  "quest.09733948CBCB3FB9.quest_desc": [
+    "&d等級 6&r 是最高等級，任何可破壞的方塊都可以用它挖掘，包括振金和難得素。"
+  ],
+  "quest.17FE0C7748DD65CA.title": "&5採集等級 4",
+  "quest.2A6753C806D2AF8D.quest_desc": [
+    "造成的傷害比你可能需要的還要多！不過也有一些缺點。"
+  ],
+  "quest.784D6D11C4F41215.quest_subtitle": "&f6.5 &c攻擊傷害",
+  "quest.36B9D5A99E1AA85C.quest_subtitle": "&f8 &c攻擊傷害",
+  "quest.252169A6EB4DD75B.quest_subtitle": "&f9 &c攻擊傷害",
+  "quest.16AAC61729C44881.quest_desc": [
+    "此任務由 &6AllTheMods 團隊&r 或 &2社群貢獻者&r 為 AllTheMods 模組包編寫。\\\\n\\\\n由於所有 &6AllTheMods&r 模組包均受 &e保留所有權利&r 許可，因此此任務不得在未經 &6AllTheMods 團隊&r 明確許可的情況下用於任何非官方釋出的模組包。\\\\n\\\\n此任務預設隱藏，如果你看到此任務，說明你正在編輯模式。"
+  ],
+  "quest.7EDF2CC08FC774F9.quest_subtitle": "&f10 &c攻擊傷害",
+  "task.68667F586AF5D058.title": "Dire Things鑽石鎬",
+  "quest.122282C288EAD366.quest_subtitle": "&f6 &c攻擊傷害",
+  "task.7EA0E7DF4C5C4858.title": "AE2鎬",
+  "quest.7B1818D2C5C2BB18.quest_desc": [
+    "靈魂行者之鎬可用於“礦脈挖掘”礦石塊。"
+  ],
+  "quest.79EF24E396779B9F.quest_subtitle": "等級：&f2",
+  "quest.4DCEC4B97E24B6F1.quest_subtitle": "&f17 &c攻擊傷害",
+  "quest.1D3F11194EA3BB73.quest_subtitle": "等級：&b3",
+  "quest.7338CA23B27B2AF8.quest_subtitle": "&f12 &c攻擊傷害",
+  "quest.4C8C56F960D92E9D.quest_subtitle": "&f51 &c攻擊傷害",
+  "quest.3B88D58B11B5DC78.quest_subtitle": "等級：&54",
+  "quest.3917DECAEF56A06A.quest_desc": [
+    "&f等級 2&r 是石鎬等級。幾乎只用於採集鐵礦。"
+  ],
+  "quest.01046CFBD7411AA6.quest_subtitle": "等級：&54",
+  "quest.7F076FC4F2187692.quest_subtitle": "&f8 &c攻擊傷害",
+  "quest.6601450C63FEEE61.title": "&b採集等級 3",
+  "quest.149BD1A9F82FA19A.quest_subtitle": "&f6 &c攻擊傷害",
+  "task.18DA9065596F9097.title": "模組金屬鐵鎬",
+  "quest.58DDD32F849940A0.quest_subtitle": "等級：&d6",
+  "quest.55A9EB63F4964FCF.quest_subtitle": "&f7 &c攻擊傷害",
+  "task.66ACCF967C939342.title": "保留所有權利",
+  "quest.7EC7E12C0880F8F5.quest_subtitle": "等級：&e5",
+  "quest.744AC6BD82FC2DEE.quest_subtitle": "&f36 &c攻擊傷害",
+  "quest.3B542DC05240242C.quest_subtitle": "&f6 &c攻擊傷害",
+  "quest.5151CDD8FCDE7A07.quest_desc": [
+    "歡迎來到基礎工具！\\\\n\\\\n你是否曾經拿到過一個從未見過或聽說過的新工具，並想知道它在其他工具中的位置？那麼這些任務非常適合你！\\\\n\\\\n（劍的排序是按照基礎傷害，那些可以升級或能獲得更高傷害的劍未被包含）。\\\\n\\\\n所有鎬和劍的任務都是可選的！"
+  ],
+  "quest.791A981914CE345F.quest_subtitle": "&f10 &c攻擊傷害",
+  "quest.492541735EBE6B0C.title": "尚未實裝",
+  "quest.6601450C63FEEE61.quest_desc": [
+    "&b等級 3&r 是鐵鎬等級，可以挖掘大多數礦石，如鑽石、綠寶石和金礦。"
+  ],
+  "quest.6EFA73A4D01F0052.quest_subtitle": "&f7 &c攻擊傷害",
+  "quest.57F47BA495B27F83.quest_desc": [
+    "&9等級 1&r 採集等級是最低的鎬等級，需要使用鎬。任何鎬都可以挖掘這些方塊。等級 1 的物品包括石塊、熔爐和煤炭礦石。"
+  ],
+  "task.53C6E9EAC8AC15EB.title": "Allthemodium 鎬",
+  "quest.3917DECAEF56A06A.title": "&f採集等級 2",
+  "quest.79E30114ED8870EE.quest_subtitle": "&f7 &c攻擊傷害",
+  "task.2363F64BEC430933.title": "石英劍",
+  "quest.03E05018D64DDEE1.quest_desc": [
+    "&e等級 5&r 基本上只能用於採集 Allthemodium 礦石，沒有其他用途。"
+  ],
+  "quest.5151CDD8FCDE7A07.quest_subtitle": "所有工具",
+  "quest.5A2908437EC43AC6.quest_subtitle": "等級：&54",
+  "quest.2EE4E88FC814AFA4.quest_subtitle": "等級：&91",
+  "quest.29A05589E96C0569.quest_subtitle": "等級：&54",
+  "quest.5CD65553EF60029B.quest_subtitle": "等級：&54",
+  "quest.4745488579AAF603.quest_subtitle": "&f5.8 &c攻擊傷害",
+  "quest.268F6E67AA79A7BD.quest_subtitle": "&f69 &c攻擊傷害",
+  "task.30921D2007B35206.title": "探索模組鑽石鎬",
+  "quest.51DBE688ED630DB1.quest_subtitle": "等級：&54",
+  "quest.5151CDD8FCDE7A07.title": "基礎工具！",
+  "task.2962DF63EE602AD6.title": "機械模組鐵鎬",
+  "quest.7BCE96070C36D547.quest_subtitle": "&f7.5 &c攻擊傷害",
+  "quest.01EE2526B43B6502.quest_subtitle": "等級：&b3",
+  "quest.2007EF64F0406090.quest_subtitle": "&f24 &c攻擊傷害",
+  "quest.299F56B753286D0C.quest_subtitle": "等級：&e5",
+  "quest.7CA60DC31447E57A.quest_subtitle": "&f7 &c攻擊傷害",
+  "quest.480FA9FE57743B66.quest_subtitle": "&f5 &c攻擊傷害",
+  "quest.56970D44D4C9015A.quest_subtitle": "&f7 &c攻擊傷害",
+  "quest.680ECE3D8DCDC515.quest_subtitle": "&f13 &c攻擊傷害",
+  "task.5D3CB6FE8F0ED9A5.title": "採掘小幫手",
+  "quest.2B9AF0D6ED8BA628.quest_subtitle": "&f6 &c攻擊傷害",
+  "quest.512396B331108BAF.quest_subtitle": "等級：&e5",
+  "quest.5D46EEC88D662443.quest_subtitle": "&f9 &c攻擊傷害",
+  "quest.41C661E8630D0146.quest_subtitle": "&f5 &c攻擊傷害",
+  "quest.7CFEE836C68B3903.quest_subtitle": "&f7.5 &c攻擊傷害",
+  "quest.57F47BA495B27F83.title": "&9採集等級 1",
+  "task.01EFD73293B10452.title": "調諧的離魂匕首",
+  "quest.6552E301C370D203.quest_subtitle": "&f7 &c攻擊傷害",
+  "quest.6EE68EEFE388CF8A.quest_subtitle": "&f4 &c攻擊傷害",
+  "quest.275D97BF0CE9DCD4.quest_subtitle": "等級：&b3",
+  "quest.2E6D11A5F5626A6C.quest_subtitle": "等級：&f2",
+  "quest.54D3D6806C1F33F3.quest_subtitle": "&f5 &c攻擊傷害",
+  "task.04048BE5351DB782.title": "探索模組鑽石劍",
+  "quest.37B055397B21D936.quest_subtitle": "&f4 &c攻擊傷害",
+  "quest.5A6670364ADE0858.quest_subtitle": "&f29 &c攻擊傷害",
+  "quest.106C552DDD95543C.quest_subtitle": "&f10.5 &c攻擊傷害",
+  "quest.0583862ED0114442.quest_subtitle": "&f4 &c攻擊傷害",
+  "quest.464DDEAF167BD0D5.quest_subtitle": "&f9 &c攻擊傷害",
+  "quest.3BF1900346772703.quest_subtitle": "等級：&f2",
+  "task.70972BAFF5896EA8.title": "神秘農業鎬",
+  "quest.077A214422FEFF02.quest_subtitle": "&f6.5 &c攻擊傷害",
+  "quest.2DB53A77C3CD90F1.quest_subtitle": "等級：&b3",
+  "task.224A2A7012749DFC.title": "魔法模組鐵鎬",
+  "quest.7B1818D2C5C2BB18.quest_subtitle": "等級：&e5"
+}

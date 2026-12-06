@@ -1,0 +1,13 @@
+{
+  "name": "引誘",
+  "icon": "minecraft:enchanted_book",
+  "category": "apotheosis:enchanting/enchantments",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)引誘$()是一個鋤魔咒。$(p)當拿著帶有這個魔咒的鋤時，所有的動物都會像拿著它們的繁殖物品一樣跟著你。"
+    }
+  ]
+}

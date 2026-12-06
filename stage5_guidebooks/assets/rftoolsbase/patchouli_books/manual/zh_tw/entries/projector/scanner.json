@@ -1,0 +1,19 @@
+{
+  "name": "模式掃描機",
+  "icon": "rftoolsbuilder:scanner",
+  "category": "rftoolsbase:category_rftoolsbuilder_projector",
+  "extra_recipe_mappings": {
+    "rftoolsbuilder:scanner": 0
+  },
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "text",
+      "text": "模式掃描機會掃描世界的一個區域，並將結果儲存在塑形卡片中。"
+    },
+    {
+      "type": "text",
+      "text": "將輸入塑形卡片放入左上方的欄位。它控制掃描區域的大小和偏移。$(br2)按下$(thing)掃描$()，將結果寫入左下方欄位中的塑形卡片。"
+    }
+  ]
+}

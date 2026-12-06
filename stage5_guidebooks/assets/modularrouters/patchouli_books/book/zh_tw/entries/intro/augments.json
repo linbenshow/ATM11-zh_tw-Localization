@@ -1,0 +1,19 @@
+{
+  "name": "升級",
+  "icon": "modularrouters:augment_core",
+  "category": "modularrouters:intro",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(thing)拓展/$類似於$(l:intro/upgrades)升級卡/$，但它們是插入到$(l:intro/modules)模組/$中，而不是$(l:intro/modular_router)模組化路由器/$中。每個模組有 4 個拓展槽（部分拓展可以堆疊）。拓展能夠以多種方式增強或擴充套件模組的功能。"
+    },
+    {
+      "type": "image",
+      "images": [
+        "modularrouters:textures/patchouli/augments.png"
+      ],
+      "text": "$(italic)裝有 6 個範圍升級拓展和 1 個經驗吸收拓展的虛空模組/$",
+      "border": true
+    }
+  ]
+}

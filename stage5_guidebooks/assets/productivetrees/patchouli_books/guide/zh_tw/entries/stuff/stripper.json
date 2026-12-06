@@ -1,0 +1,17 @@
+{
+  "name": "剝離器",
+  "icon": "productivetrees:stripper",
+  "category": "productivetrees:stuff",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "productivetrees:stripper",
+      "text": "將原木剝去樹皮，使其變得光禿裸露。需要斧才能運作。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "productivetrees:stripper",
+      "text": ""
+    }
+  ]
+}

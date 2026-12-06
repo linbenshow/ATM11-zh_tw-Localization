@@ -1,0 +1,17 @@
+{
+  "name": "破甲",
+  "icon": "apothic_attributes:textures/mob_effect/sundering.png",
+  "category": "apotheosis:potion/effects",
+  "flag": "apotheosis:potion",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(c)破甲$()是一種負面效果。$(p)獲得該效果時，所有受到的傷害每級增加20%。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "它作為抗性提升的直接對抗，與抗性提升附加。$(p)如果你有破甲II和抗性提升II，你會受到正常的傷害。"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "飾品",
+  "icon": "curios:textures/slot/empty_charm_slot.png",
+  "category": "apotheosis:potion/charms",
+  "flag": "&apotheosis:potion,apotheosis:curiosloaded",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "當你安裝了$(9)飾品（Curios）$()模組後，你可以在$(9)護符$()欄位裝備藥水護符。$(p)它們的工作方式和在物品欄中一樣。"
+    }
+  ]
+}

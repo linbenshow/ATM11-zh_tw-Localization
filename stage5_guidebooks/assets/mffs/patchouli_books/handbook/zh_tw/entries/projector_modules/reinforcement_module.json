@@ -1,0 +1,18 @@
+{
+  "name": "強化模組",
+  "icon": "mffs:reinforcement_module",
+  "category": "mffs:projector_modules",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "mffs:reinforcement_module",
+      "link_recipe": true,
+      "text": "將 $(5)強化模組$()放入 $(l:mffs:machines/projector)力場投射器$() 後，投射出的力場方塊將免疫凋零的破壞。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mffs:reinforcement_module",
+      "text": "合成 $(5)強化模組$()。"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "gui.integratedtunnels.partsettings.channel.interface.pasted": "介面頻道",
+  "aspect.aspecttypes.integratedtunnels.boolean.item.predicateslotbased": "基於槽位",
+  "aspect.aspecttypes.integratedtunnels.boolean.item.predicateslotbased.info": "述詞是否應逐槽檢查，而非忽略槽位檢查堆疊物品。",
+  "aspect.aspecttypes.integratedtunnels.boolean.fluid.predicateslotbased": "基於槽位",
+  "aspect.aspecttypes.integratedtunnels.boolean.fluid.predicateslotbased.info": "述詞是否應逐槽檢查，而非忽略槽位檢查堆疊流體。",
+  "aspect.aspecttypes.integratedtunnels.boolean.world.matchblock": "比對方塊",
+  "aspect.aspecttypes.integratedtunnels.boolean.world.matchblock.info": "比對方塊的物品形態而非掉落物。",
+  "aspect.aspecttypes.integratedtunnels.integer.player.rightclickduration": "右鍵按住時間",
+  "aspect.aspecttypes.integratedtunnels.integer.player.rightclickduration.info": "按住右鍵的刻數。",
+  "aspect.aspecttypes.integratedtunnels.boolean.player.networkinventory": "網路物品欄",
+  "aspect.aspecttypes.integratedtunnels.boolean.player.networkinventory.info": "網路是否可作為玩家物品欄使用。",
+  "aspect.aspecttypes.integratedtunnels.boolean.passiveioignorefilter": "被動交互忽略過濾",
+  "aspect.aspecttypes.integratedtunnels.boolean.passiveioignorefilter.info": "是否總是允許任意物品輸入至網路或自網路提取。",
+  "aspect.integratedtunnels.write.integer.world.entity.item.slot.export": "輸出物品槽位至實體",
+  "aspect.integratedtunnels.write.integer.world.entity.item.slot.export.info": "將物品輸出至面對實體的指定槽位。-1 代表任意槽位，-2 以下代表不輸出。",
+  "aspect.integratedtunnels.write.long.world.entity.energy.export.info": "每刻將指定數量的能量輸出至面對的實體。",
+  "aspect.integratedtunnels.write.integer.world.entity.item.slot.import": "自實體輸入物品槽位",
+  "aspect.integratedtunnels.write.integer.world.entity.item.slot.import.info": "從面對實體的指定槽位輸入物品。-1 代表任意槽位，-2 以下代表不輸入。",
+  "info_book.integratedtunnels.concepts.text9": "請注意，若已安裝如&l整合合成（Integrated Crafting）&r等自動合成模組，便可在輸出器中使用&o合成&r設定。當缺少要輸出的材料時，系統會先自動合成該材料。"
+}

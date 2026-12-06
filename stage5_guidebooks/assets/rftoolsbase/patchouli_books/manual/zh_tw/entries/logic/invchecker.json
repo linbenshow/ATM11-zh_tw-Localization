@@ -1,0 +1,25 @@
+{
+  "name": "物品檢查器",
+  "icon": "rftoolsutility:invchecker",
+  "category": "rftoolsbase:category_rftoolsutility_logic",
+  "extra_recipe_mappings": {
+    "rftoolsutility:invchecker": 0
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)物品檢查器$()會在其後方容器中指定欄位內的物品數量超過一定數值時發出$(thing)紅石訊號$()。欄位和物品都可以在GUI中設定，還可選擇填寫$(thing)物品標籤$()，以及是否忽略或匹配指定物品的損傷值。這些選項也可以留空，以匹配進入該欄位的任意物品。"
+    },
+    {
+      "type": "text",
+      "title": "GUI",
+      "text": "GUI 用於選擇欄位、物品組、可選的物品標籤、耐久消耗模式和門檻值。當該欄位中的任意有效物品都應被計入時，請將物品或標籤匹配留空。"
+    },
+    {
+      "type": "crafting",
+      "heading": "數字",
+      "recipe": "rftoolsutility:invchecker",
+      "text": "記住，欄位計數從零開始！"
+    }
+  ]
+}

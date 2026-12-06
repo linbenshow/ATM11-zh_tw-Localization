@@ -1,0 +1,49 @@
+{
+  "name": "充能",
+  "icon": "rftoolsbase:machine_infuser",
+  "category": "rftoolsbase:category_machines",
+  "extra_recipe_mappings": {
+    "rftoolsbase:machine_infuser": 0
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)機器注能機$()使用$(l:rftoolsbase:basics/dimensional_shards)次元裂片$()來$(thing)提升效率$()，許多機器都能從中受益。對於大多數機器來說，注能可以降低其功耗。某些裝置還能從注能中獲得額外的好處。$(br2)$(thing)對注能機本身進行注能$()會使其消耗更少的能量。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "rftoolsbase:machine_infuser",
+      "text": "翻到下一頁可檢視機器注能機的其他用途，具體取決於你安裝了哪些其他模組。"
+    },
+    {
+      "type": "text",
+      "flag": "mod:rftoolsutility",
+      "title": "RF工具：實用裝置",
+      "text": "$(li)$(l:rftoolsutility:machines/environmental)環境控制器$() $(li)$(l:rftoolsutility:machines/dialing_device)座標記錄儀$() $(li)$(l:rftoolsutility:machines/matter_receiver)物質接收器$() $(li)$(l:rftoolsutility:machines/matter_transmitter)物質傳輸器$()（+速度） $(li)$(l:rftoolsutility:machines/spawner)生物生成器$() $(li)$(l:rftoolsutility:machines/matter_beamer)物質投影儀$()（+速度，-所需物品） $(li)$(l:rftoolsutility:machines/screen_controller)螢幕控制器$()（+範圍） $(li)$(l:rftoolsutility:machines/crafter)合成器$()"
+    },
+    {
+      "type": "text",
+      "flag": "mod:rftoolsstorage",
+      "title": "RF工具：儲存",
+      "text": "$(li)$(l:rftoolsstorage:scanner/scanner)儲存檢測器$()"
+    },
+    {
+      "type": "text",
+      "flag": "mod:rftoolspower",
+      "title": "RF工具：能量",
+      "text": "$(li)$(l:rftoolspower:powergeneration/coalgenerator)煤發電機$() $(li)$(l:rftoolspower:powergeneration/endergenic)終界能發電機$()（+發電量，持有終界珍珠時能量損耗更低）$(li)$(l:rftoolspower:powerstorage/dimensionalcell)維度能量單元$()（- 遠距離提取RF的成本，+ RF/t 輸出）$(li)$(l:rftoolspower:powergeneration/blazingagitator)烈焰啟用器$()（+充能烈焰桿品質）$(li)$(l:rftoolspower:powergeneration/blazinggenerator)烈焰發電機$()（+發電量）"
+    },
+    {
+      "type": "text",
+      "flag": "mod:rftoolsdim",
+      "title": "RF工具：維度",
+      "text": "$(li)$(l:rftoolsdim:dimlets/researcher)研究器$()（+速度）$(li)$(l:rftoolsdim:dimensions/dimension_builder)維度構建器$()（+速度）"
+    },
+    {
+      "type": "text",
+      "flag": "mod:rftoolsbuilder",
+      "title": "RF工具：建造機",
+      "text": "$(li)$(l:rftoolsbuilder:shield/shield_intro)護盾投射儀$()（+傷害）$(li)$(l:rftoolsbuilder:builder/builder_intro)建築機$()（+速度）"
+    }
+  ]
+}

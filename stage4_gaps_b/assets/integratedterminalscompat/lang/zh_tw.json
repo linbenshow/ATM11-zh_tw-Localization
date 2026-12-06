@@ -1,0 +1,9 @@
+{
+  "gui.integratedterminalscompat.terminal_storage.crafting_job.error.title": "合成任務錯誤",
+  "gui.integratedterminalscompat.terminal_storage.crafting_job.summary.title.started_only": "自動合成已開始",
+  "gui.integratedterminalscompat.terminal_storage.crafting_job.summary.title.failed_only": "自動合成失敗",
+  "gui.integratedterminalscompat.terminal_storage.crafting_job.summary.title.mixed": "自動合成部分失敗",
+  "gui.integratedterminalscompat.terminal_storage.crafting_job.summary.started_only": "已開始自動合成：%s",
+  "gui.integratedterminalscompat.terminal_storage.crafting_job.summary.failed_only": "自動合成失敗：%s",
+  "gui.integratedterminalscompat.terminal_storage.crafting_job.summary.mixed": "已開始自動合成：%s，但失敗：%s"
+}

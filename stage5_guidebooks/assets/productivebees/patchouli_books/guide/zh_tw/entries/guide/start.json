@@ -1,0 +1,27 @@
+{
+  "name": "入門指南",
+  "icon": "minecraft:writable_book",
+  "category": "productivebees:guide",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "多產蜜蜂建立在原版蜜蜂的基礎上。本指南假定你對原版系統已有一定了解。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "除了原版蜜蜂之外，你還會在主世界不同生態域中遇到各種居住在隱藏極好的$(l:hives/nests)蜂巢$(/l)裡的新蜜蜂。這些蜜蜂是獨居性的，意味著它們不會生活在蜂箱中。不過，它們的基因 allows 繁殖出不同種類的蜜蜂，而且它們看起來也很酷。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "首先你需要找到一個原版蜂巢，以獲取一些蜂蜜瓶和蜂脾。蜂蜜瓶可用於製作$(l:items/bee_cage)蜜蜂籠$(/l)，這能讓你更輕鬆地將蜜蜂運回家。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "收集到足夠的蜂脾後，為自己建造一個$(l:hives/advanced_hives)高階蜂箱$(/l)和一個$(l:hives/expansion_boxes)擴容盒$(/l)。$(l:hives/advanced_hives)高階蜂箱$(/l)可以讓你檢視內部，隨時關注你的蜜蜂以及它們的產出。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "有些蜜蜂只能在其他維度中找到，或透過繁殖獲得。使用JEI查詢繁殖配方，以便知道你需要尋找哪些蜜蜂。"
+    }
+  ]
+}

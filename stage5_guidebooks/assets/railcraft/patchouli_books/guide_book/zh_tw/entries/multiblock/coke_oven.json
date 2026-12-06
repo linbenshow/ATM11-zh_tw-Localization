@@ -1,0 +1,20 @@
+{
+  "name": "焦爐",
+  "icon": "railcraft:coke_oven_bricks",
+  "category": "railcraft:multiblock",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "焦爐是一個 3x3x3 的磚塊結構，中間為空心，用於將煤炭轉化為焦煤，或將木頭轉化為木炭，並同時產出副產物雜酚油。$(br2)焦爐由 26 塊特殊磚塊構成，這些磚塊由磚和沙子製成。如果要拆解，建造一座焦爐共需要 104 個黏土和 130 個沙子。焦爐之間不能緊挨著建造，彼此之間必須至少間隔一格。"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "name": "焦爐",
+      "multiblock_id": "railcraft:coke_oven"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "焦爐可以容納 64,000 單位的雜酚油，這些雜酚油可以用桶或玻璃瓶取出並儲存。每個桶或玻璃瓶可以容納 1,000 單位的雜酚油。裝滿的桶無法堆疊，而裝滿的玻璃瓶可以。$(br2)將煤炭轉化為焦煤是一個緩慢的過程。如果你打算鋪設大量鐵軌，建議建造多座焦爐。"
+    }
+  ]
+}

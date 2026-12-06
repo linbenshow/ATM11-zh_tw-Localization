@@ -1,0 +1,7 @@
+{
+  "name": "能量儲存",
+  "description": "本地及跨維度存有能量的解決方案。",
+  "parent": "rftoolsbase:category_rftoolspower",
+  "icon": "rftoolspower:dimensionalcell",
+  "sortnum": 20
+}

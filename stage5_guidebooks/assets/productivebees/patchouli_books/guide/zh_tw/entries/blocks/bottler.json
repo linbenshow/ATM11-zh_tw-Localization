@@ -1,0 +1,39 @@
+{
+  "name": "裝瓶機",
+  "icon": "productivebees:bottler",
+  "category": "productivebees:blocks",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "productivebees:bottler",
+      "text": "用於裝瓶蜂蜜及其他流體。蜂蜜可以從側面泵入，也可以放置在離心機旁邊自動填充。$(br2)裝瓶機配合活塞還可以將蜜蜂裝瓶，詳見$(l:genetics/transferring)基因工程頁面$(/l)。"
+    },
+    {
+      "type": "multiblock",
+      "name": "搭配離心機的裝瓶機",
+      "multiblock": {
+        "mapping": {
+          "H": "productivebees:centrifuge",
+          "E": "productivebees:bottler"
+        },
+        "pattern": [
+          [
+            "H",
+            "E"
+          ],
+          [
+            "0",
+            " "
+          ]
+        ],
+        "symmetrical": true,
+        "offset": [
+          0,
+          1,
+          0
+        ]
+      },
+      "enable_visualize": false
+    }
+  ]
+}

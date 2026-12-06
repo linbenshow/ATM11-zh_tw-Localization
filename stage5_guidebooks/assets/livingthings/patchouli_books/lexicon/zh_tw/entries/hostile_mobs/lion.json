@@ -1,0 +1,19 @@
+{
+  "name": "雄獅",
+  "icon": "livingthings:lion_spawn_egg",
+  "category": "livingthings:hostile_mobs_category",
+  "pages": [
+    {
+      "type": "text",
+      "text": "一種危險的動物！$(br2)$(bold)生命值：$()10 紅心$(br)$(bold)攻擊傷害：$()2.5 紅心$(br2)$(bold)繁殖食物：$()$(li)生牛肉$(li)生雞肉$(li)生兔肉"
+    },
+    {
+      "type": "entity",
+      "entity": "livingthings:lion{IsMale:true}",
+      "rotate": false,
+      "scale": 0.8,
+      "default_rotation": 45,
+      "text": "可以在所有$(bold)熱帶草原$()生態域中找到。"
+    }
+  ]
+}

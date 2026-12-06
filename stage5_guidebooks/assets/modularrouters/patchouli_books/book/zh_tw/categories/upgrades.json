@@ -1,0 +1,6 @@
+{
+  "name": "升級",
+  "description": "升級卡可以安裝在模組化路由器上，以增強或修改其功能。",
+  "icon": "modularrouters:speed_upgrade",
+  "sortnum": 3
+}

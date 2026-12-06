@@ -1,0 +1,6 @@
+{
+  "name": "樹龍頭相容",
+  "description": "此模組與樹龍頭模組（Tree Tap）相容，可額外提取一些樹木產物。",
+  "icon": "treetap:tap",
+  "flag": "mod:treetap"
+}

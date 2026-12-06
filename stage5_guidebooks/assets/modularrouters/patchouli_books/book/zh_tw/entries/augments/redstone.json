@@ -1,0 +1,15 @@
+{
+  "name": "紅石拓展",
+  "category": "modularrouters:augments",
+  "icon": "modularrouters:redstone_augment",
+  "pages": [
+    {
+      "type": "text",
+      "text": "這個增強件可以新增到任何模組上。$(p)通常情況下，模組會在路由器執行時直接執行，無需多問。然而，如果某個模組新增了這個增強件，該模組就能定義自己的紅石行為；模組的GUI中會增加一個額外按鈕來控制它。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modularrouters:redstone_augment"
+    }
+  ]
+}

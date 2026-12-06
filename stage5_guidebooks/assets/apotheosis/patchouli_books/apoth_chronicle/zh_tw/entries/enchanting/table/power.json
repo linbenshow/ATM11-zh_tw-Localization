@@ -1,0 +1,24 @@
+{
+  "name": "附魔威力",
+  "icon": "minecraft:experience_bottle",
+  "category": "apotheosis:enchanting/table",
+  "flag": "apotheosis:enchanting",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "在附魔過程中，你要花費經驗和青金石來附魔一件物品。$(p)在此基礎上，使用一些複雜的公式隨機選擇魔咒。$(p)本章節將解釋這一過程。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "首先，我們來看看如何選擇魔咒。$(p)每個魔咒都有一個$(5)附魔威力函式$()，它控制著需要多少$(#CC00CC)最終附魔威力$(),才能使一個特定的附魔等級可用。$(p)一旦所有可用的魔咒都被程式收集，系統會根據其權重隨機選擇其中一些魔咒進行附魔。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "計算$(#CC00CC)最終附魔威力$()的步驟如下：$(p)首先，你有一個$(6)基礎附魔威力$()，這是你在附魔時花費的等級。$(p)然後，$(#FC5454)量子化$()和校準修正你的$(6)基礎附魔威力$()，得到你的$(#CC00CC)最終附魔威力$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "每個屬性如何調整你$(6)基礎附魔威力$()的細節可以在$(l:apotheosis:enchanting/table/stats#quanta)$(#FC5454)量子化$()和$(l:apotheosis:enchanting/table/stats#rectification)校準$()條目中找到。$(p)通常，更高的$(#CC00CC)最終附魔威力$()會讓你獲得更高等級的魔咒。"
+    }
+  ]
+}

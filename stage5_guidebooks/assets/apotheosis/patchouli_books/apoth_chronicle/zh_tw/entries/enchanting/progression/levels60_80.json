@@ -1,0 +1,43 @@
+{
+  "name": "60-80級",
+  "icon": "apothic_enchanting:dormant_deepshelf",
+  "category": "apotheosis:enchanting/progression",
+  "flag": "apotheosis:enchanting",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "title": "達到70級",
+      "recipe": "apothic_enchanting:dormant_deepshelf",
+      "text": "達到70級需要60級附魔臺和獲得深板岩。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "達到70級",
+      "text": "一旦你合成了$(9)休眠深暗書架$()，你就需要灌注它。$(p)這個灌注配方將需要一些額外方塊才能達到屬性閾值。$(p)完成灌注將生成$(9)深暗書架$()，它可以讓你升至70級。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "達到75級",
+      "text": "要達到75級，你需要升級你的深暗書架。$(p)這樣做需要只能在$(9)深暗領域$()找到的材料。$(p)$(9)迴響碎片$()可以從遠古城市戰利品箱子獲得，$(9)伏聆塊$()可以透過絲綢之觸收集。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "達到75級",
+      "recipe": "apothic_enchanting:echoing_deepshelf",
+      "recipe2": "apothic_enchanting:soul_touched_deepshelf"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "minecraft:warden",
+      "title": "達到80級",
+      "scale": 0.95,
+      "text": "達到80級的最後一步需要殺死$(9)伏守者$()，它能合成$(9)伏聆書架$()。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "達到80級",
+      "recipe": "apothic_enchanting:echoing_sculkshelf",
+      "recipe2": "apothic_enchanting:soul_touched_sculkshelf"
+    }
+  ]
+}

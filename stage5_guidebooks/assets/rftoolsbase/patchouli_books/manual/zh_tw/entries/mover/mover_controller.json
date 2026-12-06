@@ -1,0 +1,19 @@
+{
+  "name": "傳運器控制器",
+  "icon": "rftoolsbuilder:mover_controller",
+  "category": "rftoolsbase:category_rftoolsbuilder_mover",
+  "extra_recipe_mappings": {
+    "rftoolsbuilder:mover_controller": 0
+  },
+  "sortnum": 20,
+  "pages": [
+    {
+      "type": "text",
+      "text": "傳運器控制器將傳運器連線在一起。將它放置在一個傳運器旁邊，然後使用它來查詢其他已連線的傳運器。"
+    },
+    {
+      "type": "text",
+      "text": "當兩個傳運器在東、南、西、北四個方向中的任一方向上相距128格以內時，它們就會相互連線。"
+    }
+  ]
+}

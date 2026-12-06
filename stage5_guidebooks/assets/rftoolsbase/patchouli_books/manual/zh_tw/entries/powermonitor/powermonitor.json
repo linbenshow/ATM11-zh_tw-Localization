@@ -1,0 +1,20 @@
+{
+  "name": "能量監控器",
+  "icon": "rftoolspower:power_monitor",
+  "category": "rftoolsbase:category_rftoolspower_monitor",
+  "extra_recipe_mappings": {
+    "rftoolspower:power_monitor": 0
+  },
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "text",
+      "text": "該邏輯方塊可以放置為輸入側朝向一個$(thing)能源方塊$()。它有一個GUI，你可以用它來控制其應發出$(thing)紅石訊號$()的能量範圍。$(br2)當能量等級高於最小百分比且低於最大百分比時，就會發出紅石訊號。"
+    },
+    {
+      "type": "crafting",
+      "heading": "能量監控器",
+      "recipe": "rftoolspower:power_monitor"
+    }
+  ]
+}

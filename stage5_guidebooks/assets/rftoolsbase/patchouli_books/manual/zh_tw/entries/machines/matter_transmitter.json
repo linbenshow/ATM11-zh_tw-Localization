@@ -1,0 +1,14 @@
+{
+  "name": "物質傳輸器",
+  "icon": "rftoolsutility:matter_transmitter",
+  "category": "rftoolsbase:category_rftoolsutility_machines",
+  "extra_recipe_mappings": {
+    "rftoolsutility:matter_transmitter": 0
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "物質傳輸器是一種可以將玩家傳送到任意其他$(l:rftoolsbase:machines/matter_receiver)物質接收器$(/l)的裝置。使用$(l:rftoolsbase:machines/dialing_device)座標記錄儀$(/l)可以將物質傳輸器與接收器進行連線。$(br2)$(5)注魔$()此機器可降低能耗並提高傳送速度。"
+    }
+  ]
+}

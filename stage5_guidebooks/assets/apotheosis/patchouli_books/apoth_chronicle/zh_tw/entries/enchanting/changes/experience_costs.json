@@ -1,0 +1,17 @@
+{
+  "name": "經驗花費",
+  "icon": "minecraft:experience_bottle",
+  "category": "apotheosis:enchanting/changes",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "在原版遊戲中，花費等級的東西（附魔臺和鐵砧）會消耗你一定的等級，無論你有多少級。$(p)神化將這兩樣東西都改為消耗“最佳”經驗值。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "對於附魔臺，你將被消耗相應的經驗值，就像你始終擁有進行附魔所需的準確等級一樣。$(p)與鐵砧類似，只是費用從0級開始計算（而不是隻花費N級）。"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "凋零",
+  "icon": "minecraft:textures/mob_effect/wither.png",
+  "category": "apotheosis:potion/recipes",
+  "flag": "&apotheosis:potion,!apotheosis:wstloaded",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(c)凋零$()是一個敵對的效果，通常不能被釀造。$(p)當受到它的影響時，你將在每個遊戲刻中受到傷害。$(p)與中毒不同，這個傷害會致死。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "釀造配方",
+      "item": "minecraft:wither_skeleton_skull",
+      "text": "這種藥水可以用粗製的藥水和凋零骷髏頭顱釀造。$(p)它可以被延長、加強，或者用通常的材料變成噴濺藥水。"
+    }
+  ]
+}

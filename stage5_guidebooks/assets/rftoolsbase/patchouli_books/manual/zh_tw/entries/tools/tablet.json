@@ -1,0 +1,19 @@
+{
+  "name": "碑",
+  "icon": "rftoolsbase:tablet",
+  "category": "rftoolsbase:category_tools",
+  "extra_recipe_mappings": {
+    "rftoolsbase:tablet": 0,
+    "rftoolsbase:tablet_filled": 0
+  },
+  "pages": [
+    {
+      "type": "text",
+      "text": "石板可用於遠端訪問各種機器。$(5)潛行右鍵點選$()可開啟石板的內部介面，在其中你最多可以安裝 6 個模組。右鍵點選石板會開啟當前模組的介面。使用 $(k:prevDestination) 和 $(k:nextDestination) 鍵可以在已安裝的模組之間切換"
+    },
+    {
+      "type": "text",
+      "text": "請注意，要訪問遠端機器，它必須足夠近或處於已載入區塊中。如果它已被正確載入區塊，那麼石板在其他維度中也能正常使用"
+    }
+  ]
+}

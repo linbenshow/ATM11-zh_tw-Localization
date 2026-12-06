@@ -1,0 +1,17 @@
+{
+  "name": "入侵者物品",
+  "icon": "minecraft:ender_chest",
+  "category": "apotheosis:adventure/mobs",
+  "flag": "apotheosis:adventure",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "每個入侵者都僅有一件詞綴物品，以及其餘附魔的全套裝備。$(p)該詞綴物品必定在其死亡時掉落，稀有度與入侵者相同。$(p)其上的詞綴往往比平時更強。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "光是這件物品就是你殺死入侵者後獲得的戰利品，而且很可能物超所值。$(p)作為對原主人的紀念，每件物品的名稱前都會有入侵者的名字。"
+    }
+  ]
+}

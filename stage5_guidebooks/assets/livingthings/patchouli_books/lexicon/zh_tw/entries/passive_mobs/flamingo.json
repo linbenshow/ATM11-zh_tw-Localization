@@ -1,0 +1,20 @@
+{
+  "name": "火烈鳥",
+  "icon": "livingthings:flamingo_spawn_egg",
+  "category": "livingthings:passive_mobs_category",
+  "pages": [
+    {
+      "type": "text",
+      "text": "粉紅色的鳥，大部分時間單腿站立。$(br2)$(bold)生命值：$()5紅心$(br2)$(bold)繁殖食物：$()$(li)生鮭魚$(li)生鱈魚"
+    },
+    {
+      "type": "entity",
+      "entity": "livingthings:flamingo",
+      "rotate": false,
+      "scale": 0.8,
+      "default_rotation": 40,
+      "offset": 0.2,
+      "text": "可以在$(bold)沼澤$()和$(bold)河流$()中找到。"
+    }
+  ]
+}

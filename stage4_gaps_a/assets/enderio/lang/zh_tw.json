@@ -1,0 +1,16 @@
+{
+  "conduit.enderio.energetic_energy": "充能能量導管",
+  "conduit.enderio.energetic_fluid": "充能流體導管",
+  "conduit.enderio.energetic_item": "充能物品導管",
+  "conduit.enderio.vibrant_energy": "躍動能量導管",
+  "conduit.enderio.vibrant_fluid": "躍動流體導管",
+  "conduit.enderio.vibrant_item": "躍動物品導管",
+  "key.category.enderio.enderio_keys": "EnderIO 終界介面",
+  "message.enderio.tool.soul_vial.error.denied": "此實體已被列入黑名單。",
+  "tag.entity_type.enderio.soul_vial_allow_list": "靈魂瓶允許清單",
+  "tag.entity_type.enderio.soul_vial_deny_list": "靈魂瓶黑名單",
+  "tag.entity_type.enderio.spawner_allow_list": "生怪磚允許清單",
+  "tag.entity_type.enderio.spawner_deny_list": "生怪磚黑名單",
+  "tag.item.enderio.deny_lists.broken_spawner": "破損生怪磚黑名單",
+  "tag.item.enderio.deny_lists.electromagnet": "電磁鐵黑名單"
+}

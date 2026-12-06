@@ -1,0 +1,12 @@
+{
+  "name": "調味薯片",
+  "icon": "croptopia:saucy_chips",
+  "category": "croptopia:snacks",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:saucy_chips",
+      "text": "蘸醬或調味汁配薯片的食譜。"
+    }
+  ]
+}

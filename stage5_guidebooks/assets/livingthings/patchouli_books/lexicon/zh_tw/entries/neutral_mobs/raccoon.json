@@ -1,0 +1,19 @@
+{
+  "name": "浣熊",
+  "icon": "livingthings:raccoon_spawn_egg",
+  "category": "livingthings:neutral_mobs_category",
+  "pages": [
+    {
+      "type": "text",
+      "text": "一種中型哺乳動物，進食前會將食物徹底清理乾淨。$(br2)$(bold)生命值：$()5顆心$(br)$(bold)攻擊傷害：$()1顆心$(br2)$(bold)繁殖食物：$()$(li)小麥$(li)蘋果$(li)胡蘿蔔$(li)馬鈴薯$(li)甜菜根"
+    },
+    {
+      "type": "entity",
+      "entity": "livingthings:raccoon",
+      "rotate": false,
+      "scale": 0.9,
+      "default_rotation": 35,
+      "text": "可以在$(bold)森林$()和$(bold)平原$()生態域中找到。"
+    }
+  ]
+}

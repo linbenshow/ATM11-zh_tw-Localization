@@ -1,0 +1,17 @@
+{
+  "name": "燒灼清創",
+  "sortnum": 1,
+  "category": "justdirethings:upgrades",
+  "icon": "justdirethings:upgrade_cauterizewounds",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "燒灼清創升級是提高自身倖存機率的不二之選。此升級能讓你在受到傷害後快速恢復生命值，它會借用戰鬥所生的熱量來燒灼封閉創口。$(br2)右鍵點選可啟用此能力；它會立即治療你，並消耗一些耐久度。需注意，此能力使用之後會進入冷卻。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "燒灼清創升級的配方",
+      "recipe": "justdirethings:upgrade_cauterizewounds"
+    }
+  ]
+}

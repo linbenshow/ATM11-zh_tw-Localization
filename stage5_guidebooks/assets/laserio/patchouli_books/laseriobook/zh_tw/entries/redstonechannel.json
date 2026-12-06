@@ -1,0 +1,12 @@
+{
+  "name": "紅石頻道",
+  "sortnum": 11,
+  "category": "laserio:mechanics",
+  "icon": "laserio:textures/gui/buttons/redstoneignore.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "各種卡擁有一個與主頻道獨立的紅石頻道。$(br2)處於該頻道上的紅石訊號會影響卡。在$(l:laserio:redstonemode)紅石模式$(/l)和$(l:laserio:card_redstone)紅石卡$(/l)檢視詳細資訊。"
+    }
+  ]
+}

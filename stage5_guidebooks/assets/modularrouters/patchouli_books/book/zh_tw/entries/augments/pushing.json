@@ -1,0 +1,15 @@
+{
+  "name": "推動拓展",
+  "category": "modularrouters:augments",
+  "icon": "modularrouters:pushing_augment",
+  "pages": [
+    {
+      "type": "text",
+      "text": "此增強只能新增到$(l:modules/extruder_1)壓模器Mk1/$和$(l:modules/extruder_2)壓模器Mk2/$模組上.$(p)它可以疊加;每個增強都會增加模組擠出方塊時實體被推開的力度."
+    },
+    {
+      "type": "crafting",
+      "recipe": "modularrouters:pushing_augment"
+    }
+  ]
+}

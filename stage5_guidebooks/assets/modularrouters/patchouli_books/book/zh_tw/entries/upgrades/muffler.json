@@ -1,0 +1,19 @@
+{
+  "name": "靜音升級",
+  "category": "modularrouters:upgrades",
+  "icon": "modularrouters:muffler_upgrade",
+  "pages": [
+    {
+      "type": "text",
+      "text": "此升級可用於消除物品路由機產生的聲音和粒子效果，當嘈雜的模組經常在玩家附近執行時，它會非常有用。$(li)路由器中安裝一個或多個靜音升級將禁用所有聲音效果$(li)安裝兩個或更多還將禁用所有粒子效果（光束和飛行物品）"
+    },
+    {
+      "type": "text",
+      "text": "$(li)安裝三個升級還將禁用路由器的啟用動畫，即路由方塊正面的脈衝紋理$(p)請注意，所有聲音和粒子效果也可以在模組配置中禁用；只有當聲音/效果未被禁用時，此升級才有用。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "modularrouters:muffler_upgrade"
+    }
+  ]
+}

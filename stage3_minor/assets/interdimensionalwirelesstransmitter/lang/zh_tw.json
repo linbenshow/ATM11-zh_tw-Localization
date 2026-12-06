@@ -1,0 +1,12 @@
+{
+  "mod.interdimensional_wireless_transmitter": "跨維度無線傳輸器",
+  "block.interdimensionalwirelesstransmitter.interdimensional_wireless_transmitter": "跨維度無線傳輸器",
+  "gui.interdimensionalwirelesstransmitter.interdimensional_wireless_transmitter.distance": "無限距離",
+  "item.interdimensionalwirelesstransmitter.interdimensional_wireless_transmitter.help": "為無線終端等物品提供無線網路存取。擁有無限範圍且支援跨維度。",
+  "text.autoconfig.interdimensionalwirelesstransmitter.option.interdimensionalWirelessTransmitter": "跨維度無線傳輸器",
+  "text.autoconfig.interdimensionalwirelesstransmitter.option.interdimensionalWirelessTransmitter.tooltip": "跨維度無線傳輸器的設定。",
+  "text.autoconfig.interdimensionalwirelesstransmitter.option.interdimensionalWirelessTransmitter.energyUsage": "能量消耗",
+  "text.autoconfig.interdimensionalwirelesstransmitter.option.interdimensionalWirelessTransmitter.energyUsage.tooltip": "跨維度無線傳輸器的能量消耗。",
+  "advancements.interdimensionalwirelesstransmitter.interdimensional_wireless_transmitter": "跨維度 >>能量<<",
+  "advancements.interdimensionalwirelesstransmitter.interdimensional_wireless_transmitter.description": "使用跨維度無線傳輸器以無限距離跨維度傳送網路訊號"
+}

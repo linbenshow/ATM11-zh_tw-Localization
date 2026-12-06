@@ -1,0 +1,19 @@
+{
+  "name": "抗性提升",
+  "icon": "minecraft:textures/mob_effect/resistance.png",
+  "category": "apotheosis:potion/recipes",
+  "flag": "apotheosis:potion",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)抗性提升$()是一個相當有用的效果，在原版中沒有配方。$(p)每級對所有來源的傷害減少20%。$(p)你也需要它來釀造$(l:apotheosis:potion/effects/sundering)破甲$()藥水。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "釀造配方",
+      "item": "minecraft:shulker_shell",
+      "text": "這種藥水可以用粗製的藥水和界伏殼釀造。$(p)它可以被延長、加強，或者用通常的材料變成噴濺藥水。"
+    }
+  ]
+}

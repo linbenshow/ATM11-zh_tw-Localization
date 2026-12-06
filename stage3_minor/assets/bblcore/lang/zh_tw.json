@@ -1,0 +1,11 @@
+{
+  "item.bblcore.upgrade_base": "升級基板",
+  "tooltip.bblcore.shift": "按住 SHIFT 查看更多資訊",
+  "tooltip.bblcore.alt": "按住 ALT 查看更多資訊",
+  "tooltip.bblcore.ctrl": "按住 CTRL 查看更多資訊",
+  "tooltip.bblcore.whitelist_button.whitelist": "白名單",
+  "tooltip.bblcore.whitelist_button.blacklist": "黑名單",
+  "tooltip.bblcore.whitelist_button.mode": "模式：%s",
+  "tooltip.core.duration_tooltip": "%s / %s 刻",
+  "tooltip.core.ticks": "刻數：%s"
+}

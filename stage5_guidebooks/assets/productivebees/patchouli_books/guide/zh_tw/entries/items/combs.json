@@ -1,0 +1,11 @@
+{
+  "name": "蜜脾",
+  "icon": "minecraft:honeycomb",
+  "category": "productivebees:items",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "生活在高階蜂箱中的蜜蜂會產生資源蜜脾，可以將它們放入離心機中以提取資源。$(br)蜜脾也可以壓縮成蜜脾塊，以便更輕鬆地儲存。"
+    }
+  ]
+}
